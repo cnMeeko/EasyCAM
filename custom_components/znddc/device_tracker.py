@@ -1,1 +1,62 @@
-IiIi6K6+5aSH6L+96Liq77ya6L2m6L6GIEdQUyDkvY3nva7vvIjlj6/nm7TmjqXmmL7npLrlnKggSEEg5Zyw5Zu+5LiK77yJ44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIHR5cGluZyBpbXBvcnQgQW55Cgpmcm9tIGhvbWVhc3Npc3RhbnQuY29tcG9uZW50cy5kZXZpY2VfdHJhY2tlciBpbXBvcnQgU291cmNlVHlwZSwgVHJhY2tlckVudGl0eQpmcm9tIGhvbWVhc3Npc3RhbnQuY29uZmlnX2VudHJpZXMgaW1wb3J0IENvbmZpZ0VudHJ5CmZyb20gaG9tZWFzc2lzdGFudC5jb3JlIGltcG9ydCBIb21lQXNzaXN0YW50CmZyb20gaG9tZWFzc2lzdGFudC5oZWxwZXJzLmVudGl0eV9wbGF0Zm9ybSBpbXBvcnQgQWRkRW50aXRpZXNDYWxsYmFjawoKZnJvbSAuY29uc3QgaW1wb3J0IERPTUFJTgpmcm9tIC5jb29yZGluYXRvciBpbXBvcnQgWm5kZGNDb29yZGluYXRvcgpmcm9tIC5lbnRpdHkgaW1wb3J0IFpuZGRjRW50aXR5CmZyb20gLmdlbyBpbXBvcnQgd2dzODRfb3NtX3VybAoKCmFzeW5jIGRlZiBhc3luY19zZXR1cF9lbnRyeSgKICAgIGhhc3M6IEhvbWVBc3Npc3RhbnQsCiAgICBlbnRyeTogQ29uZmlnRW50cnksCiAgICBhc3luY19hZGRfZW50aXRpZXM6IEFkZEVudGl0aWVzQ2FsbGJhY2ssCikgLT4gTm9uZToKICAgIGNvb3JkaW5hdG9yOiBabmRkY0Nvb3JkaW5hdG9yID0gaGFzcy5kYXRhW0RPTUFJTl1bZW50cnkuZW50cnlfaWRdCiAgICBhc3luY19hZGRfZW50aXRpZXMoW1puZGRjVHJhY2tlcihjb29yZGluYXRvcildKQoKCmNsYXNzIFpuZGRjVHJhY2tlcihabmRkY0VudGl0eSwgVHJhY2tlckVudGl0eSk6CiAgICBfYXR0cl9zb3VyY2VfdHlwZSA9IFNvdXJjZVR5cGUuR1BTCiAgICBfYXR0cl9pY29uID0gIm1kaTptYXAtbWFya2VyLXJhZGl1cyIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29vcmRpbmF0b3I6IFpuZGRjQ29vcmRpbmF0b3IpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhjb29yZGluYXRvciwgInRyYWNrZXIiLCAi5b2T5YmN5L2N572uIikKCiAgICBAcHJvcGVydHkKICAgIGRlZiBsYXRpdHVkZShzZWxmKSAtPiBmbG9hdCB8IE5vbmU6CiAgICAgICAgcmV0dXJuIHNlbGYuY29vcmRpbmF0b3IubGF0aXR1ZGUKCiAgICBAcHJvcGVydHkKICAgIGRlZiBsb25naXR1ZGUoc2VsZikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHJldHVybiBzZWxmLmNvb3JkaW5hdG9yLmxvbmdpdHVkZQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGxvY2F0aW9uX2FjY3VyYWN5KHNlbGYpIC0+IGludDoKICAgICAgICByZXR1cm4gMAoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGV4dHJhX3N0YXRlX2F0dHJpYnV0ZXMoc2VsZikgLT4gZGljdFtzdHIsIEFueV06CiAgICAgICAgc3RhdHVzID0gc2VsZi5jb29yZGluYXRvci5zdGF0dXMKICAgICAgICBnY2pfbG9uLCBnY2pfbGF0ID0gc2VsZi5jb29yZGluYXRvci5fZ2NqCiAgICAgICAgbGF0LCBsb24gPSBzZWxmLmNvb3JkaW5hdG9yLmxhdGl0dWRlLCBzZWxmLmNvb3JkaW5hdG9yLmxvbmdpdHVkZQogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJhZGRyZXNzIjogc2VsZi5jb29yZGluYXRvci5kYXRhLmdldCgiYWRkcmVzcyIpLAogICAgICAgICAgICAiY29vcmRpbmF0ZV9zeXN0ZW0iOiAiV0dTLTg0IiwKICAgICAgICAgICAgIm1hcF91cmwiOiB3Z3M4NF9vc21fdXJsKGxvbiwgbGF0KSwKICAgICAgICAgICAgImdjajAyX2xvbmdpdHVkZSI6IGdjal9sb24sCiAgICAgICAgICAgICJnY2owMl9sYXRpdHVkZSI6IGdjal9sYXQsCiAgICAgICAgICAgICJwb3NfdGltZSI6IHN0YXR1cy5nZXQoInBvc0R0IiksCiAgICAgICAgICAgICJncHNfc2lnbmFsIjogc3RhdHVzLmdldCgiZ3BzU2lnbmFsIiksCiAgICAgICAgICAgICJnc21fc2lnbmFsIjogc3RhdHVzLmdldCgiZ3NtU2lnbmFsIiksCiAgICAgICAgICAgICJsb2NrZWQiOiBzZWxmLmNvb3JkaW5hdG9yLmlzX2xvY2tlZCwKICAgICAgICAgICAgIm9ubGluZSI6IHNlbGYuY29vcmRpbmF0b3IuaXNfb25saW5lLAogICAgICAgIH0K
+"""设备追踪：车辆 GPS 位置（可直接显示在 HA 地图上）。"""
+
+from __future__ import annotations
+
+from typing import Any
+
+from homeassistant.components.device_tracker import SourceType, TrackerEntity
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.entity_platform import AddEntitiesCallback
+
+from .const import DOMAIN
+from .coordinator import ZnddcCoordinator
+from .entity import ZnddcEntity
+from .geo import wgs84_osm_url
+
+
+async def async_setup_entry(
+    hass: HomeAssistant,
+    entry: ConfigEntry,
+    async_add_entities: AddEntitiesCallback,
+) -> None:
+    coordinator: ZnddcCoordinator = hass.data[DOMAIN][entry.entry_id]
+    async_add_entities([ZnddcTracker(coordinator)])
+
+
+class ZnddcTracker(ZnddcEntity, TrackerEntity):
+    _attr_source_type = SourceType.GPS
+    _attr_icon = "mdi:map-marker-radius"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "tracker", "当前位置")
+
+    @property
+    def latitude(self) -> float | None:
+        return self.coordinator.latitude
+
+    @property
+    def longitude(self) -> float | None:
+        return self.coordinator.longitude
+
+    @property
+    def location_accuracy(self) -> int:
+        return 0
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any]:
+        status = self.coordinator.status
+        gcj_lon, gcj_lat = self.coordinator._gcj
+        lat, lon = self.coordinator.latitude, self.coordinator.longitude
+        return {
+            "address": self.coordinator.data.get("address"),
+            "coordinate_system": "WGS-84",
+            "map_url": wgs84_osm_url(lon, lat),
+            "gcj02_longitude": gcj_lon,
+            "gcj02_latitude": gcj_lat,
+            "pos_time": status.get("posDt"),
+            "gps_signal": status.get("gpsSignal"),
+            "gsm_signal": status.get("gsmSignal"),
+            "locked": self.coordinator.is_locked,
+            "online": self.coordinator.is_online,
+        }

@@ -1,1 +1,276 @@
-IiIi6YWN572u5rWB56iL77ya6LSm5Y+35a+G56CB55m75b2VIC0+IOmAieaLqei9pui+huOAgiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGxvZ2dpbmcKaW1wb3J0IHJlCmZyb20gdHlwaW5nIGltcG9ydCBBbnkKCmltcG9ydCB2b2x1cHR1b3VzIGFzIHZvbAoKZnJvbSBob21lYXNzaXN0YW50LmNvbmZpZ19lbnRyaWVzIGltcG9ydCBDb25maWdFbnRyeSwgQ29uZmlnRmxvdywgT3B0aW9uc0Zsb3cKZnJvbSBob21lYXNzaXN0YW50LmNvcmUgaW1wb3J0IGNhbGxiYWNrCmZyb20gaG9tZWFzc2lzdGFudC5kYXRhX2VudHJ5X2Zsb3cgaW1wb3J0IEZsb3dSZXN1bHQKZnJvbSBob21lYXNzaXN0YW50LmhlbHBlcnMuYWlvaHR0cF9jbGllbnQgaW1wb3J0IGFzeW5jX2dldF9jbGllbnRzZXNzaW9uCgpmcm9tIC5hcGkgaW1wb3J0IFpuZGRjQXBpLCBabmRkY0F1dGhFcnJvciwgWm5kZGNDYW5ub3RDb25uZWN0LCBabmRkY0Vycm9yCmZyb20gLmNvbnN0IGltcG9ydCAoCiAgICBDT05GX0FDQ09VTlQsCiAgICBDT05GX0FERFJFU1NfTE9PS1VQLAogICAgQ09ORl9MT0dJTl9UWVBFLAogICAgQ09ORl9NQUNISU5FX05BTUUsCiAgICBDT05GX01BQ0hJTkVfTk8sCiAgICBDT05GX1BBU1NXT1JELAogICAgQ09ORl9TQ0FOX0lOVEVSVkFMLAogICAgREVGQVVMVF9BRERSRVNTX0xPT0tVUCwKICAgIERFRkFVTFRfTE9HSU5fVFlQRSwKICAgIERFRkFVTFRfU0NBTl9JTlRFUlZBTCwKICAgIERPTUFJTiwKICAgIExPR0lOX1RZUEVTLAogICAgTE9HSU5fVFlQRV9FTUFJTCwKICAgIExPR0lOX1RZUEVfUEhPTkUsCiAgICBNQVhfU0NBTl9JTlRFUlZBTCwKICAgIE1JTl9TQ0FOX0lOVEVSVkFMLAogICAgTkFNRSwKKQoKX0xPR0dFUiA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9fbmFtZV9fKQoKCmRlZiBfbWFjaGluZV9sYWJlbChpdGVtOiBkaWN0W3N0ciwgQW55XSkgLT4gc3RyOgogICAgbWFjaGluZV9ubyA9IHN0cihpdGVtLmdldCgibWFjaGluZU5vIikgb3IgIiIpLnN0cmlwKCkKICAgIG5pY2sgPSAoCiAgICAgICAgaXRlbS5nZXQoIm5pY2tOYW1lIikKICAgICAgICBvciBpdGVtLmdldCgibWFjaGluZU5hbWUiKQogICAgICAgIG9yIGl0ZW0uZ2V0KCJtYWNoaW5lTW9kZWwiKQogICAgICAgIG9yIE5BTUUKICAgICkKICAgIHJldHVybiBmIntuaWNrfSAoe21hY2hpbmVfbm99KSIgaWYgbWFjaGluZV9ubyBlbHNlIHN0cihuaWNrKQoKCmRlZiBfbWFjaGluZV9uYW1lKGl0ZW06IGRpY3Rbc3RyLCBBbnldKSAtPiBzdHI6CiAgICBtYWNoaW5lX25vID0gc3RyKGl0ZW0uZ2V0KCJtYWNoaW5lTm8iKSBvciAiIikuc3RyaXAoKQogICAgcmV0dXJuIHN0cihpdGVtLmdldCgibmlja05hbWUiKSBvciBpdGVtLmdldCgibWFjaGluZU5hbWUiKSBvciBmIueUteWKqOi9piB7bWFjaGluZV9ub30iKQoKCmNsYXNzIFpuZGRjQ29uZmlnRmxvdyhDb25maWdGbG93LCBkb21haW49RE9NQUlOKToKICAgICIiIua3u+WKoOi0puWPt+OAgiIiIgoKICAgIFZFUlNJT04gPSAxCgogICAgZGVmIF9faW5pdF9fKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fYWNjb3VudCA9ICIiCiAgICAgICAgc2VsZi5fcGFzc3dvcmQgPSAiIgogICAgICAgIHNlbGYuX2xvZ2luX3R5cGUgPSBERUZBVUxUX0xPR0lOX1RZUEUKICAgICAgICBzZWxmLl9kZXZpY2VzOiBsaXN0W2RpY3Rbc3RyLCBBbnldXSA9IFtdCgogICAgYXN5bmMgZGVmIGFzeW5jX3N0ZXBfdXNlcigKICAgICAgICBzZWxmLCB1c2VyX2lucHV0OiBkaWN0W3N0ciwgQW55XSB8IE5vbmUgPSBOb25lCiAgICApIC0+IEZsb3dSZXN1bHQ6CiAgICAgICAgZXJyb3JzOiBkaWN0W3N0ciwgc3RyXSA9IHt9CgogICAgICAgIGlmIHVzZXJfaW5wdXQgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIGFjY291bnQgPSB1c2VyX2lucHV0W0NPTkZfQUNDT1VOVF0uc3RyaXAoKQogICAgICAgICAgICBwYXNzd29yZCA9IHVzZXJfaW5wdXRbQ09ORl9QQVNTV09SRF0KICAgICAgICAgICAgbG9naW5fdHlwZSA9IHVzZXJfaW5wdXQuZ2V0KENPTkZfTE9HSU5fVFlQRSwgREVGQVVMVF9MT0dJTl9UWVBFKQoKICAgICAgICAgICAgaWYgbG9naW5fdHlwZSA9PSBMT0dJTl9UWVBFX1BIT05FIGFuZCBub3QgcmUuZnVsbG1hdGNoKHIiMVxkezEwfSIsIGFjY291bnQpOgogICAgICAgICAgICAgICAgZXJyb3JzWyJiYXNlIl0gPSAiaW52YWxpZF9hY2NvdW50IgogICAgICAgICAgICBlbGlmIGxvZ2luX3R5cGUgPT0gTE9HSU5fVFlQRV9FTUFJTCBhbmQgbm90IHJlLmZ1bGxtYXRjaCgKICAgICAgICAgICAgICAgIHIiW15AXHNdK0BbXkBcc10rXC5bXkBcc10rIiwgYWNjb3VudAogICAgICAgICAgICApOgogICAgICAgICAgICAgICAgZXJyb3JzWyJiYXNlIl0gPSAiaW52YWxpZF9hY2NvdW50IgogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgc2Vzc2lvbiA9IGFzeW5jX2dldF9jbGllbnRzZXNzaW9uKHNlbGYuaGFzcykKICAgICAgICAgICAgICAgIGFwaSA9IFpuZGRjQXBpKHNlc3Npb24sIGFjY291bnQsIHBhc3N3b3JkLCBsb2dpbl90eXBlKQogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIGRldmljZXMgPSBhd2FpdCBhcGkuYXN5bmNfZ2V0X2RldmljZXMoKQogICAgICAgICAgICAgICAgZXhjZXB0IFpuZGRjQXV0aEVycm9yOgogICAgICAgICAgICAgICAgICAgIGVycm9yc1siYmFzZSJdID0gImludmFsaWRfYXV0aCIKICAgICAgICAgICAgICAgIGV4Y2VwdCBabmRkY0Nhbm5vdENvbm5lY3Q6CiAgICAgICAgICAgICAgICAgICAgZXJyb3JzWyJiYXNlIl0gPSAiY2Fubm90X2Nvbm5lY3QiCiAgICAgICAgICAgICAgICBleGNlcHQgWm5kZGNFcnJvciBhcyBlcnI6CiAgICAgICAgICAgICAgICAgICAgX0xPR0dFUi53YXJuaW5nKCLojrflj5bovabovobliJfooajlpLHotKU6ICVzIiwgZXJyKQogICAgICAgICAgICAgICAgICAgIGVycm9yc1siYmFzZSJdID0gInVua25vd24iCiAgICAgICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOiAgIyBub3FhOiBCTEUwMDEKICAgICAgICAgICAgICAgICAgICBfTE9HR0VSLmV4Y2VwdGlvbigi55m75b2V5rWL6K+V5byC5bi4IikKICAgICAgICAgICAgICAgICAgICBlcnJvcnNbImJhc2UiXSA9ICJ1bmtub3duIgogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBpZiBub3QgZGV2aWNlczoKICAgICAgICAgICAgICAgICAgICAgICAgZXJyb3JzWyJiYXNlIl0gPSAibm9fZGV2aWNlIgogICAgICAgICAgICAgICAgICAgIGVsaWYgbGVuKGRldmljZXMpID09IDE6CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBhd2FpdCBzZWxmLl9hc3luY19jcmVhdGUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhY2NvdW50LCBwYXNzd29yZCwgbG9naW5fdHlwZSwgZGV2aWNlc1swXQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5fYWNjb3VudCA9IGFjY291bnQKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5fcGFzc3dvcmQgPSBwYXNzd29yZAogICAgICAgICAgICAgICAgICAgICAgICBzZWxmLl9sb2dpbl90eXBlID0gbG9naW5fdHlwZQogICAgICAgICAgICAgICAgICAgICAgICBzZWxmLl9kZXZpY2VzID0gZGV2aWNlcwogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gYXdhaXQgc2VsZi5hc3luY19zdGVwX3NlbGVjdF9tYWNoaW5lKCkKCiAgICAgICAgcmV0dXJuIHNlbGYuYXN5bmNfc2hvd19mb3JtKAogICAgICAgICAgICBzdGVwX2lkPSJ1c2VyIiwKICAgICAgICAgICAgZGF0YV9zY2hlbWE9dm9sLlNjaGVtYSgKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB2b2wuUmVxdWlyZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfTE9HSU5fVFlQRSwgZGVmYXVsdD1ERUZBVUxUX0xPR0lOX1RZUEUKICAgICAgICAgICAgICAgICAgICApOiB2b2wuSW4oTE9HSU5fVFlQRVMpLAogICAgICAgICAgICAgICAgICAgIHZvbC5SZXF1aXJlZChDT05GX0FDQ09VTlQpOiBzdHIsCiAgICAgICAgICAgICAgICAgICAgdm9sLlJlcXVpcmVkKENPTkZfUEFTU1dPUkQpOiBzdHIsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIGVycm9ycz1lcnJvcnMsCiAgICAgICAgICAgIGRlc2NyaXB0aW9uX3BsYWNlaG9sZGVycz17Im5hbWUiOiBOQU1FfSwKICAgICAgICApCgogICAgYXN5bmMgZGVmIGFzeW5jX3N0ZXBfc2VsZWN0X21hY2hpbmUoCiAgICAgICAgc2VsZiwgdXNlcl9pbnB1dDogZGljdFtzdHIsIEFueV0gfCBOb25lID0gTm9uZQogICAgKSAtPiBGbG93UmVzdWx0OgogICAgICAgIGlmIHVzZXJfaW5wdXQgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIG1hY2hpbmVfbm8gPSB1c2VyX2lucHV0W0NPTkZfTUFDSElORV9OT10KICAgICAgICAgICAgaXRlbSA9IG5leHQoCiAgICAgICAgICAgICAgICAoCiAgICAgICAgICAgICAgICAgICAgZGV2CiAgICAgICAgICAgICAgICAgICAgZm9yIGRldiBpbiBzZWxmLl9kZXZpY2VzCiAgICAgICAgICAgICAgICAgICAgaWYgc3RyKGRldi5nZXQoIm1hY2hpbmVObyIpKSA9PSBtYWNoaW5lX25vCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgeyJtYWNoaW5lTm8iOiBtYWNoaW5lX25vfSwKICAgICAgICAgICAgKQogICAgICAgICAgICByZXR1cm4gYXdhaXQgc2VsZi5fYXN5bmNfY3JlYXRlKAogICAgICAgICAgICAgICAgc2VsZi5fYWNjb3VudCwgc2VsZi5fcGFzc3dvcmQsIHNlbGYuX2xvZ2luX3R5cGUsIGl0ZW0KICAgICAgICAgICAgKQoKICAgICAgICBvcHRpb25zID0gewogICAgICAgICAgICBzdHIoZGV2LmdldCgibWFjaGluZU5vIikpOiBfbWFjaGluZV9sYWJlbChkZXYpIGZvciBkZXYgaW4gc2VsZi5fZGV2aWNlcwogICAgICAgIH0KICAgICAgICByZXR1cm4gc2VsZi5hc3luY19zaG93X2Zvcm0oCiAgICAgICAgICAgIHN0ZXBfaWQ9InNlbGVjdF9tYWNoaW5lIiwKICAgICAgICAgICAgZGF0YV9zY2hlbWE9dm9sLlNjaGVtYSh7dm9sLlJlcXVpcmVkKENPTkZfTUFDSElORV9OTyk6IHZvbC5JbihvcHRpb25zKX0pLAogICAgICAgICkKCiAgICBhc3luYyBkZWYgX2FzeW5jX2NyZWF0ZSgKICAgICAgICBzZWxmLAogICAgICAgIGFjY291bnQ6IHN0ciwKICAgICAgICBwYXNzd29yZDogc3RyLAogICAgICAgIGxvZ2luX3R5cGU6IHN0ciwKICAgICAgICBpdGVtOiBkaWN0W3N0ciwgQW55XSwKICAgICkgLT4gRmxvd1Jlc3VsdDoKICAgICAgICBtYWNoaW5lX25vID0gc3RyKGl0ZW0uZ2V0KCJtYWNoaW5lTm8iKSBvciAiIikuc3RyaXAoKQogICAgICAgIGF3YWl0IHNlbGYuYXN5bmNfc2V0X3VuaXF1ZV9pZChtYWNoaW5lX25vKQogICAgICAgIHNlbGYuX2Fib3J0X2lmX3VuaXF1ZV9pZF9jb25maWd1cmVkKCkKICAgICAgICByZXR1cm4gc2VsZi5hc3luY19jcmVhdGVfZW50cnkoCiAgICAgICAgICAgIHRpdGxlPV9tYWNoaW5lX25hbWUoaXRlbSksCiAgICAgICAgICAgIGRhdGE9ewogICAgICAgICAgICAgICAgQ09ORl9BQ0NPVU5UOiBhY2NvdW50LAogICAgICAgICAgICAgICAgQ09ORl9QQVNTV09SRDogcGFzc3dvcmQsCiAgICAgICAgICAgICAgICBDT05GX0xPR0lOX1RZUEU6IGxvZ2luX3R5cGUsCiAgICAgICAgICAgICAgICBDT05GX01BQ0hJTkVfTk86IG1hY2hpbmVfbm8sCiAgICAgICAgICAgICAgICBDT05GX01BQ0hJTkVfTkFNRTogX21hY2hpbmVfbmFtZShpdGVtKSwKICAgICAgICAgICAgfSwKICAgICAgICApCgogICAgYXN5bmMgZGVmIGFzeW5jX3N0ZXBfcmVhdXRoKAogICAgICAgIHNlbGYsIGVudHJ5X2RhdGE6IGRpY3Rbc3RyLCBBbnldIHwgTm9uZSA9IE5vbmUKICAgICkgLT4gRmxvd1Jlc3VsdDoKICAgICAgICByZXR1cm4gYXdhaXQgc2VsZi5hc3luY19zdGVwX3JlYXV0aF9jb25maXJtKCkKCiAgICBhc3luYyBkZWYgYXN5bmNfc3RlcF9yZWF1dGhfY29uZmlybSgKICAgICAgICBzZWxmLCB1c2VyX2lucHV0OiBkaWN0W3N0ciwgQW55XSB8IE5vbmUgPSBOb25lCiAgICApIC0+IEZsb3dSZXN1bHQ6CiAgICAgICAgZW50cnk6IENvbmZpZ0VudHJ5IHwgTm9uZSA9IHNlbGYuaGFzcy5jb25maWdfZW50cmllcy5hc3luY19nZXRfZW50cnkoCiAgICAgICAgICAgIHNlbGYuY29udGV4dFsiZW50cnlfaWQiXQogICAgICAgICkKICAgICAgICBpZiBlbnRyeSBpcyBOb25lOgogICAgICAgICAgICByZXR1cm4gc2VsZi5hc3luY19hYm9ydChyZWFzb249InJlYXV0aF9mYWlsZWQiKQoKICAgICAgICBlcnJvcnM6IGRpY3Rbc3RyLCBzdHJdID0ge30KICAgICAgICBpZiB1c2VyX2lucHV0IGlzIG5vdCBOb25lOgogICAgICAgICAgICBzZXNzaW9uID0gYXN5bmNfZ2V0X2NsaWVudHNlc3Npb24oc2VsZi5oYXNzKQogICAgICAgICAgICBsb2dpbl90eXBlID0gdXNlcl9pbnB1dC5nZXQoCiAgICAgICAgICAgICAgICBDT05GX0xPR0lOX1RZUEUsIGVudHJ5LmRhdGEuZ2V0KENPTkZfTE9HSU5fVFlQRSwgREVGQVVMVF9MT0dJTl9UWVBFKQogICAgICAgICAgICApCiAgICAgICAgICAgIGFwaSA9IFpuZGRjQXBpKAogICAgICAgICAgICAgICAgc2Vzc2lvbiwKICAgICAgICAgICAgICAgIHVzZXJfaW5wdXRbQ09ORl9BQ0NPVU5UXSwKICAgICAgICAgICAgICAgIHVzZXJfaW5wdXRbQ09ORl9QQVNTV09SRF0sCiAgICAgICAgICAgICAgICBsb2dpbl90eXBlLAogICAgICAgICAgICApCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGF3YWl0IGFwaS5hc3luY19sb2dpbigpCiAgICAgICAgICAgIGV4Y2VwdCBabmRkY0F1dGhFcnJvcjoKICAgICAgICAgICAgICAgIGVycm9yc1siYmFzZSJdID0gImludmFsaWRfYXV0aCIKICAgICAgICAgICAgZXhjZXB0IFpuZGRjQ2Fubm90Q29ubmVjdDoKICAgICAgICAgICAgICAgIGVycm9yc1siYmFzZSJdID0gImNhbm5vdF9jb25uZWN0IgogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOiAgIyBub3FhOiBCTEUwMDEKICAgICAgICAgICAgICAgIF9MT0dHRVIuZXhjZXB0aW9uKCLph43mlrDorqTor4HlvILluLgiKQogICAgICAgICAgICAgICAgZXJyb3JzWyJiYXNlIl0gPSAidW5rbm93biIKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIG5ld19kYXRhID0gZGljdChlbnRyeS5kYXRhKQogICAgICAgICAgICAgICAgbmV3X2RhdGFbQ09ORl9BQ0NPVU5UXSA9IHVzZXJfaW5wdXRbQ09ORl9BQ0NPVU5UXS5zdHJpcCgpCiAgICAgICAgICAgICAgICBuZXdfZGF0YVtDT05GX1BBU1NXT1JEXSA9IHVzZXJfaW5wdXRbQ09ORl9QQVNTV09SRF0KICAgICAgICAgICAgICAgIG5ld19kYXRhW0NPTkZfTE9HSU5fVFlQRV0gPSBsb2dpbl90eXBlCiAgICAgICAgICAgICAgICByZXR1cm4gc2VsZi5hc3luY191cGRhdGVfcmVsb2FkX2FuZF9hYm9ydCgKICAgICAgICAgICAgICAgICAgICBlbnRyeSwKICAgICAgICAgICAgICAgICAgICBkYXRhPW5ld19kYXRhLAogICAgICAgICAgICAgICAgICAgIHJlYXNvbj0icmVhdXRoX3N1Y2Nlc3NmdWwiLAogICAgICAgICAgICAgICAgKQoKICAgICAgICByZXR1cm4gc2VsZi5hc3luY19zaG93X2Zvcm0oCiAgICAgICAgICAgIHN0ZXBfaWQ9InJlYXV0aF9jb25maXJtIiwKICAgICAgICAgICAgZGF0YV9zY2hlbWE9dm9sLlNjaGVtYSgKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB2b2wuUmVxdWlyZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfTE9HSU5fVFlQRSwKICAgICAgICAgICAgICAgICAgICAgICAgZGVmYXVsdD1lbnRyeS5kYXRhLmdldChDT05GX0xPR0lOX1RZUEUsIERFRkFVTFRfTE9HSU5fVFlQRSksCiAgICAgICAgICAgICAgICAgICAgKTogdm9sLkluKExPR0lOX1RZUEVTKSwKICAgICAgICAgICAgICAgICAgICB2b2wuUmVxdWlyZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfQUNDT1VOVCwgZGVmYXVsdD1lbnRyeS5kYXRhLmdldChDT05GX0FDQ09VTlQsICIiKQogICAgICAgICAgICAgICAgICAgICk6IHN0ciwKICAgICAgICAgICAgICAgICAgICB2b2wuUmVxdWlyZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfUEFTU1dPUkQsIGRlZmF1bHQ9ZW50cnkuZGF0YS5nZXQoQ09ORl9QQVNTV09SRCwgIiIpCiAgICAgICAgICAgICAgICAgICAgKTogc3RyLAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApLAogICAgICAgICAgICBlcnJvcnM9ZXJyb3JzLAogICAgICAgICkKCiAgICBAc3RhdGljbWV0aG9kCiAgICBAY2FsbGJhY2sKICAgIGRlZiBhc3luY19nZXRfb3B0aW9uc19mbG93KGNvbmZpZ19lbnRyeTogQ29uZmlnRW50cnkpIC0+IE9wdGlvbnNGbG93OgogICAgICAgIHJldHVybiBabmRkY09wdGlvbnNGbG93KGNvbmZpZ19lbnRyeSkKCgpjbGFzcyBabmRkY09wdGlvbnNGbG93KE9wdGlvbnNGbG93KToKICAgICIiIui9ruivoumXtOmalOS4juWcsOWdgOWPjeafpeOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb25maWdfZW50cnk6IENvbmZpZ0VudHJ5KSAtPiBOb25lOgogICAgICAgIHNlbGYuX2VudHJ5ID0gY29uZmlnX2VudHJ5CgogICAgYXN5bmMgZGVmIGFzeW5jX3N0ZXBfaW5pdCgKICAgICAgICBzZWxmLCB1c2VyX2lucHV0OiBkaWN0W3N0ciwgQW55XSB8IE5vbmUgPSBOb25lCiAgICApIC0+IEZsb3dSZXN1bHQ6CiAgICAgICAgaWYgdXNlcl9pbnB1dCBpcyBub3QgTm9uZToKICAgICAgICAgICAgcmV0dXJuIHNlbGYuYXN5bmNfY3JlYXRlX2VudHJ5KHRpdGxlPSIiLCBkYXRhPXVzZXJfaW5wdXQpCgogICAgICAgIG9wdGlvbnMgPSBzZWxmLl9lbnRyeS5vcHRpb25zCiAgICAgICAgcmV0dXJuIHNlbGYuYXN5bmNfc2hvd19mb3JtKAogICAgICAgICAgICBzdGVwX2lkPSJpbml0IiwKICAgICAgICAgICAgZGF0YV9zY2hlbWE9dm9sLlNjaGVtYSgKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB2b2wuT3B0aW9uYWwoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfU0NBTl9JTlRFUlZBTCwKICAgICAgICAgICAgICAgICAgICAgICAgZGVmYXVsdD1vcHRpb25zLmdldChDT05GX1NDQU5fSU5URVJWQUwsIERFRkFVTFRfU0NBTl9JTlRFUlZBTCksCiAgICAgICAgICAgICAgICAgICAgKTogdm9sLkFsbCgKICAgICAgICAgICAgICAgICAgICAgICAgdm9sLkNvZXJjZShpbnQpLAogICAgICAgICAgICAgICAgICAgICAgICB2b2wuUmFuZ2UobWluPU1JTl9TQ0FOX0lOVEVSVkFMLCBtYXg9TUFYX1NDQU5fSU5URVJWQUwpLAogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgdm9sLk9wdGlvbmFsKAogICAgICAgICAgICAgICAgICAgICAgICBDT05GX0FERFJFU1NfTE9PS1VQLAogICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0PW9wdGlvbnMuZ2V0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9BRERSRVNTX0xPT0tVUCwgREVGQVVMVF9BRERSRVNTX0xPT0tVUAogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICk6IGJvb2wsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICksCiAgICAgICAgKQo=
+"""配置流程：账号密码登录 -> 选择车辆。"""
+
+from __future__ import annotations
+
+import logging
+import re
+from typing import Any
+
+import voluptuous as vol
+
+from homeassistant.config_entries import ConfigEntry, ConfigFlow, OptionsFlow
+from homeassistant.core import callback
+from homeassistant.data_entry_flow import FlowResult
+from homeassistant.helpers.aiohttp_client import async_get_clientsession
+
+from .api import ZnddcApi, ZnddcAuthError, ZnddcCannotConnect, ZnddcError
+from .const import (
+    CONF_ACCOUNT,
+    CONF_ADDRESS_LOOKUP,
+    CONF_LOGIN_TYPE,
+    CONF_MACHINE_NAME,
+    CONF_MACHINE_NO,
+    CONF_PASSWORD,
+    CONF_SCAN_INTERVAL,
+    DEFAULT_ADDRESS_LOOKUP,
+    DEFAULT_LOGIN_TYPE,
+    DEFAULT_SCAN_INTERVAL,
+    DOMAIN,
+    LOGIN_TYPES,
+    LOGIN_TYPE_EMAIL,
+    LOGIN_TYPE_PHONE,
+    MAX_SCAN_INTERVAL,
+    MIN_SCAN_INTERVAL,
+    NAME,
+)
+
+_LOGGER = logging.getLogger(__name__)
+
+
+def _machine_label(item: dict[str, Any]) -> str:
+    machine_no = str(item.get("machineNo") or "").strip()
+    nick = (
+        item.get("nickName")
+        or item.get("machineName")
+        or item.get("machineModel")
+        or NAME
+    )
+    return f"{nick} ({machine_no})" if machine_no else str(nick)
+
+
+def _machine_name(item: dict[str, Any]) -> str:
+    machine_no = str(item.get("machineNo") or "").strip()
+    return str(item.get("nickName") or item.get("machineName") or f"电动车 {machine_no}")
+
+
+class ZnddcConfigFlow(ConfigFlow, domain=DOMAIN):
+    """添加账号。"""
+
+    VERSION = 1
+
+    def __init__(self) -> None:
+        self._account = ""
+        self._password = ""
+        self._login_type = DEFAULT_LOGIN_TYPE
+        self._devices: list[dict[str, Any]] = []
+
+    async def async_step_user(
+        self, user_input: dict[str, Any] | None = None
+    ) -> FlowResult:
+        errors: dict[str, str] = {}
+
+        if user_input is not None:
+            account = user_input[CONF_ACCOUNT].strip()
+            password = user_input[CONF_PASSWORD]
+            login_type = user_input.get(CONF_LOGIN_TYPE, DEFAULT_LOGIN_TYPE)
+
+            if login_type == LOGIN_TYPE_PHONE and not re.fullmatch(r"1\d{10}", account):
+                errors["base"] = "invalid_account"
+            elif login_type == LOGIN_TYPE_EMAIL and not re.fullmatch(
+                r"[^@\s]+@[^@\s]+\.[^@\s]+", account
+            ):
+                errors["base"] = "invalid_account"
+            else:
+                session = async_get_clientsession(self.hass)
+                api = ZnddcApi(session, account, password, login_type)
+                try:
+                    devices = await api.async_get_devices()
+                except ZnddcAuthError:
+                    errors["base"] = "invalid_auth"
+                except ZnddcCannotConnect:
+                    errors["base"] = "cannot_connect"
+                except ZnddcError as err:
+                    _LOGGER.warning("获取车辆列表失败: %s", err)
+                    errors["base"] = "unknown"
+                except Exception:  # noqa: BLE001
+                    _LOGGER.exception("登录测试异常")
+                    errors["base"] = "unknown"
+                else:
+                    if not devices:
+                        errors["base"] = "no_device"
+                    elif len(devices) == 1:
+                        return await self._async_create(
+                            account, password, login_type, devices[0]
+                        )
+                    else:
+                        self._account = account
+                        self._password = password
+                        self._login_type = login_type
+                        self._devices = devices
+                        return await self.async_step_select_machine()
+
+        return self.async_show_form(
+            step_id="user",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(
+                        CONF_LOGIN_TYPE, default=DEFAULT_LOGIN_TYPE
+                    ): vol.In(LOGIN_TYPES),
+                    vol.Required(CONF_ACCOUNT): str,
+                    vol.Required(CONF_PASSWORD): str,
+                }
+            ),
+            errors=errors,
+            description_placeholders={"name": NAME},
+        )
+
+    async def async_step_select_machine(
+        self, user_input: dict[str, Any] | None = None
+    ) -> FlowResult:
+        if user_input is not None:
+            machine_no = user_input[CONF_MACHINE_NO]
+            item = next(
+                (
+                    dev
+                    for dev in self._devices
+                    if str(dev.get("machineNo")) == machine_no
+                ),
+                {"machineNo": machine_no},
+            )
+            return await self._async_create(
+                self._account, self._password, self._login_type, item
+            )
+
+        options = {
+            str(dev.get("machineNo")): _machine_label(dev) for dev in self._devices
+        }
+        return self.async_show_form(
+            step_id="select_machine",
+            data_schema=vol.Schema({vol.Required(CONF_MACHINE_NO): vol.In(options)}),
+        )
+
+    async def _async_create(
+        self,
+        account: str,
+        password: str,
+        login_type: str,
+        item: dict[str, Any],
+    ) -> FlowResult:
+        machine_no = str(item.get("machineNo") or "").strip()
+        await self.async_set_unique_id(machine_no)
+        self._abort_if_unique_id_configured()
+        return self.async_create_entry(
+            title=_machine_name(item),
+            data={
+                CONF_ACCOUNT: account,
+                CONF_PASSWORD: password,
+                CONF_LOGIN_TYPE: login_type,
+                CONF_MACHINE_NO: machine_no,
+                CONF_MACHINE_NAME: _machine_name(item),
+            },
+        )
+
+    async def async_step_reauth(
+        self, entry_data: dict[str, Any] | None = None
+    ) -> FlowResult:
+        return await self.async_step_reauth_confirm()
+
+    async def async_step_reauth_confirm(
+        self, user_input: dict[str, Any] | None = None
+    ) -> FlowResult:
+        entry: ConfigEntry | None = self.hass.config_entries.async_get_entry(
+            self.context["entry_id"]
+        )
+        if entry is None:
+            return self.async_abort(reason="reauth_failed")
+
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            session = async_get_clientsession(self.hass)
+            login_type = user_input.get(
+                CONF_LOGIN_TYPE, entry.data.get(CONF_LOGIN_TYPE, DEFAULT_LOGIN_TYPE)
+            )
+            api = ZnddcApi(
+                session,
+                user_input[CONF_ACCOUNT],
+                user_input[CONF_PASSWORD],
+                login_type,
+            )
+            try:
+                await api.async_login()
+            except ZnddcAuthError:
+                errors["base"] = "invalid_auth"
+            except ZnddcCannotConnect:
+                errors["base"] = "cannot_connect"
+            except Exception:  # noqa: BLE001
+                _LOGGER.exception("重新认证异常")
+                errors["base"] = "unknown"
+            else:
+                new_data = dict(entry.data)
+                new_data[CONF_ACCOUNT] = user_input[CONF_ACCOUNT].strip()
+                new_data[CONF_PASSWORD] = user_input[CONF_PASSWORD]
+                new_data[CONF_LOGIN_TYPE] = login_type
+                return self.async_update_reload_and_abort(
+                    entry,
+                    data=new_data,
+                    reason="reauth_successful",
+                )
+
+        return self.async_show_form(
+            step_id="reauth_confirm",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(
+                        CONF_LOGIN_TYPE,
+                        default=entry.data.get(CONF_LOGIN_TYPE, DEFAULT_LOGIN_TYPE),
+                    ): vol.In(LOGIN_TYPES),
+                    vol.Required(
+                        CONF_ACCOUNT, default=entry.data.get(CONF_ACCOUNT, "")
+                    ): str,
+                    vol.Required(
+                        CONF_PASSWORD, default=entry.data.get(CONF_PASSWORD, "")
+                    ): str,
+                }
+            ),
+            errors=errors,
+        )
+
+    @staticmethod
+    @callback
+    def async_get_options_flow(config_entry: ConfigEntry) -> OptionsFlow:
+        return ZnddcOptionsFlow(config_entry)
+
+
+class ZnddcOptionsFlow(OptionsFlow):
+    """轮询间隔与地址反查。"""
+
+    def __init__(self, config_entry: ConfigEntry) -> None:
+        self._entry = config_entry
+
+    async def async_step_init(
+        self, user_input: dict[str, Any] | None = None
+    ) -> FlowResult:
+        if user_input is not None:
+            return self.async_create_entry(title="", data=user_input)
+
+        options = self._entry.options
+        return self.async_show_form(
+            step_id="init",
+            data_schema=vol.Schema(
+                {
+                    vol.Optional(
+                        CONF_SCAN_INTERVAL,
+                        default=options.get(CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL),
+                    ): vol.All(
+                        vol.Coerce(int),
+                        vol.Range(min=MIN_SCAN_INTERVAL, max=MAX_SCAN_INTERVAL),
+                    ),
+                    vol.Optional(
+                        CONF_ADDRESS_LOOKUP,
+                        default=options.get(
+                            CONF_ADDRESS_LOOKUP, DEFAULT_ADDRESS_LOOKUP
+                        ),
+                    ): bool,
+                }
+            ),
+        )

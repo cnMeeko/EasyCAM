@@ -1,1 +1,72 @@
-ewogICJuYW1lIjogIkVhc3lDYW0g5pGE5YOP5aS0IiwKICAiY29uZmlnIjogewogICAgImZsb3dfdGl0bGUiOiAi5re75Yqg5pGE5YOP5aS077yae25hbWV9IiwKICAgICJzdGVwIjogewogICAgICAidXNlciI6IHsKICAgICAgICAidGl0bGUiOiAi6YCJ5oup5o6l5YWl5pa55byPIiwKICAgICAgICAiZGVzY3JpcHRpb24iOiAiUlRTUO+8muebtOaOpeWhq+W3sue7j+efpemBk+eahOaSreaUvuWcsOWdgO+8m09OVklG77ya5aGr5pGE5YOP5aS0IElQIOWSjOi0puWPt++8jOiHquWKqOW4ruS9oOWPluWcsOWdgOOAgiIsCiAgICAgICAgImRhdGEiOiB7CiAgICAgICAgICAidHlwZSI6ICLmjqXlhaXmlrnlvI8iCiAgICAgICAgfSwKICAgICAgICAiZGF0YV9kZXNjcmlwdGlvbiI6IHsKICAgICAgICAgICJ0eXBlIjogIlJUU1Ag5Zyw5Z2A5pyA6YCa55So77ybT05WSUYg6YCC5ZCI5pSv5oyBIE9OVklGIOWNj+iurueahOaRhOWDj+WktC9OVlIiCiAgICAgICAgfQogICAgICB9LAogICAgICAicnRzcCI6IHsKICAgICAgICAidGl0bGUiOiAiUlRTUCDmkYTlg4/lpLQiLAogICAgICAgICJkZXNjcmlwdGlvbiI6ICLloasgUlRTUCDlnLDlnYDvvIzkvovlpoIgcnRzcDovLzE5Mi4xNjguMS42NDo1NTQvc3RyZWFtMSDjgILkv53lrZjliY3kvJrnlKggZmZwcm9iZSDlrp7pmYXov57kuIDmrKHnoa7orqTog73nlKjjgIIiLAogICAgICAgICJkYXRhIjogewogICAgICAgICAgIm5hbWUiOiAi5ZCN56ewIiwKICAgICAgICAgICJzdHJlYW1fdXJsIjogIlJUU1Ag5Zyw5Z2AIiwKICAgICAgICAgICJ1c2VybmFtZSI6ICLnlKjmiLflkI3vvIjlj6/pgInvvIkiLAogICAgICAgICAgInBhc3N3b3JkIjogIuWvhuegge+8iOWPr+mAie+8iSIKICAgICAgICB9CiAgICAgIH0sCiAgICAgICJvbnZpZiI6IHsKICAgICAgICAidGl0bGUiOiAiT05WSUYg5pGE5YOP5aS0IiwKICAgICAgICAiZGVzY3JpcHRpb24iOiAi5aGr5pGE5YOP5aS0IElQ44CB56uv5Y+j5ZKMIE9OVklGIOi0puWPt++8jOezu+e7n+S8muiHquWKqOWPliBSVFNQIOWcsOWdgOS4juiuvuWkh+S/oeaBr+OAgiIsCiAgICAgICAgImRhdGEiOiB7CiAgICAgICAgICAibmFtZSI6ICLlkI3np7AiLAogICAgICAgICAgImhvc3QiOiAiSVAg5Zyw5Z2AIiwKICAgICAgICAgICJwb3J0IjogIk9OVklGIOerr+WPoyIsCiAgICAgICAgICAidXNlcm5hbWUiOiAi55So5oi35ZCNIiwKICAgICAgICAgICJwYXNzd29yZCI6ICLlr4bnoIEiCiAgICAgICAgfQogICAgICB9CiAgICB9LAogICAgImVycm9yIjogewogICAgICAiY2Fubm90X2Nvbm5lY3QiOiAi6L+e5o6l5aSx6LSl77yae2Vycm9yX2RldGFpbH0iLAogICAgICAidW5rbm93biI6ICLlj5HnlJ/mnKrnn6XplJnor68iCiAgICB9LAogICAgImFib3J0IjogewogICAgICAiYWxyZWFkeV9jb25maWd1cmVkIjogIui/meS4quaRhOWDj+WktOW3sue7j+a3u+WKoOi/h+S6hiIKICAgIH0KICB9LAogICJvcHRpb25zIjogewogICAgInN0ZXAiOiB7CiAgICAgICJpbml0IjogewogICAgICAgICJ0aXRsZSI6ICLkv67mlLnmkYTlg4/lpLQiLAogICAgICAgICJkZXNjcmlwdGlvbiI6ICLmlLnkuoblnLDlnYDmiJblr4bnoIHlkI7kvJrph43mlrDov57mjqXpqozor4HvvJvnlZnnqbrooajnpLrkuI3mlLnlr4bnoIHjgIIiLAogICAgICAgICJkYXRhIjogewogICAgICAgICAgIm5hbWUiOiAi5ZCN56ewIiwKICAgICAgICAgICJzdHJlYW1fdXJsIjogIlJUU1Ag5Zyw5Z2AIiwKICAgICAgICAgICJob3N0IjogIklQIOWcsOWdgCIsCiAgICAgICAgICAicG9ydCI6ICJPTlZJRiDnq6/lj6MiLAogICAgICAgICAgInVzZXJuYW1lIjogIueUqOaIt+WQjSIsCiAgICAgICAgICAicGFzc3dvcmQiOiAi5a+G56CBIgogICAgICAgIH0KICAgICAgfQogICAgfSwKICAgICJlcnJvciI6IHsKICAgICAgImNhbm5vdF9jb25uZWN0IjogIui/nuaOpeWksei0pe+8mntlcnJvcl9kZXRhaWx9IgogICAgfQogIH0sCiAgImVudGl0eSI6IHsKICAgICJjYW1lcmEiOiB7CiAgICAgICJlYXN5Y2FtIjogewogICAgICAgICJuYW1lIjogIntuYW1lfSIKICAgICAgfQogICAgfQogIH0KfQo=
+{
+  "name": "EasyCam 摄像头",
+  "config": {
+    "flow_title": "添加摄像头：{name}",
+    "step": {
+      "user": {
+        "title": "选择接入方式",
+        "description": "RTSP：直接填已经知道的播放地址；ONVIF：填摄像头 IP 和账号，自动帮你取地址。",
+        "data": {
+          "type": "接入方式"
+        },
+        "data_description": {
+          "type": "RTSP 地址最通用；ONVIF 适合支持 ONVIF 协议的摄像头/NVR"
+        }
+      },
+      "rtsp": {
+        "title": "RTSP 摄像头",
+        "description": "填 RTSP 地址，例如 rtsp://192.168.1.64:554/stream1 。保存前会用 ffprobe 实际连一次确认能用。",
+        "data": {
+          "name": "名称",
+          "stream_url": "RTSP 地址",
+          "username": "用户名（可选）",
+          "password": "密码（可选）"
+        }
+      },
+      "onvif": {
+        "title": "ONVIF 摄像头",
+        "description": "填摄像头 IP、端口和 ONVIF 账号，系统会自动取 RTSP 地址与设备信息。",
+        "data": {
+          "name": "名称",
+          "host": "IP 地址",
+          "port": "ONVIF 端口",
+          "username": "用户名",
+          "password": "密码"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "连接失败：{error_detail}",
+      "unknown": "发生未知错误"
+    },
+    "abort": {
+      "already_configured": "这个摄像头已经添加过了"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "修改摄像头",
+        "description": "改了地址或密码后会重新连接验证；留空表示不改密码。",
+        "data": {
+          "name": "名称",
+          "stream_url": "RTSP 地址",
+          "host": "IP 地址",
+          "port": "ONVIF 端口",
+          "username": "用户名",
+          "password": "密码"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "连接失败：{error_detail}"
+    }
+  },
+  "entity": {
+    "camera": {
+      "easycam": {
+        "name": "{name}"
+      }
+    }
+  }
+}

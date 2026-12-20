@@ -1,1 +1,340 @@
-IiIi6YWN572u5rWB56iL77ya5re75YqgIC8g5L+u5pS55pGE5YOP5aS0LiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFzeW5jaW8KaW1wb3J0IGxvZ2dpbmcKZnJvbSB0eXBpbmcgaW1wb3J0IEFueQoKaW1wb3J0IHZvbHVwdHVvdXMgYXMgdm9sCmZyb20gaG9tZWFzc2lzdGFudC5jb25maWdfZW50cmllcyBpbXBvcnQgKAogICAgQ29uZmlnRW50cnksCiAgICBDb25maWdGbG93LAogICAgQ29uZmlnRmxvd1Jlc3VsdCwKICAgIE9wdGlvbnNGbG93LAopCmZyb20gaG9tZWFzc2lzdGFudC5jb3JlIGltcG9ydCBjYWxsYmFjawpmcm9tIGhvbWVhc3Npc3RhbnQuaGVscGVycyBpbXBvcnQgc2VsZWN0b3IKCmZyb20gLmNvbnN0IGltcG9ydCAoCiAgICBDT05GX0hPU1QsCiAgICBDT05GX01BTlVGQUNUVVJFUiwKICAgIENPTkZfTU9ERUwsCiAgICBDT05GX05BTUUsCiAgICBDT05GX1BBU1NXT1JELAogICAgQ09ORl9QT1JULAogICAgQ09ORl9TRVJJQUwsCiAgICBDT05GX1NOQVBTSE9UX1VSTCwKICAgIENPTkZfVFlQRSwKICAgIENPTkZfVVJMLAogICAgQ09ORl9VU0VSTkFNRSwKICAgIERFRkFVTFRfTkFNRSwKICAgIERFRkFVTFRfT05WSUZfUE9SVCwKICAgIERPTUFJTiwKICAgIFRZUEVfT05WSUYsCiAgICBUWVBFX1JUU1AsCikKZnJvbSAub252aWYgaW1wb3J0IE9udmlmQ2FtZXJhLCBPbnZpZkVycm9yLCB1cmxfd2l0aF9jcmVkZW50aWFscwoKX0xPR0dFUiA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9fbmFtZV9fKQoKCmFzeW5jIGRlZiBfcHJvYmVfcnRzcCh1cmw6IHN0cikgLT4gc3RyIHwgTm9uZToKICAgICIiIueUqCBmZnByb2JlIOagoemqjCBSVFNQIOWcsOWdgO+8jOi/lOWbnumUmeivr+S/oeaBr+aIliBOb25lLiIiIgogICAgY21kID0gWwogICAgICAgICJmZnByb2JlIiwKICAgICAgICAiLWhpZGVfYmFubmVyIiwKICAgICAgICAiLWxvZ2xldmVsIiwKICAgICAgICAiZXJyb3IiLAogICAgICAgICItcnRzcF90cmFuc3BvcnQiLAogICAgICAgICJ0Y3AiLAogICAgICAgICItdGltZW91dCIsCiAgICAgICAgIjgwMDAwMDAiLAogICAgICAgICItc2VsZWN0X3N0cmVhbXMiLAogICAgICAgICJ2OjAiLAogICAgICAgICItc2hvd19lbnRyaWVzIiwKICAgICAgICAic3RyZWFtPWNvZGVjX25hbWUiLAogICAgICAgICItb2YiLAogICAgICAgICJjc3Y9cD0wIiwKICAgICAgICB1cmwsCiAgICBdCiAgICB0cnk6CiAgICAgICAgcHJvYyA9IGF3YWl0IGFzeW5jaW8uY3JlYXRlX3N1YnByb2Nlc3NfZXhlYygKICAgICAgICAgICAgKmNtZCwKICAgICAgICAgICAgc3Rkb3V0PWFzeW5jaW8uc3VicHJvY2Vzcy5QSVBFLAogICAgICAgICAgICBzdGRlcnI9YXN5bmNpby5zdWJwcm9jZXNzLlBJUEUsCiAgICAgICAgKQogICAgZXhjZXB0IEZpbGVOb3RGb3VuZEVycm9yOgogICAgICAgIHJldHVybiAi57O757uf6YeM5om+5LiN5YiwIGZmcHJvYmUiCiAgICB0cnk6CiAgICAgICAgb3V0LCBlcnIgPSBhd2FpdCBhc3luY2lvLndhaXRfZm9yKHByb2MuY29tbXVuaWNhdGUoKSwgdGltZW91dD0yNSkKICAgIGV4Y2VwdCBUaW1lb3V0RXJyb3I6CiAgICAgICAgcHJvYy5raWxsKCkKICAgICAgICByZXR1cm4gIui/nuaOpei2heaXtiIKICAgIGlmIHByb2MucmV0dXJuY29kZSAhPSAwIG9yIG5vdCBvdXQuc3RyaXAoKToKICAgICAgICByZXR1cm4gKGVyci5kZWNvZGUoZXJyb3JzPSJyZXBsYWNlIikgb3IgIuaXoOazleivu+WPluinhumikea1gSIpLnN0cmlwKClbOjIwMF0KICAgIHJldHVybiBOb25lCgoKY2xhc3MgRWFzeUNhbUNvbmZpZ0Zsb3coQ29uZmlnRmxvdywgZG9tYWluPURPTUFJTik6CiAgICAiIiLmt7vliqDmkYTlg4/lpLTnmoTlkJHlr7wuIiIiCgogICAgVkVSU0lPTiA9IDEKCiAgICBkZWYgX19pbml0X18oc2VsZikgLT4gTm9uZToKICAgICAgICBzZWxmLl9ydHNwX2RhdGE6IGRpY3Rbc3RyLCBBbnldID0ge30KCiAgICBhc3luYyBkZWYgYXN5bmNfc3RlcF91c2VyKAogICAgICAgIHNlbGYsIHVzZXJfaW5wdXQ6IGRpY3Rbc3RyLCBBbnldIHwgTm9uZSA9IE5vbmUKICAgICkgLT4gQ29uZmlnRmxvd1Jlc3VsdDoKICAgICAgICAiIiLlhYjpgInmjqXlhaXmlrnlvI8uIiIiCiAgICAgICAgaWYgdXNlcl9pbnB1dCBpcyBub3QgTm9uZToKICAgICAgICAgICAgaWYgdXNlcl9pbnB1dFtDT05GX1RZUEVdID09IFRZUEVfT05WSUY6CiAgICAgICAgICAgICAgICByZXR1cm4gYXdhaXQgc2VsZi5hc3luY19zdGVwX29udmlmKCkKICAgICAgICAgICAgcmV0dXJuIGF3YWl0IHNlbGYuYXN5bmNfc3RlcF9ydHNwKCkKCiAgICAgICAgcmV0dXJuIHNlbGYuYXN5bmNfc2hvd19mb3JtKAogICAgICAgICAgICBzdGVwX2lkPSJ1c2VyIiwKICAgICAgICAgICAgZGF0YV9zY2hlbWE9dm9sLlNjaGVtYSgKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB2b2wuUmVxdWlyZWQoQ09ORl9UWVBFLCBkZWZhdWx0PVRZUEVfUlRTUCk6IHNlbGVjdG9yLlNlbGVjdFNlbGVjdG9yKAogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3Rvci5TZWxlY3RTZWxlY3RvckNvbmZpZygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbnM9WwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdG9yLlNlbGVjdE9wdGlvbkRpY3QoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlPVRZUEVfUlRTUCwgbGFiZWw9IlJUU1Ag5Zyw5Z2A77yI5pyA6YCa55So77yJIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0b3IuU2VsZWN0T3B0aW9uRGljdCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWU9VFlQRV9PTlZJRiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWw9Ik9OVklGIOaRhOWDj+WktO+8iOiHquWKqOiOt+WPluWcsOWdgO+8iSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIF0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RlPXNlbGVjdG9yLlNlbGVjdFNlbGVjdG9yTW9kZS5MSVNULAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApLAogICAgICAgICkKCiAgICBhc3luYyBkZWYgYXN5bmNfc3RlcF9ydHNwKAogICAgICAgIHNlbGYsIHVzZXJfaW5wdXQ6IGRpY3Rbc3RyLCBBbnldIHwgTm9uZSA9IE5vbmUKICAgICkgLT4gQ29uZmlnRmxvd1Jlc3VsdDoKICAgICAgICAiIiLloavlhpkgUlRTUCDlnLDlnYAuIiIiCiAgICAgICAgZXJyb3JzOiBkaWN0W3N0ciwgc3RyXSA9IHt9CiAgICAgICAgcGxhY2Vob2xkZXJzID0geyJlcnJvcl9kZXRhaWwiOiAiIn0KCiAgICAgICAgaWYgdXNlcl9pbnB1dCBpcyBub3QgTm9uZToKICAgICAgICAgICAgdXJsOiBzdHIgPSB1c2VyX2lucHV0W0NPTkZfVVJMXS5zdHJpcCgpCiAgICAgICAgICAgIHVzZXJuYW1lID0gKHVzZXJfaW5wdXQuZ2V0KENPTkZfVVNFUk5BTUUpIG9yICIiKS5zdHJpcCgpIG9yIE5vbmUKICAgICAgICAgICAgcGFzc3dvcmQgPSB1c2VyX2lucHV0LmdldChDT05GX1BBU1NXT1JEKSBvciBOb25lCiAgICAgICAgICAgIGZpbmFsX3VybCA9IHVybF93aXRoX2NyZWRlbnRpYWxzKHVybCwgdXNlcm5hbWUsIHBhc3N3b3JkKQogICAgICAgICAgICBlcnJvciA9IGF3YWl0IF9wcm9iZV9ydHNwKGZpbmFsX3VybCkKICAgICAgICAgICAgaWYgZXJyb3I6CiAgICAgICAgICAgICAgICBlcnJvcnNbImJhc2UiXSA9ICJjYW5ub3RfY29ubmVjdCIKICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyc1siZXJyb3JfZGV0YWlsIl0gPSBlcnJvcgogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgYXdhaXQgc2VsZi5hc3luY19zZXRfdW5pcXVlX2lkKHVybCkKICAgICAgICAgICAgICAgIHNlbGYuX2Fib3J0X2lmX3VuaXF1ZV9pZF9jb25maWd1cmVkKCkKICAgICAgICAgICAgICAgIHJldHVybiBzZWxmLmFzeW5jX2NyZWF0ZV9lbnRyeSgKICAgICAgICAgICAgICAgICAgICB0aXRsZT11c2VyX2lucHV0W0NPTkZfTkFNRV0sCiAgICAgICAgICAgICAgICAgICAgZGF0YT17CiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfVFlQRTogVFlQRV9SVFNQLAogICAgICAgICAgICAgICAgICAgICAgICBDT05GX05BTUU6IHVzZXJfaW5wdXRbQ09ORl9OQU1FXSwKICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9VUkw6IGZpbmFsX3VybCwKICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9VU0VSTkFNRTogdXNlcm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfUEFTU1dPUkQ6IHBhc3N3b3JkLAogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIHNlbGYuX3J0c3BfZGF0YSA9IHVzZXJfaW5wdXQKCiAgICAgICAgZGVmYXVsdHMgPSBzZWxmLl9ydHNwX2RhdGEgb3Ige30KICAgICAgICByZXR1cm4gc2VsZi5hc3luY19zaG93X2Zvcm0oCiAgICAgICAgICAgIHN0ZXBfaWQ9InJ0c3AiLAogICAgICAgICAgICBkYXRhX3NjaGVtYT12b2wuU2NoZW1hKAogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHZvbC5SZXF1aXJlZCgKICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9OQU1FLCBkZWZhdWx0PWRlZmF1bHRzLmdldChDT05GX05BTUUsIERFRkFVTFRfTkFNRSkKICAgICAgICAgICAgICAgICAgICApOiBzZWxlY3Rvci5UZXh0U2VsZWN0b3IoKSwKICAgICAgICAgICAgICAgICAgICB2b2wuUmVxdWlyZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfVVJMLCBkZWZhdWx0PWRlZmF1bHRzLmdldChDT05GX1VSTCwgInJ0c3A6Ly8iKQogICAgICAgICAgICAgICAgICAgICk6IHNlbGVjdG9yLlRleHRTZWxlY3RvcigKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0b3IuVGV4dFNlbGVjdG9yQ29uZmlnKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdHlwZT1zZWxlY3Rvci5UZXh0U2VsZWN0b3JUeXBlLlVSTAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICB2b2wuT3B0aW9uYWwoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfVVNFUk5BTUUsIGRlZmF1bHQ9ZGVmYXVsdHMuZ2V0KENPTkZfVVNFUk5BTUUsICIiKQogICAgICAgICAgICAgICAgICAgICk6IHNlbGVjdG9yLlRleHRTZWxlY3RvcigpLAogICAgICAgICAgICAgICAgICAgIHZvbC5PcHRpb25hbChDT05GX1BBU1NXT1JELCBkZWZhdWx0PSIiKTogc2VsZWN0b3IuVGV4dFNlbGVjdG9yKAogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3Rvci5UZXh0U2VsZWN0b3JDb25maWcoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlPXNlbGVjdG9yLlRleHRTZWxlY3RvclR5cGUuUEFTU1dPUkQKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIGVycm9ycz1lcnJvcnMsCiAgICAgICAgICAgIGRlc2NyaXB0aW9uX3BsYWNlaG9sZGVycz1wbGFjZWhvbGRlcnMsCiAgICAgICAgKQoKICAgIGFzeW5jIGRlZiBhc3luY19zdGVwX29udmlmKAogICAgICAgIHNlbGYsIHVzZXJfaW5wdXQ6IGRpY3Rbc3RyLCBBbnldIHwgTm9uZSA9IE5vbmUKICAgICkgLT4gQ29uZmlnRmxvd1Jlc3VsdDoKICAgICAgICAiIiLloavlhpkgT05WSUYg5pGE5YOP5aS05L+h5oGv77yM6Ieq5Yqo5Y+W5rWB5Zyw5Z2ALiIiIgogICAgICAgIGVycm9yczogZGljdFtzdHIsIHN0cl0gPSB7fQogICAgICAgIHBsYWNlaG9sZGVycyA9IHsiZXJyb3JfZGV0YWlsIjogIiJ9CgogICAgICAgIGlmIHVzZXJfaW5wdXQgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIGhvc3QgPSB1c2VyX2lucHV0W0NPTkZfSE9TVF0uc3RyaXAoKQogICAgICAgICAgICBwb3J0ID0gaW50KHVzZXJfaW5wdXQuZ2V0KENPTkZfUE9SVCkgb3IgREVGQVVMVF9PTlZJRl9QT1JUKQogICAgICAgICAgICB1c2VybmFtZSA9ICh1c2VyX2lucHV0LmdldChDT05GX1VTRVJOQU1FKSBvciAiIikuc3RyaXAoKSBvciBOb25lCiAgICAgICAgICAgIHBhc3N3b3JkID0gdXNlcl9pbnB1dC5nZXQoQ09ORl9QQVNTV09SRCkgb3IgTm9uZQoKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgYXN5bmMgd2l0aCBPbnZpZkNhbWVyYShob3N0LCBwb3J0LCB1c2VybmFtZSwgcGFzc3dvcmQpIGFzIGNhbToKICAgICAgICAgICAgICAgICAgICBpbmZvID0gYXdhaXQgY2FtLmFzeW5jX2dldF9kZXZpY2VfaW5mbygpCiAgICAgICAgICAgICAgICAgICAgdG9rZW5zID0gYXdhaXQgY2FtLmFzeW5jX2dldF9wcm9maWxlcygpCiAgICAgICAgICAgICAgICAgICAgc3RyZWFtX3VyaSA9IGF3YWl0IGNhbS5hc3luY19nZXRfc3RyZWFtX3VyaSh0b2tlbnNbMF0pCiAgICAgICAgICAgICAgICAgICAgc25hcHNob3RfdXJpID0gYXdhaXQgY2FtLmFzeW5jX2dldF9zbmFwc2hvdF91cmkodG9rZW5zWzBdKQogICAgICAgICAgICBleGNlcHQgT252aWZFcnJvciBhcyBlcnI6CiAgICAgICAgICAgICAgICBlcnJvcnNbImJhc2UiXSA9ICJjYW5ub3RfY29ubmVjdCIKICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyc1siZXJyb3JfZGV0YWlsIl0gPSBzdHIoZXJyKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgdW5pcXVlID0gaW5mby5nZXQoIlNlcmlhbE51bWJlciIpIG9yIGYie2hvc3R9Ontwb3J0fSIKICAgICAgICAgICAgICAgIGF3YWl0IHNlbGYuYXN5bmNfc2V0X3VuaXF1ZV9pZChmIm9udmlmLXt1bmlxdWV9IikKICAgICAgICAgICAgICAgIHNlbGYuX2Fib3J0X2lmX3VuaXF1ZV9pZF9jb25maWd1cmVkKCkKICAgICAgICAgICAgICAgIHJldHVybiBzZWxmLmFzeW5jX2NyZWF0ZV9lbnRyeSgKICAgICAgICAgICAgICAgICAgICB0aXRsZT11c2VyX2lucHV0W0NPTkZfTkFNRV0sCiAgICAgICAgICAgICAgICAgICAgZGF0YT17CiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfVFlQRTogVFlQRV9PTlZJRiwKICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9OQU1FOiB1c2VyX2lucHV0W0NPTkZfTkFNRV0sCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfVVJMOiB1cmxfd2l0aF9jcmVkZW50aWFscygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cmVhbV91cmksIHVzZXJuYW1lLCBwYXNzd29yZAogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBDT05GX1NOQVBTSE9UX1VSTDogc25hcHNob3RfdXJpLAogICAgICAgICAgICAgICAgICAgICAgICBDT05GX1VTRVJOQU1FOiB1c2VybmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9QQVNTV09SRDogcGFzc3dvcmQsCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfSE9TVDogaG9zdCwKICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9QT1JUOiBwb3J0LAogICAgICAgICAgICAgICAgICAgICAgICBDT05GX01BTlVGQUNUVVJFUjogaW5mby5nZXQoIk1hbnVmYWN0dXJlciIpLAogICAgICAgICAgICAgICAgICAgICAgICBDT05GX01PREVMOiBpbmZvLmdldCgiTW9kZWwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgQ09ORl9TRVJJQUw6IGluZm8uZ2V0KCJTZXJpYWxOdW1iZXIiKSwKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgKQoKICAgICAgICByZXR1cm4gc2VsZi5hc3luY19zaG93X2Zvcm0oCiAgICAgICAgICAgIHN0ZXBfaWQ9Im9udmlmIiwKICAgICAgICAgICAgZGF0YV9zY2hlbWE9dm9sLlNjaGVtYSgKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB2b2wuUmVxdWlyZWQoQ09ORl9OQU1FLCBkZWZhdWx0PURFRkFVTFRfTkFNRSk6IHNlbGVjdG9yLlRleHRTZWxlY3RvcigpLAogICAgICAgICAgICAgICAgICAgIHZvbC5SZXF1aXJlZChDT05GX0hPU1QsIGRlZmF1bHQ9IjE5Mi4xNjguMS42NCIpOiBzZWxlY3Rvci5UZXh0U2VsZWN0b3IoKSwKICAgICAgICAgICAgICAgICAgICB2b2wuT3B0aW9uYWwoCiAgICAgICAgICAgICAgICAgICAgICAgIENPTkZfUE9SVCwgZGVmYXVsdD1ERUZBVUxUX09OVklGX1BPUlQKICAgICAgICAgICAgICAgICAgICApOiBzZWxlY3Rvci5OdW1iZXJTZWxlY3RvcigKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0b3IuTnVtYmVyU2VsZWN0b3JDb25maWcoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtaW49MSwgbWF4PTY1NTM1LCBtb2RlPXNlbGVjdG9yLk51bWJlclNlbGVjdG9yTW9kZS5CT1gKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgdm9sLk9wdGlvbmFsKENPTkZfVVNFUk5BTUUsIGRlZmF1bHQ9ImFkbWluIik6IHNlbGVjdG9yLlRleHRTZWxlY3RvcigpLAogICAgICAgICAgICAgICAgICAgIHZvbC5PcHRpb25hbChDT05GX1BBU1NXT1JELCBkZWZhdWx0PSIiKTogc2VsZWN0b3IuVGV4dFNlbGVjdG9yKAogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3Rvci5UZXh0U2VsZWN0b3JDb25maWcoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlPXNlbGVjdG9yLlRleHRTZWxlY3RvclR5cGUuUEFTU1dPUkQKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIGVycm9ycz1lcnJvcnMsCiAgICAgICAgICAgIGRlc2NyaXB0aW9uX3BsYWNlaG9sZGVycz1wbGFjZWhvbGRlcnMsCiAgICAgICAgKQoKICAgIEBzdGF0aWNtZXRob2QKICAgIEBjYWxsYmFjawogICAgZGVmIGFzeW5jX2dldF9vcHRpb25zX2Zsb3coY29uZmlnX2VudHJ5OiBDb25maWdFbnRyeSkgLT4gT3B0aW9uc0Zsb3c6CiAgICAgICAgcmV0dXJuIEVhc3lDYW1PcHRpb25zRmxvdygpCgoKY2xhc3MgRWFzeUNhbU9wdGlvbnNGbG93KE9wdGlvbnNGbG93KToKICAgICIiIuS/ruaUueW3suacieaRhOWDj+WktOeahOWcsOWdgCAvIOi0puWPty4iIiIKCiAgICBhc3luYyBkZWYgYXN5bmNfc3RlcF9pbml0KAogICAgICAgIHNlbGYsIHVzZXJfaW5wdXQ6IGRpY3Rbc3RyLCBBbnldIHwgTm9uZSA9IE5vbmUKICAgICkgLT4gQ29uZmlnRmxvd1Jlc3VsdDoKICAgICAgICBlbnRyeSA9IHNlbGYuY29uZmlnX2VudHJ5CiAgICAgICAgZXJyb3JzOiBkaWN0W3N0ciwgc3RyXSA9IHt9CiAgICAgICAgcGxhY2Vob2xkZXJzID0geyJlcnJvcl9kZXRhaWwiOiAiIn0KCiAgICAgICAgaWYgdXNlcl9pbnB1dCBpcyBub3QgTm9uZToKICAgICAgICAgICAgZGF0YSA9IGRpY3QoZW50cnkuZGF0YSkKICAgICAgICAgICAgdXNlcm5hbWUgPSAodXNlcl9pbnB1dC5nZXQoQ09ORl9VU0VSTkFNRSkgb3IgIiIpLnN0cmlwKCkgb3IgTm9uZQogICAgICAgICAgICBwYXNzd29yZCA9IHVzZXJfaW5wdXQuZ2V0KENPTkZfUEFTU1dPUkQpIG9yIE5vbmUKICAgICAgICAgICAgZGF0YVtDT05GX05BTUVdID0gdXNlcl9pbnB1dFtDT05GX05BTUVdCiAgICAgICAgICAgIGRhdGFbQ09ORl9VU0VSTkFNRV0gPSB1c2VybmFtZQogICAgICAgICAgICBkYXRhW0NPTkZfUEFTU1dPUkRdID0gcGFzc3dvcmQKCiAgICAgICAgICAgIGlmIGRhdGEuZ2V0KENPTkZfVFlQRSkgPT0gVFlQRV9PTlZJRiBhbmQgdXNlcl9pbnB1dC5nZXQoQ09ORl9IT1NUKToKICAgICAgICAgICAgICAgIGhvc3QgPSB1c2VyX2lucHV0W0NPTkZfSE9TVF0uc3RyaXAoKQogICAgICAgICAgICAgICAgcG9ydCA9IGludCh1c2VyX2lucHV0LmdldChDT05GX1BPUlQpIG9yIERFRkFVTFRfT05WSUZfUE9SVCkKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBhc3luYyB3aXRoIE9udmlmQ2FtZXJhKGhvc3QsIHBvcnQsIHVzZXJuYW1lLCBwYXNzd29yZCkgYXMgY2FtOgogICAgICAgICAgICAgICAgICAgICAgICB0b2tlbnMgPSBhd2FpdCBjYW0uYXN5bmNfZ2V0X3Byb2ZpbGVzKCkKICAgICAgICAgICAgICAgICAgICAgICAgc3RyZWFtX3VyaSA9IGF3YWl0IGNhbS5hc3luY19nZXRfc3RyZWFtX3VyaSh0b2tlbnNbMF0pCiAgICAgICAgICAgICAgICAgICAgICAgIHNuYXBzaG90X3VyaSA9IGF3YWl0IGNhbS5hc3luY19nZXRfc25hcHNob3RfdXJpKHRva2Vuc1swXSkKICAgICAgICAgICAgICAgIGV4Y2VwdCBPbnZpZkVycm9yIGFzIGVycjoKICAgICAgICAgICAgICAgICAgICBlcnJvcnNbImJhc2UiXSA9ICJjYW5ub3RfY29ubmVjdCIKICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcnNbImVycm9yX2RldGFpbCJdID0gc3RyKGVycikKICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAgZGF0YVtDT05GX0hPU1RdID0gaG9zdAogICAgICAgICAgICAgICAgICAgIGRhdGFbQ09ORl9QT1JUXSA9IHBvcnQKICAgICAgICAgICAgICAgICAgICBkYXRhW0NPTkZfVVJMXSA9IHVybF93aXRoX2NyZWRlbnRpYWxzKAogICAgICAgICAgICAgICAgICAgICAgICBzdHJlYW1fdXJpLCB1c2VybmFtZSwgcGFzc3dvcmQKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgZGF0YVtDT05GX1NOQVBTSE9UX1VSTF0gPSBzbmFwc2hvdF91cmkKICAgICAgICAgICAgZWxpZiB1c2VyX2lucHV0LmdldChDT05GX1VSTCk6CiAgICAgICAgICAgICAgICB1cmwgPSB1c2VyX2lucHV0W0NPTkZfVVJMXS5zdHJpcCgpCiAgICAgICAgICAgICAgICBmaW5hbF91cmwgPSB1cmxfd2l0aF9jcmVkZW50aWFscyh1cmwsIHVzZXJuYW1lLCBwYXNzd29yZCkKICAgICAgICAgICAgICAgIGVycm9yID0gYXdhaXQgX3Byb2JlX3J0c3AoZmluYWxfdXJsKQogICAgICAgICAgICAgICAgaWYgZXJyb3I6CiAgICAgICAgICAgICAgICAgICAgZXJyb3JzWyJiYXNlIl0gPSAiY2Fubm90X2Nvbm5lY3QiCiAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXJzWyJlcnJvcl9kZXRhaWwiXSA9IGVycm9yCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIGRhdGFbQ09ORl9VUkxdID0gZmluYWxfdXJsCgogICAgICAgICAgICBpZiBub3QgZXJyb3JzOgogICAgICAgICAgICAgICAgc2VsZi5oYXNzLmNvbmZpZ19lbnRyaWVzLmFzeW5jX3VwZGF0ZV9lbnRyeShlbnRyeSwgZGF0YT1kYXRhKQogICAgICAgICAgICAgICAgc2VsZi5oYXNzLmNvbmZpZ19lbnRyaWVzLmFzeW5jX3NjaGVkdWxlX3JlbG9hZChlbnRyeS5lbnRyeV9pZCkKICAgICAgICAgICAgICAgIHJldHVybiBzZWxmLmFzeW5jX2NyZWF0ZV9lbnRyeSh0aXRsZT0iIiwgZGF0YT17fSkKCiAgICAgICAgaXNfb252aWYgPSBlbnRyeS5kYXRhLmdldChDT05GX1RZUEUpID09IFRZUEVfT05WSUYKICAgICAgICBmaWVsZHM6IGRpY3RbQW55LCBBbnldID0gewogICAgICAgICAgICB2b2wuUmVxdWlyZWQoCiAgICAgICAgICAgICAgICBDT05GX05BTUUsIGRlZmF1bHQ9ZW50cnkuZGF0YS5nZXQoQ09ORl9OQU1FLCBERUZBVUxUX05BTUUpCiAgICAgICAgICAgICk6IHNlbGVjdG9yLlRleHRTZWxlY3RvcigpLAogICAgICAgIH0KICAgICAgICBpZiBpc19vbnZpZjoKICAgICAgICAgICAgZmllbGRzW3ZvbC5PcHRpb25hbCgKICAgICAgICAgICAgICAgIENPTkZfSE9TVCwgZGVmYXVsdD1lbnRyeS5kYXRhLmdldChDT05GX0hPU1QsICIiKQogICAgICAgICAgICApXSA9IHNlbGVjdG9yLlRleHRTZWxlY3RvcigpCiAgICAgICAgICAgIGZpZWxkc1t2b2wuT3B0aW9uYWwoCiAgICAgICAgICAgICAgICBDT05GX1BPUlQsIGRlZmF1bHQ9ZW50cnkuZGF0YS5nZXQoQ09ORl9QT1JULCBERUZBVUxUX09OVklGX1BPUlQpCiAgICAgICAgICAgICldID0gc2VsZWN0b3IuTnVtYmVyU2VsZWN0b3IoCiAgICAgICAgICAgICAgICBzZWxlY3Rvci5OdW1iZXJTZWxlY3RvckNvbmZpZygKICAgICAgICAgICAgICAgICAgICBtaW49MSwgbWF4PTY1NTM1LCBtb2RlPXNlbGVjdG9yLk51bWJlclNlbGVjdG9yTW9kZS5CT1gKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGZpZWxkc1t2b2wuT3B0aW9uYWwoCiAgICAgICAgICAgICAgICBDT05GX1VSTCwgZGVmYXVsdD1lbnRyeS5kYXRhLmdldChDT05GX1VSTCwgIiIpCiAgICAgICAgICAgICldID0gc2VsZWN0b3IuVGV4dFNlbGVjdG9yKAogICAgICAgICAgICAgICAgc2VsZWN0b3IuVGV4dFNlbGVjdG9yQ29uZmlnKHR5cGU9c2VsZWN0b3IuVGV4dFNlbGVjdG9yVHlwZS5VUkwpCiAgICAgICAgICAgICkKICAgICAgICBmaWVsZHNbdm9sLk9wdGlvbmFsKAogICAgICAgICAgICBDT05GX1VTRVJOQU1FLCBkZWZhdWx0PWVudHJ5LmRhdGEuZ2V0KENPTkZfVVNFUk5BTUUpIG9yICIiCiAgICAgICAgKV0gPSBzZWxlY3Rvci5UZXh0U2VsZWN0b3IoKQogICAgICAgIGZpZWxkc1t2b2wuT3B0aW9uYWwoQ09ORl9QQVNTV09SRCwgZGVmYXVsdD0iIildID0gc2VsZWN0b3IuVGV4dFNlbGVjdG9yKAogICAgICAgICAgICBzZWxlY3Rvci5UZXh0U2VsZWN0b3JDb25maWcodHlwZT1zZWxlY3Rvci5UZXh0U2VsZWN0b3JUeXBlLlBBU1NXT1JEKQogICAgICAgICkKCiAgICAgICAgcmV0dXJuIHNlbGYuYXN5bmNfc2hvd19mb3JtKAogICAgICAgICAgICBzdGVwX2lkPSJpbml0IiwKICAgICAgICAgICAgZGF0YV9zY2hlbWE9dm9sLlNjaGVtYShmaWVsZHMpLAogICAgICAgICAgICBlcnJvcnM9ZXJyb3JzLAogICAgICAgICAgICBkZXNjcmlwdGlvbl9wbGFjZWhvbGRlcnM9cGxhY2Vob2xkZXJzLAogICAgICAgICkK
+"""配置流程：添加 / 修改摄像头."""
+
+from __future__ import annotations
+
+import asyncio
+import logging
+from typing import Any
+
+import voluptuous as vol
+from homeassistant.config_entries import (
+    ConfigEntry,
+    ConfigFlow,
+    ConfigFlowResult,
+    OptionsFlow,
+)
+from homeassistant.core import callback
+from homeassistant.helpers import selector
+
+from .const import (
+    CONF_HOST,
+    CONF_MANUFACTURER,
+    CONF_MODEL,
+    CONF_NAME,
+    CONF_PASSWORD,
+    CONF_PORT,
+    CONF_SERIAL,
+    CONF_SNAPSHOT_URL,
+    CONF_TYPE,
+    CONF_URL,
+    CONF_USERNAME,
+    DEFAULT_NAME,
+    DEFAULT_ONVIF_PORT,
+    DOMAIN,
+    TYPE_ONVIF,
+    TYPE_RTSP,
+)
+from .onvif import OnvifCamera, OnvifError, url_with_credentials
+
+_LOGGER = logging.getLogger(__name__)
+
+
+async def _probe_rtsp(url: str) -> str | None:
+    """用 ffprobe 校验 RTSP 地址，返回错误信息或 None."""
+    cmd = [
+        "ffprobe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-rtsp_transport",
+        "tcp",
+        "-timeout",
+        "8000000",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name",
+        "-of",
+        "csv=p=0",
+        url,
+    ]
+    try:
+        proc = await asyncio.create_subprocess_exec(
+            *cmd,
+            stdout=asyncio.subprocess.PIPE,
+            stderr=asyncio.subprocess.PIPE,
+        )
+    except FileNotFoundError:
+        return "系统里找不到 ffprobe"
+    try:
+        out, err = await asyncio.wait_for(proc.communicate(), timeout=25)
+    except TimeoutError:
+        proc.kill()
+        return "连接超时"
+    if proc.returncode != 0 or not out.strip():
+        return (err.decode(errors="replace") or "无法读取视频流").strip()[:200]
+    return None
+
+
+class EasyCamConfigFlow(ConfigFlow, domain=DOMAIN):
+    """添加摄像头的向导."""
+
+    VERSION = 1
+
+    def __init__(self) -> None:
+        self._rtsp_data: dict[str, Any] = {}
+
+    async def async_step_user(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """先选接入方式."""
+        if user_input is not None:
+            if user_input[CONF_TYPE] == TYPE_ONVIF:
+                return await self.async_step_onvif()
+            return await self.async_step_rtsp()
+
+        return self.async_show_form(
+            step_id="user",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(CONF_TYPE, default=TYPE_RTSP): selector.SelectSelector(
+                        selector.SelectSelectorConfig(
+                            options=[
+                                selector.SelectOptionDict(
+                                    value=TYPE_RTSP, label="RTSP 地址（最通用）"
+                                ),
+                                selector.SelectOptionDict(
+                                    value=TYPE_ONVIF,
+                                    label="ONVIF 摄像头（自动获取地址）",
+                                ),
+                            ],
+                            mode=selector.SelectSelectorMode.LIST,
+                        )
+                    )
+                }
+            ),
+        )
+
+    async def async_step_rtsp(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """填写 RTSP 地址."""
+        errors: dict[str, str] = {}
+        placeholders = {"error_detail": ""}
+
+        if user_input is not None:
+            url: str = user_input[CONF_URL].strip()
+            username = (user_input.get(CONF_USERNAME) or "").strip() or None
+            password = user_input.get(CONF_PASSWORD) or None
+            final_url = url_with_credentials(url, username, password)
+            error = await _probe_rtsp(final_url)
+            if error:
+                errors["base"] = "cannot_connect"
+                placeholders["error_detail"] = error
+            else:
+                await self.async_set_unique_id(url)
+                self._abort_if_unique_id_configured()
+                return self.async_create_entry(
+                    title=user_input[CONF_NAME],
+                    data={
+                        CONF_TYPE: TYPE_RTSP,
+                        CONF_NAME: user_input[CONF_NAME],
+                        CONF_URL: final_url,
+                        CONF_USERNAME: username,
+                        CONF_PASSWORD: password,
+                    },
+                )
+            self._rtsp_data = user_input
+
+        defaults = self._rtsp_data or {}
+        return self.async_show_form(
+            step_id="rtsp",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(
+                        CONF_NAME, default=defaults.get(CONF_NAME, DEFAULT_NAME)
+                    ): selector.TextSelector(),
+                    vol.Required(
+                        CONF_URL, default=defaults.get(CONF_URL, "rtsp://")
+                    ): selector.TextSelector(
+                        selector.TextSelectorConfig(
+                            type=selector.TextSelectorType.URL
+                        )
+                    ),
+                    vol.Optional(
+                        CONF_USERNAME, default=defaults.get(CONF_USERNAME, "")
+                    ): selector.TextSelector(),
+                    vol.Optional(CONF_PASSWORD, default=""): selector.TextSelector(
+                        selector.TextSelectorConfig(
+                            type=selector.TextSelectorType.PASSWORD
+                        )
+                    ),
+                }
+            ),
+            errors=errors,
+            description_placeholders=placeholders,
+        )
+
+    async def async_step_onvif(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """填写 ONVIF 摄像头信息，自动取流地址."""
+        errors: dict[str, str] = {}
+        placeholders = {"error_detail": ""}
+
+        if user_input is not None:
+            host = user_input[CONF_HOST].strip()
+            port = int(user_input.get(CONF_PORT) or DEFAULT_ONVIF_PORT)
+            username = (user_input.get(CONF_USERNAME) or "").strip() or None
+            password = user_input.get(CONF_PASSWORD) or None
+
+            try:
+                async with OnvifCamera(host, port, username, password) as cam:
+                    info = await cam.async_get_device_info()
+                    tokens = await cam.async_get_profiles()
+                    stream_uri = await cam.async_get_stream_uri(tokens[0])
+                    snapshot_uri = await cam.async_get_snapshot_uri(tokens[0])
+            except OnvifError as err:
+                errors["base"] = "cannot_connect"
+                placeholders["error_detail"] = str(err)
+            else:
+                unique = info.get("SerialNumber") or f"{host}:{port}"
+                await self.async_set_unique_id(f"onvif-{unique}")
+                self._abort_if_unique_id_configured()
+                return self.async_create_entry(
+                    title=user_input[CONF_NAME],
+                    data={
+                        CONF_TYPE: TYPE_ONVIF,
+                        CONF_NAME: user_input[CONF_NAME],
+                        CONF_URL: url_with_credentials(
+                            stream_uri, username, password
+                        ),
+                        CONF_SNAPSHOT_URL: snapshot_uri,
+                        CONF_USERNAME: username,
+                        CONF_PASSWORD: password,
+                        CONF_HOST: host,
+                        CONF_PORT: port,
+                        CONF_MANUFACTURER: info.get("Manufacturer"),
+                        CONF_MODEL: info.get("Model"),
+                        CONF_SERIAL: info.get("SerialNumber"),
+                    },
+                )
+
+        return self.async_show_form(
+            step_id="onvif",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(CONF_NAME, default=DEFAULT_NAME): selector.TextSelector(),
+                    vol.Required(CONF_HOST, default="192.168.1.64"): selector.TextSelector(),
+                    vol.Optional(
+                        CONF_PORT, default=DEFAULT_ONVIF_PORT
+                    ): selector.NumberSelector(
+                        selector.NumberSelectorConfig(
+                            min=1, max=65535, mode=selector.NumberSelectorMode.BOX
+                        )
+                    ),
+                    vol.Optional(CONF_USERNAME, default="admin"): selector.TextSelector(),
+                    vol.Optional(CONF_PASSWORD, default=""): selector.TextSelector(
+                        selector.TextSelectorConfig(
+                            type=selector.TextSelectorType.PASSWORD
+                        )
+                    ),
+                }
+            ),
+            errors=errors,
+            description_placeholders=placeholders,
+        )
+
+    @staticmethod
+    @callback
+    def async_get_options_flow(config_entry: ConfigEntry) -> OptionsFlow:
+        return EasyCamOptionsFlow()
+
+
+class EasyCamOptionsFlow(OptionsFlow):
+    """修改已有摄像头的地址 / 账号."""
+
+    async def async_step_init(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        entry = self.config_entry
+        errors: dict[str, str] = {}
+        placeholders = {"error_detail": ""}
+
+        if user_input is not None:
+            data = dict(entry.data)
+            username = (user_input.get(CONF_USERNAME) or "").strip() or None
+            password = user_input.get(CONF_PASSWORD) or None
+            data[CONF_NAME] = user_input[CONF_NAME]
+            data[CONF_USERNAME] = username
+            data[CONF_PASSWORD] = password
+
+            if data.get(CONF_TYPE) == TYPE_ONVIF and user_input.get(CONF_HOST):
+                host = user_input[CONF_HOST].strip()
+                port = int(user_input.get(CONF_PORT) or DEFAULT_ONVIF_PORT)
+                try:
+                    async with OnvifCamera(host, port, username, password) as cam:
+                        tokens = await cam.async_get_profiles()
+                        stream_uri = await cam.async_get_stream_uri(tokens[0])
+                        snapshot_uri = await cam.async_get_snapshot_uri(tokens[0])
+                except OnvifError as err:
+                    errors["base"] = "cannot_connect"
+                    placeholders["error_detail"] = str(err)
+                else:
+                    data[CONF_HOST] = host
+                    data[CONF_PORT] = port
+                    data[CONF_URL] = url_with_credentials(
+                        stream_uri, username, password
+                    )
+                    data[CONF_SNAPSHOT_URL] = snapshot_uri
+            elif user_input.get(CONF_URL):
+                url = user_input[CONF_URL].strip()
+                final_url = url_with_credentials(url, username, password)
+                error = await _probe_rtsp(final_url)
+                if error:
+                    errors["base"] = "cannot_connect"
+                    placeholders["error_detail"] = error
+                else:
+                    data[CONF_URL] = final_url
+
+            if not errors:
+                self.hass.config_entries.async_update_entry(entry, data=data)
+                self.hass.config_entries.async_schedule_reload(entry.entry_id)
+                return self.async_create_entry(title="", data={})
+
+        is_onvif = entry.data.get(CONF_TYPE) == TYPE_ONVIF
+        fields: dict[Any, Any] = {
+            vol.Required(
+                CONF_NAME, default=entry.data.get(CONF_NAME, DEFAULT_NAME)
+            ): selector.TextSelector(),
+        }
+        if is_onvif:
+            fields[vol.Optional(
+                CONF_HOST, default=entry.data.get(CONF_HOST, "")
+            )] = selector.TextSelector()
+            fields[vol.Optional(
+                CONF_PORT, default=entry.data.get(CONF_PORT, DEFAULT_ONVIF_PORT)
+            )] = selector.NumberSelector(
+                selector.NumberSelectorConfig(
+                    min=1, max=65535, mode=selector.NumberSelectorMode.BOX
+                )
+            )
+        else:
+            fields[vol.Optional(
+                CONF_URL, default=entry.data.get(CONF_URL, "")
+            )] = selector.TextSelector(
+                selector.TextSelectorConfig(type=selector.TextSelectorType.URL)
+            )
+        fields[vol.Optional(
+            CONF_USERNAME, default=entry.data.get(CONF_USERNAME) or ""
+        )] = selector.TextSelector()
+        fields[vol.Optional(CONF_PASSWORD, default="")] = selector.TextSelector(
+            selector.TextSelectorConfig(type=selector.TextSelectorType.PASSWORD)
+        )
+
+        return self.async_show_form(
+            step_id="init",
+            data_schema=vol.Schema(fields),
+            errors=errors,
+            description_placeholders=placeholders,
+        )

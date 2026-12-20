@@ -1,1 +1,73 @@
-IiIi5Zu95YaF5Z2Q5qCH57O76L2s5o2i44CCCgrkupHnq6/mjqXlj6Pov5Tlm57nmoQgYGBsYXRDIC8gbG9uQ2BgIOaYryBHQ0otMDLvvIjlm73mtYvlsYDngavmmJ/lnZDmoIfvvIzpq5jlvrcv6IW+6K6v5bqV5Zu+5L2/55So77yJ77yMCuiAjCBIb21lIEFzc2lzdGFudCDnmoTorr7lpIfov73ouKrkuI7lnLDlm77mjIkgV0dTLTg077yIR1BTIOWOn+Wni+WdkOagh++8iea4suafk+OAggrkuKTogIXlnKjkuK3lm73lpKfpmYbkvJrnm7jlt67mlbDnmb7nsbPvvIznm7TmjqXmioogR0NKLTAyIOWdkOagh+S6pOe7mSBIQSDkvJrlh7rnjrDigJzlrprkvY3lgY/liLDliKvnmoTlnLDmlrnigJ3jgIIKCui/memHjOWPquWunueOsOmbhuaIkOecn+ato+mcgOimgeeahCBHQ0otMDIgLT4gV0dTLTg0IOaWueWQke+8iOeUqOagh+WHhuWBj+enu+mHj+WPjeino++8ie+8jArkuI3lvJXlhaXku7vkvZXnrKzkuInmlrnkvp3otZbjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgbWF0aAoKIyDlhYvmi4nntKLlpKvmlq/ln7rmpK3nkIPlj4LmlbAKX0EgPSA2Mzc4MjQ1LjAgICMg6ZW/5Y2K6L20Cl9FRSA9IDAuMDA2NjkzNDIxNjIyOTY1OTQzMjMgICMg5YGP5b+D546H5bmz5pa5CgoKZGVmIF9vdXRfb2ZfY2hpbmEobG9uOiBmbG9hdCwgbGF0OiBmbG9hdCkgLT4gYm9vbDoKICAgICIiIueyl+eVpeWIpOaWreaYr+WQpuWcqOS4reWbveWig+Wklu+8jOWig+WkluWdkOagh+aXoOmcgOi9rOaNouOAgiIiIgogICAgcmV0dXJuIGxvbiA8IDcyLjAwNCBvciBsb24gPiAxMzcuODM0NyBvciBsYXQgPCAwLjgyOTMgb3IgbGF0ID4gNTUuODI3MQoKCmRlZiBfdHJhbnNmb3JtX2xhdChsb246IGZsb2F0LCBsYXQ6IGZsb2F0KSAtPiBmbG9hdDoKICAgIHJldCA9IC0xMDAuMCArIDIuMCAqIGxvbiArIDMuMCAqIGxhdCArIDAuMiAqIGxhdCAqIGxhdAogICAgcmV0ICs9IDAuMSAqIGxvbiAqIGxhdCArIDAuMiAqIG1hdGguc3FydChhYnMobG9uKSkKICAgIHJldCArPSAoMjAuMCAqIG1hdGguc2luKDYuMCAqIGxvbiAqIG1hdGgucGkpICsgMjAuMCAqIG1hdGguc2luKDIuMCAqIGxvbiAqIG1hdGgucGkpKSAvIDMuMAogICAgcmV0ICs9ICgyMC4wICogbWF0aC5zaW4obGF0ICogbWF0aC5waSkgKyA0MC4wICogbWF0aC5zaW4obGF0IC8gMy4wICogbWF0aC5waSkpIC8gMy4wCiAgICByZXQgKz0gKDE2MC4wICogbWF0aC5zaW4obGF0IC8gMTIuMCAqIG1hdGgucGkpICsgMzIwLjAgKiBtYXRoLnNpbihsYXQgKiBtYXRoLnBpIC8gMzAuMCkpIC8gMy4wCiAgICByZXR1cm4gcmV0CgoKZGVmIF90cmFuc2Zvcm1fbG9uKGxvbjogZmxvYXQsIGxhdDogZmxvYXQpIC0+IGZsb2F0OgogICAgcmV0ID0gMzAwLjAgKyBsb24gKyAyLjAgKiBsYXQgKyAwLjEgKiBsb24gKiBsb24KICAgIHJldCArPSAwLjEgKiBsb24gKiBsYXQgKyAwLjEgKiBtYXRoLnNxcnQoYWJzKGxvbikpCiAgICByZXQgKz0gKDIwLjAgKiBtYXRoLnNpbig2LjAgKiBsb24gKiBtYXRoLnBpKSArIDIwLjAgKiBtYXRoLnNpbigyLjAgKiBsb24gKiBtYXRoLnBpKSkgLyAzLjAKICAgIHJldCArPSAoMjAuMCAqIG1hdGguc2luKGxvbiAqIG1hdGgucGkpICsgNDAuMCAqIG1hdGguc2luKGxvbiAvIDMuMCAqIG1hdGgucGkpKSAvIDMuMAogICAgcmV0ICs9ICgxNTAuMCAqIG1hdGguc2luKGxvbiAvIDEyLjAgKiBtYXRoLnBpKSArIDMwMC4wICogbWF0aC5zaW4obG9uIC8gMzAuMCAqIG1hdGgucGkpKSAvIDMuMAogICAgcmV0dXJuIHJldAoKCmRlZiBnY2owMl90b193Z3M4NChsb246IGZsb2F0LCBsYXQ6IGZsb2F0KSAtPiB0dXBsZVtmbG9hdCwgZmxvYXRdOgogICAgIiIiR0NKLTAyIOWdkOagh+i9rCBXR1MtODTjgIIKCiAgICDov5Tlm54gYGAo57uP5bqmLCDnuqzluqYpYGDvvJvkuK3lm73looPlpJbmiJbpnZ7ms5XovpPlhaXml7bljp/moLfov5Tlm57jgIIKICAgICIiIgogICAgaWYgbG9uIGlzIE5vbmUgb3IgbGF0IGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIGxvbiwgbGF0CiAgICBpZiBfb3V0X29mX2NoaW5hKGxvbiwgbGF0KToKICAgICAgICByZXR1cm4gbG9uLCBsYXQKCiAgICBkbGF0ID0gX3RyYW5zZm9ybV9sYXQobG9uIC0gMTA1LjAsIGxhdCAtIDM1LjApCiAgICBkbG9uID0gX3RyYW5zZm9ybV9sb24obG9uIC0gMTA1LjAsIGxhdCAtIDM1LjApCiAgICByYWRsYXQgPSBsYXQgLyAxODAuMCAqIG1hdGgucGkKICAgIG1hZ2ljID0gbWF0aC5zaW4ocmFkbGF0KQogICAgbWFnaWMgPSAxIC0gX0VFICogbWFnaWMgKiBtYWdpYwogICAgc3FydG1hZ2ljID0gbWF0aC5zcXJ0KG1hZ2ljKQogICAgZGxhdCA9IChkbGF0ICogMTgwLjApIC8gKChfQSAqICgxIC0gX0VFKSkgLyAobWFnaWMgKiBzcXJ0bWFnaWMpICogbWF0aC5waSkKICAgIGRsb24gPSAoZGxvbiAqIDE4MC4wKSAvIChfQSAvIHNxcnRtYWdpYyAqIG1hdGguY29zKHJhZGxhdCkgKiBtYXRoLnBpKQoKICAgICMgR0NKLTAyID0gV0dTLTg0ICsg5YGP56e76YeP77yM5Y+N6Kej5pe25YeP5Y675LiA5qyh5YGP56e75Y2z5Y+v5ruh6Laz5LiA6Iis5a6a5L2N57K+5bqm44CCCiAgICByZXR1cm4gbG9uIC0gZGxvbiwgbGF0IC0gZGxhdAoKCmRlZiB3Z3M4NF9vc21fdXJsKGxvbjogZmxvYXQgfCBOb25lLCBsYXQ6IGZsb2F0IHwgTm9uZSkgLT4gc3RyIHwgTm9uZToKICAgICIiIueUn+aIkCBPcGVuU3RyZWV0TWFw77yI5byA5rqQ572R6aG15Zyw5Zu+77yJ6ZO+5o6l77yM5Z2Q5qCH5L2/55SoIFdHUy04NOOAgiIiIgogICAgaWYgbG9uIGlzIE5vbmUgb3IgbGF0IGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJldHVybiAoCiAgICAgICAgImh0dHBzOi8vd3d3Lm9wZW5zdHJlZXRtYXAub3JnLz9tbGF0PSIKICAgICAgICBmIntsYXQ6LjZmfSZtbG9uPXtsb246LjZmfSNtYXA9MTcve2xhdDouNmZ9L3tsb246LjZmfSIKICAgICkK
+"""国内坐标系转换。
+
+云端接口返回的 ``latC / lonC`` 是 GCJ-02（国测局火星坐标，高德/腾讯底图使用），
+而 Home Assistant 的设备追踪与地图按 WGS-84（GPS 原始坐标）渲染。
+两者在中国大陆会相差数百米，直接把 GCJ-02 坐标交给 HA 会出现“定位偏到别的地方”。
+
+这里只实现集成真正需要的 GCJ-02 -> WGS-84 方向（用标准偏移量反解），
+不引入任何第三方依赖。
+"""
+
+from __future__ import annotations
+
+import math
+
+# 克拉索夫斯基椭球参数
+_A = 6378245.0  # 长半轴
+_EE = 0.00669342162296594323  # 偏心率平方
+
+
+def _out_of_china(lon: float, lat: float) -> bool:
+    """粗略判断是否在中国境外，境外坐标无需转换。"""
+    return lon < 72.004 or lon > 137.8347 or lat < 0.8293 or lat > 55.8271
+
+
+def _transform_lat(lon: float, lat: float) -> float:
+    ret = -100.0 + 2.0 * lon + 3.0 * lat + 0.2 * lat * lat
+    ret += 0.1 * lon * lat + 0.2 * math.sqrt(abs(lon))
+    ret += (20.0 * math.sin(6.0 * lon * math.pi) + 20.0 * math.sin(2.0 * lon * math.pi)) / 3.0
+    ret += (20.0 * math.sin(lat * math.pi) + 40.0 * math.sin(lat / 3.0 * math.pi)) / 3.0
+    ret += (160.0 * math.sin(lat / 12.0 * math.pi) + 320.0 * math.sin(lat * math.pi / 30.0)) / 3.0
+    return ret
+
+
+def _transform_lon(lon: float, lat: float) -> float:
+    ret = 300.0 + lon + 2.0 * lat + 0.1 * lon * lon
+    ret += 0.1 * lon * lat + 0.1 * math.sqrt(abs(lon))
+    ret += (20.0 * math.sin(6.0 * lon * math.pi) + 20.0 * math.sin(2.0 * lon * math.pi)) / 3.0
+    ret += (20.0 * math.sin(lon * math.pi) + 40.0 * math.sin(lon / 3.0 * math.pi)) / 3.0
+    ret += (150.0 * math.sin(lon / 12.0 * math.pi) + 300.0 * math.sin(lon / 30.0 * math.pi)) / 3.0
+    return ret
+
+
+def gcj02_to_wgs84(lon: float, lat: float) -> tuple[float, float]:
+    """GCJ-02 坐标转 WGS-84。
+
+    返回 ``(经度, 纬度)``；中国境外或非法输入时原样返回。
+    """
+    if lon is None or lat is None:
+        return lon, lat
+    if _out_of_china(lon, lat):
+        return lon, lat
+
+    dlat = _transform_lat(lon - 105.0, lat - 35.0)
+    dlon = _transform_lon(lon - 105.0, lat - 35.0)
+    radlat = lat / 180.0 * math.pi
+    magic = math.sin(radlat)
+    magic = 1 - _EE * magic * magic
+    sqrtmagic = math.sqrt(magic)
+    dlat = (dlat * 180.0) / ((_A * (1 - _EE)) / (magic * sqrtmagic) * math.pi)
+    dlon = (dlon * 180.0) / (_A / sqrtmagic * math.cos(radlat) * math.pi)
+
+    # GCJ-02 = WGS-84 + 偏移量，反解时减去一次偏移即可满足一般定位精度。
+    return lon - dlon, lat - dlat
+
+
+def wgs84_osm_url(lon: float | None, lat: float | None) -> str | None:
+    """生成 OpenStreetMap（开源网页地图）链接，坐标使用 WGS-84。"""
+    if lon is None or lat is None:
+        return None
+    return (
+        "https://www.openstreetmap.org/?mlat="
+        f"{lat:.6f}&mlon={lon:.6f}#map=17/{lat:.6f}/{lon:.6f}"
+    )

@@ -1,1 +1,50 @@
-IiIi5a6e5L2T5YWs5YWx5Z+657G744CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgbG9nZ2luZwoKZnJvbSBob21lYXNzaXN0YW50LmV4Y2VwdGlvbnMgaW1wb3J0IEhvbWVBc3Npc3RhbnRFcnJvcgpmcm9tIGhvbWVhc3Npc3RhbnQuaGVscGVycy5kZXZpY2VfcmVnaXN0cnkgaW1wb3J0IERldmljZUluZm8KZnJvbSBob21lYXNzaXN0YW50LmhlbHBlcnMudXBkYXRlX2Nvb3JkaW5hdG9yIGltcG9ydCBDb29yZGluYXRvckVudGl0eQoKZnJvbSAuYXBpIGltcG9ydCBabmRkY0Vycm9yCmZyb20gLmNvbnN0IGltcG9ydCBBUElfQkFTRSwgRE9NQUlOCmZyb20gLmNvb3JkaW5hdG9yIGltcG9ydCBabmRkY0Nvb3JkaW5hdG9yCgpfTE9HR0VSID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgoKY2xhc3MgWm5kZGNFbnRpdHkoQ29vcmRpbmF0b3JFbnRpdHlbWm5kZGNDb29yZGluYXRvcl0pOgogICAgIiIi5bim6K6+5aSH5L+h5oGv55qE5a6e5L2T5Z+657G744CCIiIiCgogICAgX2F0dHJfaGFzX2VudGl0eV9uYW1lID0gVHJ1ZQoKICAgIGRlZiBfX2luaXRfXygKICAgICAgICBzZWxmLAogICAgICAgIGNvb3JkaW5hdG9yOiBabmRkY0Nvb3JkaW5hdG9yLAogICAgICAgIGtleTogc3RyLAogICAgICAgIG5hbWU6IHN0ciwKICAgICkgLT4gTm9uZToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKGNvb3JkaW5hdG9yKQogICAgICAgIHNlbGYuX2F0dHJfbmFtZSA9IG5hbWUKICAgICAgICBzZWxmLl9hdHRyX3VuaXF1ZV9pZCA9IGYie2Nvb3JkaW5hdG9yLm1hY2hpbmVfbm99X3trZXl9IgogICAgICAgIHNlbGYuX2F0dHJfZGV2aWNlX2luZm8gPSBEZXZpY2VJbmZvKAogICAgICAgICAgICBpZGVudGlmaWVycz17KERPTUFJTiwgY29vcmRpbmF0b3IubWFjaGluZV9ubyl9LAogICAgICAgICAgICBtYW51ZmFjdHVyZXI9IuaZuuiDveeUteWKqOi9pueuoeWutiIsCiAgICAgICAgICAgIG5hbWU9Y29vcmRpbmF0b3IubWFjaGluZV9uYW1lLAogICAgICAgICAgICBtb2RlbD1zdHIoY29vcmRpbmF0b3Iuc3RhdHVzLmdldCgibWFjaGluZU1vZGVsIikgb3IgIuaZuuiDveeUteWKqOi9piIpLAogICAgICAgICAgICBzZXJpYWxfbnVtYmVyPWNvb3JkaW5hdG9yLm1hY2hpbmVfbm8sCiAgICAgICAgICAgIGNvbmZpZ3VyYXRpb25fdXJsPUFQSV9CQVNFLAogICAgICAgICkKCiAgICBAcHJvcGVydHkKICAgIGRlZiBhdmFpbGFibGUoc2VsZikgLT4gYm9vbDoKICAgICAgICByZXR1cm4gc3VwZXIoKS5hdmFpbGFibGUKCiAgICBhc3luYyBkZWYgX2FzeW5jX2NvbW1hbmQoc2VsZiwgYWN0aW9uOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBhd2FpdCBzZWxmLmNvb3JkaW5hdG9yLmFzeW5jX3NlbmRfY29tbWFuZChhY3Rpb24pCiAgICAgICAgZXhjZXB0IFpuZGRjRXJyb3IgYXMgZXJyOgogICAgICAgICAgICBfTE9HR0VSLndhcm5pbmcoIuaJp+ihjCAlcyDlpLHotKU6ICVzIiwgYWN0aW9uLCBlcnIpCiAgICAgICAgICAgIHJhaXNlIEhvbWVBc3Npc3RhbnRFcnJvcihzdHIoZXJyKSkgZnJvbSBlcnIK
+"""实体公共基类。"""
+
+from __future__ import annotations
+
+import logging
+
+from homeassistant.exceptions import HomeAssistantError
+from homeassistant.helpers.device_registry import DeviceInfo
+from homeassistant.helpers.update_coordinator import CoordinatorEntity
+
+from .api import ZnddcError
+from .const import API_BASE, DOMAIN
+from .coordinator import ZnddcCoordinator
+
+_LOGGER = logging.getLogger(__name__)
+
+
+class ZnddcEntity(CoordinatorEntity[ZnddcCoordinator]):
+    """带设备信息的实体基类。"""
+
+    _attr_has_entity_name = True
+
+    def __init__(
+        self,
+        coordinator: ZnddcCoordinator,
+        key: str,
+        name: str,
+    ) -> None:
+        super().__init__(coordinator)
+        self._attr_name = name
+        self._attr_unique_id = f"{coordinator.machine_no}_{key}"
+        self._attr_device_info = DeviceInfo(
+            identifiers={(DOMAIN, coordinator.machine_no)},
+            manufacturer="智能电动车管家",
+            name=coordinator.machine_name,
+            model=str(coordinator.status.get("machineModel") or "智能电动车"),
+            serial_number=coordinator.machine_no,
+            configuration_url=API_BASE,
+        )
+
+    @property
+    def available(self) -> bool:
+        return super().available
+
+    async def _async_command(self, action: str) -> None:
+        try:
+            await self.coordinator.async_send_command(action)
+        except ZnddcError as err:
+            _LOGGER.warning("执行 %s 失败: %s", action, err)
+            raise HomeAssistantError(str(err)) from err

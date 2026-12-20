@@ -1,1 +1,52 @@
-IiIi5byA5YWz77ya5byAPeWQr+WKqO+8iOW/heimgeaXtuWFiOino+mUge+8ie+8jOWFsz3liqDplIHmlq3nlLXorr7pmLLjgIIiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmZyb20gdHlwaW5nIGltcG9ydCBBbnkKCmZyb20gaG9tZWFzc2lzdGFudC5jb21wb25lbnRzLnN3aXRjaCBpbXBvcnQgU3dpdGNoRW50aXR5CmZyb20gaG9tZWFzc2lzdGFudC5jb25maWdfZW50cmllcyBpbXBvcnQgQ29uZmlnRW50cnkKZnJvbSBob21lYXNzaXN0YW50LmNvcmUgaW1wb3J0IEhvbWVBc3Npc3RhbnQKZnJvbSBob21lYXNzaXN0YW50LmhlbHBlcnMuZW50aXR5X3BsYXRmb3JtIGltcG9ydCBBZGRFbnRpdGllc0NhbGxiYWNrCgpmcm9tIC5jb25zdCBpbXBvcnQgRE9NQUlOCmZyb20gLmNvb3JkaW5hdG9yIGltcG9ydCBabmRkY0Nvb3JkaW5hdG9yCmZyb20gLmVudGl0eSBpbXBvcnQgWm5kZGNFbnRpdHkKCgphc3luYyBkZWYgYXN5bmNfc2V0dXBfZW50cnkoCiAgICBoYXNzOiBIb21lQXNzaXN0YW50LAogICAgZW50cnk6IENvbmZpZ0VudHJ5LAogICAgYXN5bmNfYWRkX2VudGl0aWVzOiBBZGRFbnRpdGllc0NhbGxiYWNrLAopIC0+IE5vbmU6CiAgICBjb29yZGluYXRvcjogWm5kZGNDb29yZGluYXRvciA9IGhhc3MuZGF0YVtET01BSU5dW2VudHJ5LmVudHJ5X2lkXQogICAgYXN5bmNfYWRkX2VudGl0aWVzKFtabmRkY1Bvd2VyU3dpdGNoKGNvb3JkaW5hdG9yKV0pCgoKY2xhc3MgWm5kZGNQb3dlclN3aXRjaChabmRkY0VudGl0eSwgU3dpdGNoRW50aXR5KToKICAgICIiIuS4gOS4quW8gOWFs+WQjOaXtuaJv+aLheKAnOWQr+WKqCAvIOWKoOmUgeKAneOAgiIiIgoKICAgIF9hdHRyX2ljb24gPSAibWRpOm1vcGVkIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb29yZGluYXRvcjogWm5kZGNDb29yZGluYXRvcikgLT4gTm9uZToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKGNvb3JkaW5hdG9yLCAicG93ZXIiLCAi5ZCv5YqoIikKCiAgICBAcHJvcGVydHkKICAgIGRlZiBpc19vbihzZWxmKSAtPiBib29sOgogICAgICAgIHJldHVybiBzZWxmLmNvb3JkaW5hdG9yLmlzX3Bvd2VyZWQKCiAgICBAcHJvcGVydHkKICAgIGRlZiBleHRyYV9zdGF0ZV9hdHRyaWJ1dGVzKHNlbGYpIC0+IGRpY3Rbc3RyLCBBbnldOgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJsb2NrZWQiOiBzZWxmLmNvb3JkaW5hdG9yLmlzX2xvY2tlZCwKICAgICAgICAgICAgIm9ubGluZSI6IHNlbGYuY29vcmRpbmF0b3IuaXNfb25saW5lLAogICAgICAgICAgICAibWFjaGluZV9ubyI6IHNlbGYuY29vcmRpbmF0b3IubWFjaGluZV9ubywKICAgICAgICB9CgogICAgYXN5bmMgZGVmIGFzeW5jX3R1cm5fb24oc2VsZiwgKiprd2FyZ3M6IEFueSkgLT4gTm9uZToKICAgICAgICAiIiLlkK/liqjvvJrovabovoblpITkuo7orr7pmLLnirbmgIHml7blhYjop6PplIHlho3lkK/liqjjgIIiIiIKICAgICAgICBhd2FpdCBzZWxmLl9hc3luY19jb21tYW5kKCJzdGFydCIpCgogICAgYXN5bmMgZGVmIGFzeW5jX3R1cm5fb2ZmKHNlbGYsICoqa3dhcmdzOiBBbnkpIC0+IE5vbmU6CiAgICAgICAgIiIi5YWz6Zet77ya5Yqg6ZSB77yI5pat55S16K6+6Ziy77yJ44CCIiIiCiAgICAgICAgYXdhaXQgc2VsZi5fYXN5bmNfY29tbWFuZCgibG9jayIpCg==
+"""开关：开=启动（必要时先解锁），关=加锁断电设防。"""
+
+from __future__ import annotations
+
+from typing import Any
+
+from homeassistant.components.switch import SwitchEntity
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.entity_platform import AddEntitiesCallback
+
+from .const import DOMAIN
+from .coordinator import ZnddcCoordinator
+from .entity import ZnddcEntity
+
+
+async def async_setup_entry(
+    hass: HomeAssistant,
+    entry: ConfigEntry,
+    async_add_entities: AddEntitiesCallback,
+) -> None:
+    coordinator: ZnddcCoordinator = hass.data[DOMAIN][entry.entry_id]
+    async_add_entities([ZnddcPowerSwitch(coordinator)])
+
+
+class ZnddcPowerSwitch(ZnddcEntity, SwitchEntity):
+    """一个开关同时承担“启动 / 加锁”。"""
+
+    _attr_icon = "mdi:moped"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "power", "启动")
+
+    @property
+    def is_on(self) -> bool:
+        return self.coordinator.is_powered
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any]:
+        return {
+            "locked": self.coordinator.is_locked,
+            "online": self.coordinator.is_online,
+            "machine_no": self.coordinator.machine_no,
+        }
+
+    async def async_turn_on(self, **kwargs: Any) -> None:
+        """启动：车辆处于设防状态时先解锁再启动。"""
+        await self._async_command("start")
+
+    async def async_turn_off(self, **kwargs: Any) -> None:
+        """关闭：加锁（断电设防）。"""
+        await self._async_command("lock")

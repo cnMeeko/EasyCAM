@@ -1,1 +1,251 @@
-IiIi5pm66IO955S15Yqo6L2m566h5a625LqR56uv5o6l5Y+j5bCB6KOF77yI57qvIGFpb2h0dHDvvIzml6DpnIDpop3lpJbkvp3otZbvvInjgIIiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhc3luY2lvCmltcG9ydCBqc29uCmltcG9ydCBsb2dnaW5nCmltcG9ydCByZQpmcm9tIHR5cGluZyBpbXBvcnQgQW55Cgpmcm9tIGFpb2h0dHAgaW1wb3J0IENsaWVudEVycm9yLCBDbGllbnRTZXNzaW9uLCBDbGllbnRUaW1lb3V0Cgpmcm9tIC5jb25zdCBpbXBvcnQgKAogICAgQUNDT1VOVF9JRCwKICAgIEFQSV9CQVNFLAogICAgQ01EX1BPTExfQVRURU1QVFMsCiAgICBDTURfUE9MTF9JTlRFUlZBTCwKICAgIExPR0lOX1RZUEVfRU1BSUwsCiAgICBMT0dJTl9UWVBFX1BIT05FLAopCgpfTE9HR0VSID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgpSRVFVRVNUX1RJTUVPVVQgPSBDbGllbnRUaW1lb3V0KHRvdGFsPTIwKQoKCmNsYXNzIFpuZGRjRXJyb3IoRXhjZXB0aW9uKToKICAgICIiIuaOpeWPo+iwg+eUqOW8guW4uOWfuuexu+OAgiIiIgoKCmNsYXNzIFpuZGRjQ2Fubm90Q29ubmVjdChabmRkY0Vycm9yKToKICAgICIiIue9kee7nOS4jeWPr+eUqOaIlui/lOWbnuW8guW4uOOAgiIiIgoKCmNsYXNzIFpuZGRjQXV0aEVycm9yKFpuZGRjRXJyb3IpOgogICAgIiIi6LSm5Y+35a+G56CB6ZSZ6K+v5oiW55m75b2V6L+H5pyf44CCIiIiCgoKZGVmIF9pc19vayhwYXlsb2FkOiBkaWN0W3N0ciwgQW55XSkgLT4gYm9vbDoKICAgIHJldHVybiBzdHIocGF5bG9hZC5nZXQoInJldCIpKSBpbiAoIjEiLCAiVHJ1ZSIsICJ0cnVlIikKCgpkZWYgX2NvZGUocGF5bG9hZDogZGljdFtzdHIsIEFueV0pIC0+IHN0cjoKICAgIHZhbHVlID0gcGF5bG9hZC5nZXQoImNvZGUiKQogICAgcmV0dXJuICIiIGlmIHZhbHVlIGlzIE5vbmUgZWxzZSBzdHIodmFsdWUpCgoKZGVmIF9tc2cocGF5bG9hZDogZGljdFtzdHIsIEFueV0pIC0+IHN0cjoKICAgIHJldHVybiBzdHIocGF5bG9hZC5nZXQoIm1zZyIpIG9yICLmnKrnn6XplJnor68iKQoKCmNsYXNzIFpuZGRjQXBpOgogICAgIiIi5LiA5Liq6LSm5Y+35a+55bqU5LiA5Liq5a6e5L6L77yM5YaF6YOo57u05oqkIHRva2Vu44CCIiIiCgogICAgZGVmIF9faW5pdF9fKAogICAgICAgIHNlbGYsCiAgICAgICAgc2Vzc2lvbjogQ2xpZW50U2Vzc2lvbiwKICAgICAgICBhY2NvdW50OiBzdHIsCiAgICAgICAgcGFzc3dvcmQ6IHN0ciwKICAgICAgICBsb2dpbl90eXBlOiBzdHIgfCBOb25lID0gTm9uZSwKICAgICkgLT4gTm9uZToKICAgICAgICBzZWxmLl9zZXNzaW9uID0gc2Vzc2lvbgogICAgICAgIHNlbGYuYWNjb3VudCA9IChhY2NvdW50IG9yICIiKS5zdHJpcCgpCiAgICAgICAgcGFzc3dvcmQgPSAocGFzc3dvcmQgb3IgIiIpLnN0cmlwKCkKICAgICAgICAjIOWOnyBBcHAg6L6T5YWl5rOV5a655piT5oqK57uT5bC+5Y+l54K55omT5oiQ5Lit5paH5Y+l5Y+377yM6L+Z6YeM6Ieq5Yqo57qg5q2jCiAgICAgICAgaWYgcGFzc3dvcmQuZW5kc3dpdGgoIuOAgiIpOgogICAgICAgICAgICBwYXNzd29yZCA9IHBhc3N3b3JkWzotMV0gKyAiLiIKICAgICAgICBzZWxmLnBhc3N3b3JkID0gcGFzc3dvcmQKICAgICAgICBzZWxmLmxvZ2luX3R5cGUgPSBsb2dpbl90eXBlCiAgICAgICAgc2VsZi50b2tlbjogc3RyIHwgTm9uZSA9IE5vbmUKICAgICAgICBzZWxmLl9sb2dpbl9sb2NrID0gYXN5bmNpby5Mb2NrKCkKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDln7rnoYAKICAgIEBwcm9wZXJ0eQogICAgZGVmIGlzX3Bob25lKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgaWYgc2VsZi5sb2dpbl90eXBlID09IExPR0lOX1RZUEVfUEhPTkU6CiAgICAgICAgICAgIHJldHVybiBUcnVlCiAgICAgICAgaWYgc2VsZi5sb2dpbl90eXBlID09IExPR0lOX1RZUEVfRU1BSUw6CiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgICMg5pyq5oyH5a6a5pe25oyJ5qC85byP5YWc5bqV5Yik5patCiAgICAgICAgcmV0dXJuIGJvb2wocmUuZnVsbG1hdGNoKHIiMVxkezEwfSIsIHNlbGYuYWNjb3VudCkpCgogICAgYXN5bmMgZGVmIF9nZXQoc2VsZiwgcGF0aDogc3RyLCBwYXJhbXM6IGRpY3Rbc3RyLCBBbnldKSAtPiBkaWN0W3N0ciwgQW55XToKICAgICAgICB1cmwgPSBBUElfQkFTRSArIHBhdGgKICAgICAgICB0cnk6CiAgICAgICAgICAgIGFzeW5jIHdpdGggc2VsZi5fc2Vzc2lvbi5nZXQoCiAgICAgICAgICAgICAgICB1cmwsIHBhcmFtcz1wYXJhbXMsIHRpbWVvdXQ9UkVRVUVTVF9USU1FT1VUCiAgICAgICAgICAgICkgYXMgcmVzcG9uc2U6CiAgICAgICAgICAgICAgICBpZiByZXNwb25zZS5zdGF0dXMgIT0gMjAwOgogICAgICAgICAgICAgICAgICAgIHJhaXNlIFpuZGRjQ2Fubm90Q29ubmVjdChmIkhUVFAge3Jlc3BvbnNlLnN0YXR1c30iKQogICAgICAgICAgICAgICAgdGV4dCA9IGF3YWl0IHJlc3BvbnNlLnRleHQoKQogICAgICAgIGV4Y2VwdCAoQ2xpZW50RXJyb3IsIGFzeW5jaW8uVGltZW91dEVycm9yKSBhcyBlcnI6CiAgICAgICAgICAgIHJhaXNlIFpuZGRjQ2Fubm90Q29ubmVjdChmIue9kee7nOW8guW4uDoge2Vycn0iKSBmcm9tIGVycgoKICAgICAgICB0cnk6CiAgICAgICAgICAgIHBheWxvYWQgPSBqc29uLmxvYWRzKHRleHQpCiAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3IgYXMgZXJyOgogICAgICAgICAgICByYWlzZSBabmRkY0Nhbm5vdENvbm5lY3QoIuaOpeWPo+i/lOWbnuWGheWuueS4jeaYr+WQiOazlSBKU09OIikgZnJvbSBlcnIKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShwYXlsb2FkLCBkaWN0KToKICAgICAgICAgICAgcmFpc2UgWm5kZGNDYW5ub3RDb25uZWN0KCLmjqXlj6Pov5Tlm57nu5PmnoTlvILluLgiKQogICAgICAgIHJldHVybiBwYXlsb2FkCgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g55m75b2VCiAgICBhc3luYyBkZWYgYXN5bmNfbG9naW4oc2VsZikgLT4gc3RyOgogICAgICAgICIiIueZu+W9leW5tue8k+WtmCB0b2tlbuOAgiIiIgogICAgICAgIGlmIHNlbGYuaXNfcGhvbmU6CiAgICAgICAgICAgIHBhcmFtczogZGljdFtzdHIsIEFueV0gPSB7InBob25lIjogc2VsZi5hY2NvdW50LCAibG9naW5UeXBlIjogIjExIn0KICAgICAgICBlbHNlOgogICAgICAgICAgICBwYXJhbXMgPSB7Im1haWwiOiBzZWxmLmFjY291bnQsICJsb2dpblR5cGUiOiAiMTIifQogICAgICAgIHBhcmFtc1siYWNjb3VudElkIl0gPSBBQ0NPVU5UX0lECiAgICAgICAgcGFyYW1zWyJwYXNzd29yZCJdID0gc2VsZi5wYXNzd29yZAoKICAgICAgICBwYXlsb2FkID0gYXdhaXQgc2VsZi5fZ2V0KCJ1c2VyL2xvZ2luVC5kbyIsIHBhcmFtcykKICAgICAgICBpZiBub3QgX2lzX29rKHBheWxvYWQpOgogICAgICAgICAgICByYWlzZSBabmRkY0F1dGhFcnJvcihfbXNnKHBheWxvYWQpKQoKICAgICAgICBkYXRhID0gcGF5bG9hZC5nZXQoImRhdGEiKSBvciB7fQogICAgICAgIHRva2VuID0gZGF0YS5nZXQoInRva2VuIikgaWYgaXNpbnN0YW5jZShkYXRhLCBkaWN0KSBlbHNlIE5vbmUKICAgICAgICBpZiBub3QgdG9rZW46CiAgICAgICAgICAgIHJhaXNlIFpuZGRjQXV0aEVycm9yKCLnmbvlvZXmiJDlip/kvYbmnKrov5Tlm54gdG9rZW4iKQogICAgICAgIHNlbGYudG9rZW4gPSBzdHIodG9rZW4pCiAgICAgICAgcmV0dXJuIHNlbGYudG9rZW4KCiAgICBhc3luYyBkZWYgX2FzeW5jX2Vuc3VyZV90b2tlbihzZWxmKSAtPiBzdHI6CiAgICAgICAgaWYgc2VsZi50b2tlbjoKICAgICAgICAgICAgcmV0dXJuIHNlbGYudG9rZW4KICAgICAgICBhc3luYyB3aXRoIHNlbGYuX2xvZ2luX2xvY2s6CiAgICAgICAgICAgIGlmIG5vdCBzZWxmLnRva2VuOgogICAgICAgICAgICAgICAgYXdhaXQgc2VsZi5hc3luY19sb2dpbigpCiAgICAgICAgYXNzZXJ0IHNlbGYudG9rZW4gaXMgbm90IE5vbmUKICAgICAgICByZXR1cm4gc2VsZi50b2tlbgoKICAgIGFzeW5jIGRlZiBfYXN5bmNfY2FsbCgKICAgICAgICBzZWxmLAogICAgICAgIHBhdGg6IHN0ciwKICAgICAgICBwYXJhbXM6IGRpY3Rbc3RyLCBBbnldIHwgTm9uZSA9IE5vbmUsCiAgICAgICAgKiwKICAgICAgICByZXRyeV9hdXRoOiBib29sID0gVHJ1ZSwKICAgICkgLT4gZGljdFtzdHIsIEFueV06CiAgICAgICAgdG9rZW4gPSBhd2FpdCBzZWxmLl9hc3luY19lbnN1cmVfdG9rZW4oKQogICAgICAgIGNhbGxfcGFyYW1zID0gZGljdChwYXJhbXMgb3Ige30pCiAgICAgICAgY2FsbF9wYXJhbXNbInRva2VuIl0gPSB0b2tlbgoKICAgICAgICBwYXlsb2FkID0gYXdhaXQgc2VsZi5fZ2V0KHBhdGgsIGNhbGxfcGFyYW1zKQogICAgICAgIGlmIF9jb2RlKHBheWxvYWQpID09ICItMTAwMiIgYW5kIHJldHJ5X2F1dGg6CiAgICAgICAgICAgIF9MT0dHRVIuZGVidWcoInRva2VuIOWkseaViO+8jOmHjeaWsOeZu+W9lSIpCiAgICAgICAgICAgIGFzeW5jIHdpdGggc2VsZi5fbG9naW5fbG9jazoKICAgICAgICAgICAgICAgIHNlbGYudG9rZW4gPSBOb25lCiAgICAgICAgICAgICAgICBhd2FpdCBzZWxmLmFzeW5jX2xvZ2luKCkKICAgICAgICAgICAgY2FsbF9wYXJhbXNbInRva2VuIl0gPSBzZWxmLnRva2VuCiAgICAgICAgICAgIHBheWxvYWQgPSBhd2FpdCBzZWxmLl9nZXQocGF0aCwgY2FsbF9wYXJhbXMpCiAgICAgICAgcmV0dXJuIHBheWxvYWQKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDkuJrliqEKICAgIGFzeW5jIGRlZiBhc3luY19nZXRfZGV2aWNlcyhzZWxmKSAtPiBsaXN0W2RpY3Rbc3RyLCBBbnldXToKICAgICAgICAiIiLlvZPliY3otKblj7fkuIvlt7Lnu5HlrprnmoTovabovobliJfooajjgIIiIiIKICAgICAgICBwYXlsb2FkID0gYXdhaXQgc2VsZi5fYXN5bmNfY2FsbCgibWFjaGluZUJvdW5kL2ZpbmRMaXN0QnlVc2VySWQuZG8iKQogICAgICAgIGlmIG5vdCBfaXNfb2socGF5bG9hZCk6CiAgICAgICAgICAgIHJhaXNlIFpuZGRjRXJyb3IoX21zZyhwYXlsb2FkKSkKICAgICAgICBkYXRhID0gcGF5bG9hZC5nZXQoImRhdGEiKQogICAgICAgIGlmIGlzaW5zdGFuY2UoZGF0YSwgZGljdCk6CiAgICAgICAgICAgIGRhdGEgPSBkYXRhLmdldCgibGlzdCIpIG9yIGRhdGEuZ2V0KCJyZWNvcmRzIikgb3IgW10KICAgICAgICByZXR1cm4gW2l0ZW0gZm9yIGl0ZW0gaW4gKGRhdGEgb3IgW10pIGlmIGlzaW5zdGFuY2UoaXRlbSwgZGljdCldCgogICAgYXN5bmMgZGVmIGFzeW5jX2dldF9zdGF0dXMoCiAgICAgICAgc2VsZiwgbWFjaGluZV9ubzogc3RyLCBtYXBfdHlwZTogc3RyID0gIjIiCiAgICApIC0+IGRpY3Rbc3RyLCBBbnldOgogICAgICAgIHBheWxvYWQgPSBhd2FpdCBzZWxmLl9hc3luY19jYWxsKAogICAgICAgICAgICAibWFjaGluZS9nZXRNYWNoaW5lU3RhdHVzU1QuZG8iLAogICAgICAgICAgICB7Im1hY2hpbmVObyI6IG1hY2hpbmVfbm8sICJtYXBUeXBlIjogbWFwX3R5cGV9LAogICAgICAgICkKICAgICAgICBpZiBub3QgX2lzX29rKHBheWxvYWQpOgogICAgICAgICAgICByYWlzZSBabmRkY0Vycm9yKF9tc2cocGF5bG9hZCkpCiAgICAgICAgZGF0YSA9IHBheWxvYWQuZ2V0KCJkYXRhIikKICAgICAgICByZXR1cm4gZGF0YSBpZiBpc2luc3RhbmNlKGRhdGEsIGRpY3QpIGVsc2Uge30KCiAgICBhc3luYyBkZWYgYXN5bmNfZ2V0X2FkZHJlc3MoCiAgICAgICAgc2VsZiwgbG9uOiBmbG9hdCwgbGF0OiBmbG9hdCwgbWFwX3R5cGU6IHN0ciA9ICIyIgogICAgKSAtPiBzdHIgfCBOb25lOgogICAgICAgIHBheWxvYWQgPSBhd2FpdCBzZWxmLl9hc3luY19jYWxsKAogICAgICAgICAgICAibWFwL2dldEFkZC5kbyIsIHsibWFwVHlwZSI6IG1hcF90eXBlLCAibG9uIjogbG9uLCAibGF0IjogbGF0fQogICAgICAgICkKICAgICAgICBpZiBub3QgX2lzX29rKHBheWxvYWQpOgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIGRhdGEgPSBwYXlsb2FkLmdldCgiZGF0YSIpCiAgICAgICAgcmV0dXJuIHN0cihkYXRhKSBpZiBkYXRhIGVsc2UgTm9uZQoKICAgIGFzeW5jIGRlZiBhc3luY19nZXRfcmlkZV9ieV9kYXRlKAogICAgICAgIHNlbGYsIG1hY2hpbmVfbm86IHN0ciwgZGF0ZV9zdGFtcF9tczogaW50CiAgICApIC0+IGRpY3Rbc3RyLCBBbnldOgogICAgICAgIHBheWxvYWQgPSBhd2FpdCBzZWxmLl9hc3luY19jYWxsKAogICAgICAgICAgICAiaGlzdG9yeS9nZXRSaWRlQnlEYXRlU1QuZG8iLAogICAgICAgICAgICB7Im1hY2hpbmVObyI6IG1hY2hpbmVfbm8sICJkYXRlU3RhbXAiOiBkYXRlX3N0YW1wX21zfSwKICAgICAgICApCiAgICAgICAgaWYgbm90IF9pc19vayhwYXlsb2FkKToKICAgICAgICAgICAgcmV0dXJuIHt9CiAgICAgICAgZGF0YSA9IHBheWxvYWQuZ2V0KCJkYXRhIikKICAgICAgICByZXR1cm4gZGF0YSBpZiBpc2luc3RhbmNlKGRhdGEsIGRpY3QpIGVsc2Uge30KCiAgICBhc3luYyBkZWYgYXN5bmNfZ2V0X3JpZGVfYnlfdGltZSgKICAgICAgICBzZWxmLCBtYWNoaW5lX25vOiBzdHIsIGRhdGVfc3RhbXBfbXM6IGludAogICAgKSAtPiBsaXN0W2RpY3Rbc3RyLCBBbnldXToKICAgICAgICBwYXlsb2FkID0gYXdhaXQgc2VsZi5fYXN5bmNfY2FsbCgKICAgICAgICAgICAgImhpc3RvcnkvZ2V0UmlkZUJ5VGltZVNULmRvIiwKICAgICAgICAgICAgeyJtYWNoaW5lTm8iOiBtYWNoaW5lX25vLCAiZGF0ZVN0YW1wIjogZGF0ZV9zdGFtcF9tc30sCiAgICAgICAgKQogICAgICAgIGlmIG5vdCBfaXNfb2socGF5bG9hZCk6CiAgICAgICAgICAgIHJldHVybiBbXQogICAgICAgIGRhdGEgPSBwYXlsb2FkLmdldCgiZGF0YSIpCiAgICAgICAgcmV0dXJuIFtpdGVtIGZvciBpdGVtIGluIChkYXRhIG9yIFtdKSBpZiBpc2luc3RhbmNlKGl0ZW0sIGRpY3QpXQoKICAgIGFzeW5jIGRlZiBhc3luY19nZXRfYm1zKHNlbGYsIG1hY2hpbmVfbm86IHN0cikgLT4gZGljdFtzdHIsIEFueV06CiAgICAgICAgIiIiQk1TIOivpuaDhe+8iOmDqOWIhui9puWei+aXoCBCTVMg5pe26L+U5Zue56m677yJ44CCIiIiCiAgICAgICAgcGF5bG9hZCA9IGF3YWl0IHNlbGYuX2FzeW5jX2NhbGwoCiAgICAgICAgICAgICJtYWNoaW5lL2dldEJtc0luZm8uZG8iLCB7Im1hY2hpbmVObyI6IG1hY2hpbmVfbm99CiAgICAgICAgKQogICAgICAgIGlmIG5vdCBfaXNfb2socGF5bG9hZCk6CiAgICAgICAgICAgIHJldHVybiB7fQogICAgICAgIGRhdGEgPSBwYXlsb2FkLmdldCgiZGF0YSIpCiAgICAgICAgcmV0dXJuIGRhdGEgaWYgaXNpbnN0YW5jZShkYXRhLCBkaWN0KSBlbHNlIHt9CgogICAgYXN5bmMgZGVmIGFzeW5jX3Rlcl9jb250cm9sKHNlbGYsIG1hY2hpbmVfbm86IHN0ciwgY21kOiBpbnQpIC0+IHN0cjoKICAgICAgICAiIiLkuIvlj5HmjqfliLbmjIfku6TvvIzov5Tlm57nlKjkuo7ova7or6Llm57miafnmoQgc2VyaWFsTm/jgIIiIiIKICAgICAgICBwYXlsb2FkID0gYXdhaXQgc2VsZi5fYXN5bmNfY2FsbCgKICAgICAgICAgICAgIm1hY2hpbmUvdGVyQ29udHJvbC5kbyIsIHsibWFjaGluZU5vIjogbWFjaGluZV9ubywgInR5cGUiOiBjbWR9CiAgICAgICAgKQogICAgICAgIGlmIG5vdCBfaXNfb2socGF5bG9hZCk6CiAgICAgICAgICAgIHJhaXNlIFpuZGRjRXJyb3IoX21zZyhwYXlsb2FkKSkKICAgICAgICBkYXRhID0gcGF5bG9hZC5nZXQoImRhdGEiKQogICAgICAgIGlmIGlzaW5zdGFuY2UoZGF0YSwgZGljdCk6CiAgICAgICAgICAgIHNlcmlhbCA9IGRhdGEuZ2V0KCJzZXJpYWxObyIpIG9yIGRhdGEuZ2V0KCJzZXJpYWwiKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNlcmlhbCA9IGRhdGEKICAgICAgICBpZiBub3Qgc2VyaWFsOgogICAgICAgICAgICByYWlzZSBabmRkY0Vycm9yKCLmjIfku6Tlt7Llj5HpgIHkvYbmnKrojrflvpflm57miafnvJblj7ciKQogICAgICAgIHJldHVybiBzdHIoc2VyaWFsKQoKICAgIGFzeW5jIGRlZiBhc3luY193YWl0X2NvbW1hbmQoc2VsZiwgc2VyaWFsX25vOiBzdHIpIC0+IHR1cGxlW2Jvb2wsIHN0cl06CiAgICAgICAgIiIi6L2u6K+i5oyH5Luk5omn6KGM57uT5p6c44CCIiIiCiAgICAgICAgbWVzc2FnZSA9ICIiCiAgICAgICAgZm9yIGF0dGVtcHQgaW4gcmFuZ2UoQ01EX1BPTExfQVRURU1QVFMgKyAxKToKICAgICAgICAgICAgcGF5bG9hZCA9IGF3YWl0IHNlbGYuX2FzeW5jX2NhbGwoIm1hY2hpbmUvbG9vcC5kbyIsIHsic2VyaWFsTm8iOiBzZXJpYWxfbm99KQogICAgICAgICAgICBkYXRhID0gcGF5bG9hZC5nZXQoImRhdGEiKQogICAgICAgICAgICBpZiBfaXNfb2socGF5bG9hZCkgYW5kIGlzaW5zdGFuY2UoZGF0YSwgZGljdCk6CiAgICAgICAgICAgICAgICBpZiBzdHIoZGF0YS5nZXQoInN1Y2Nlc3MiKSkgaW4gKCJUcnVlIiwgInRydWUiLCAiMSIpOgogICAgICAgICAgICAgICAgICAgIHJldHVybiBUcnVlLCBtZXNzYWdlCiAgICAgICAgICAgICAgICBpZiBkYXRhLmdldCgibWVzc2FnZSIpOgogICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBzdHIoZGF0YS5nZXQoIm1lc3NhZ2UiKSkKICAgICAgICAgICAgaWYgYXR0ZW1wdCA8IENNRF9QT0xMX0FUVEVNUFRTOgogICAgICAgICAgICAgICAgYXdhaXQgYXN5bmNpby5zbGVlcChDTURfUE9MTF9JTlRFUlZBTCkKICAgICAgICByZXR1cm4gRmFsc2UsIG1lc3NhZ2UK
+"""智能电动车管家云端接口封装（纯 aiohttp，无需额外依赖）。"""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import logging
+import re
+from typing import Any
+
+from aiohttp import ClientError, ClientSession, ClientTimeout
+
+from .const import (
+    ACCOUNT_ID,
+    API_BASE,
+    CMD_POLL_ATTEMPTS,
+    CMD_POLL_INTERVAL,
+    LOGIN_TYPE_EMAIL,
+    LOGIN_TYPE_PHONE,
+)
+
+_LOGGER = logging.getLogger(__name__)
+
+REQUEST_TIMEOUT = ClientTimeout(total=20)
+
+
+class ZnddcError(Exception):
+    """接口调用异常基类。"""
+
+
+class ZnddcCannotConnect(ZnddcError):
+    """网络不可用或返回异常。"""
+
+
+class ZnddcAuthError(ZnddcError):
+    """账号密码错误或登录过期。"""
+
+
+def _is_ok(payload: dict[str, Any]) -> bool:
+    return str(payload.get("ret")) in ("1", "True", "true")
+
+
+def _code(payload: dict[str, Any]) -> str:
+    value = payload.get("code")
+    return "" if value is None else str(value)
+
+
+def _msg(payload: dict[str, Any]) -> str:
+    return str(payload.get("msg") or "未知错误")
+
+
+class ZnddcApi:
+    """一个账号对应一个实例，内部维护 token。"""
+
+    def __init__(
+        self,
+        session: ClientSession,
+        account: str,
+        password: str,
+        login_type: str | None = None,
+    ) -> None:
+        self._session = session
+        self.account = (account or "").strip()
+        password = (password or "").strip()
+        # 原 App 输入法容易把结尾句点打成中文句号，这里自动纠正
+        if password.endswith("。"):
+            password = password[:-1] + "."
+        self.password = password
+        self.login_type = login_type
+        self.token: str | None = None
+        self._login_lock = asyncio.Lock()
+
+    # ------------------------------------------------------------------ 基础
+    @property
+    def is_phone(self) -> bool:
+        if self.login_type == LOGIN_TYPE_PHONE:
+            return True
+        if self.login_type == LOGIN_TYPE_EMAIL:
+            return False
+        # 未指定时按格式兜底判断
+        return bool(re.fullmatch(r"1\d{10}", self.account))
+
+    async def _get(self, path: str, params: dict[str, Any]) -> dict[str, Any]:
+        url = API_BASE + path
+        try:
+            async with self._session.get(
+                url, params=params, timeout=REQUEST_TIMEOUT
+            ) as response:
+                if response.status != 200:
+                    raise ZnddcCannotConnect(f"HTTP {response.status}")
+                text = await response.text()
+        except (ClientError, asyncio.TimeoutError) as err:
+            raise ZnddcCannotConnect(f"网络异常: {err}") from err
+
+        try:
+            payload = json.loads(text)
+        except ValueError as err:
+            raise ZnddcCannotConnect("接口返回内容不是合法 JSON") from err
+        if not isinstance(payload, dict):
+            raise ZnddcCannotConnect("接口返回结构异常")
+        return payload
+
+    # ------------------------------------------------------------------ 登录
+    async def async_login(self) -> str:
+        """登录并缓存 token。"""
+        if self.is_phone:
+            params: dict[str, Any] = {"phone": self.account, "loginType": "11"}
+        else:
+            params = {"mail": self.account, "loginType": "12"}
+        params["accountId"] = ACCOUNT_ID
+        params["password"] = self.password
+
+        payload = await self._get("user/loginT.do", params)
+        if not _is_ok(payload):
+            raise ZnddcAuthError(_msg(payload))
+
+        data = payload.get("data") or {}
+        token = data.get("token") if isinstance(data, dict) else None
+        if not token:
+            raise ZnddcAuthError("登录成功但未返回 token")
+        self.token = str(token)
+        return self.token
+
+    async def _async_ensure_token(self) -> str:
+        if self.token:
+            return self.token
+        async with self._login_lock:
+            if not self.token:
+                await self.async_login()
+        assert self.token is not None
+        return self.token
+
+    async def _async_call(
+        self,
+        path: str,
+        params: dict[str, Any] | None = None,
+        *,
+        retry_auth: bool = True,
+    ) -> dict[str, Any]:
+        token = await self._async_ensure_token()
+        call_params = dict(params or {})
+        call_params["token"] = token
+
+        payload = await self._get(path, call_params)
+        if _code(payload) == "-1002" and retry_auth:
+            _LOGGER.debug("token 失效，重新登录")
+            async with self._login_lock:
+                self.token = None
+                await self.async_login()
+            call_params["token"] = self.token
+            payload = await self._get(path, call_params)
+        return payload
+
+    # ------------------------------------------------------------------ 业务
+    async def async_get_devices(self) -> list[dict[str, Any]]:
+        """当前账号下已绑定的车辆列表。"""
+        payload = await self._async_call("machineBound/findListByUserId.do")
+        if not _is_ok(payload):
+            raise ZnddcError(_msg(payload))
+        data = payload.get("data")
+        if isinstance(data, dict):
+            data = data.get("list") or data.get("records") or []
+        return [item for item in (data or []) if isinstance(item, dict)]
+
+    async def async_get_status(
+        self, machine_no: str, map_type: str = "2"
+    ) -> dict[str, Any]:
+        payload = await self._async_call(
+            "machine/getMachineStatusST.do",
+            {"machineNo": machine_no, "mapType": map_type},
+        )
+        if not _is_ok(payload):
+            raise ZnddcError(_msg(payload))
+        data = payload.get("data")
+        return data if isinstance(data, dict) else {}
+
+    async def async_get_address(
+        self, lon: float, lat: float, map_type: str = "2"
+    ) -> str | None:
+        payload = await self._async_call(
+            "map/getAdd.do", {"mapType": map_type, "lon": lon, "lat": lat}
+        )
+        if not _is_ok(payload):
+            return None
+        data = payload.get("data")
+        return str(data) if data else None
+
+    async def async_get_ride_by_date(
+        self, machine_no: str, date_stamp_ms: int
+    ) -> dict[str, Any]:
+        payload = await self._async_call(
+            "history/getRideByDateST.do",
+            {"machineNo": machine_no, "dateStamp": date_stamp_ms},
+        )
+        if not _is_ok(payload):
+            return {}
+        data = payload.get("data")
+        return data if isinstance(data, dict) else {}
+
+    async def async_get_ride_by_time(
+        self, machine_no: str, date_stamp_ms: int
+    ) -> list[dict[str, Any]]:
+        payload = await self._async_call(
+            "history/getRideByTimeST.do",
+            {"machineNo": machine_no, "dateStamp": date_stamp_ms},
+        )
+        if not _is_ok(payload):
+            return []
+        data = payload.get("data")
+        return [item for item in (data or []) if isinstance(item, dict)]
+
+    async def async_get_bms(self, machine_no: str) -> dict[str, Any]:
+        """BMS 详情（部分车型无 BMS 时返回空）。"""
+        payload = await self._async_call(
+            "machine/getBmsInfo.do", {"machineNo": machine_no}
+        )
+        if not _is_ok(payload):
+            return {}
+        data = payload.get("data")
+        return data if isinstance(data, dict) else {}
+
+    async def async_ter_control(self, machine_no: str, cmd: int) -> str:
+        """下发控制指令，返回用于轮询回执的 serialNo。"""
+        payload = await self._async_call(
+            "machine/terControl.do", {"machineNo": machine_no, "type": cmd}
+        )
+        if not _is_ok(payload):
+            raise ZnddcError(_msg(payload))
+        data = payload.get("data")
+        if isinstance(data, dict):
+            serial = data.get("serialNo") or data.get("serial")
+        else:
+            serial = data
+        if not serial:
+            raise ZnddcError("指令已发送但未获得回执编号")
+        return str(serial)
+
+    async def async_wait_command(self, serial_no: str) -> tuple[bool, str]:
+        """轮询指令执行结果。"""
+        message = ""
+        for attempt in range(CMD_POLL_ATTEMPTS + 1):
+            payload = await self._async_call("machine/loop.do", {"serialNo": serial_no})
+            data = payload.get("data")
+            if _is_ok(payload) and isinstance(data, dict):
+                if str(data.get("success")) in ("True", "true", "1"):
+                    return True, message
+                if data.get("message"):
+                    message = str(data.get("message"))
+            if attempt < CMD_POLL_ATTEMPTS:
+                await asyncio.sleep(CMD_POLL_INTERVAL)
+        return False, message

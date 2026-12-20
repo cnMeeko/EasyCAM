@@ -1,1 +1,220 @@
-IiIi5p6B566AIE9OVklGIOWuouaIt+err++8iOWPquWBmuWPluiuvuWkh+S/oeaBryAvIOWPliBSVFNQIOWcsOWdgCAvIOWPluaKk+WbvuWcsOWdgO+8iS4iIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhc3luY2lvCmltcG9ydCBiYXNlNjQKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IG9zCmltcG9ydCB4bWwuZXRyZWUuRWxlbWVudFRyZWUgYXMgRVQKZnJvbSBkYXRldGltZSBpbXBvcnQgVVRDLCBkYXRldGltZQpmcm9tIHVybGxpYi5wYXJzZSBpbXBvcnQgdXJsc3BsaXQKCmltcG9ydCBhaW9odHRwCgpOU19TT0FQID0gImh0dHA6Ly93d3cudzMub3JnLzIwMDMvMDUvc29hcC1lbnZlbG9wZSIKTlNfV1NTRSA9ICJodHRwOi8vZG9jcy5vYXNpcy1vcGVuLm9yZy93c3MvMjAwNC8wMS9vYXNpcy0yMDA0MDEtd3NzLXdzc2VjdXJpdHktc2VjZXh0LTEuMC54c2QiCk5TX1dTVSA9ICJodHRwOi8vZG9jcy5vYXNpcy1vcGVuLm9yZy93c3MvMjAwNC8wMS9vYXNpcy0yMDA0MDEtd3NzLXdzc2VjdXJpdHktdXRpbGl0eS0xLjAueHNkIgpOU19URFMgPSAiaHR0cDovL3d3dy5vbnZpZi5vcmcvdmVyMTAvZGV2aWNlL3dzZGwiCk5TX1RSVCA9ICJodHRwOi8vd3d3Lm9udmlmLm9yZy92ZXIxMC9tZWRpYS93c2RsIgpOU19UVCA9ICJodHRwOi8vd3d3Lm9udmlmLm9yZy92ZXIxMC9zY2hlbWEiCgoKY2xhc3MgT252aWZFcnJvcihFeGNlcHRpb24pOgogICAgIiIiT05WSUYg6YCa6K6v5aSx6LSlLiIiIgoKCmRlZiBfc2VjdXJpdHlfaGVhZGVyKHVzZXJuYW1lOiBzdHIsIHBhc3N3b3JkOiBzdHIpIC0+IHN0cjoKICAgIG5vbmNlID0gb3MudXJhbmRvbSgxNikKICAgIGNyZWF0ZWQgPSBkYXRldGltZS5ub3coVVRDKS5zdHJmdGltZSgiJVktJW0tJWRUJUg6JU06JVNaIikKICAgIGRpZ2VzdCA9IGJhc2U2NC5iNjRlbmNvZGUoCiAgICAgICAgaGFzaGxpYi5zaGExKG5vbmNlICsgY3JlYXRlZC5lbmNvZGUoKSArIHBhc3N3b3JkLmVuY29kZSgpKS5kaWdlc3QoKQogICAgKS5kZWNvZGUoKQogICAgbm9uY2VfYjY0ID0gYmFzZTY0LmI2NGVuY29kZShub25jZSkuZGVjb2RlKCkKICAgIHJldHVybiAoCiAgICAgICAgZic8czpIZWFkZXI+PHdzc2U6U2VjdXJpdHkgeG1sbnM6d3NzZT0ie05TX1dTU0V9IiAnCiAgICAgICAgZid4bWxuczp3c3U9IntOU19XU1V9IiBzOm11c3RVbmRlcnN0YW5kPSIxIj4nCiAgICAgICAgZiI8d3NzZTpVc2VybmFtZVRva2VuPiIKICAgICAgICBmIjx3c3NlOlVzZXJuYW1lPnt1c2VybmFtZX08L3dzc2U6VXNlcm5hbWU+IgogICAgICAgIGYnPHdzc2U6UGFzc3dvcmQgVHlwZT0iaHR0cDovL2RvY3Mub2FzaXMtb3Blbi5vcmcvd3NzLzIwMDQvMDEvJwogICAgICAgIGYnb2FzaXMtMjAwNDAxLXdzcy11c2VybmFtZS10b2tlbi1wcm9maWxlLTEuMCNQYXNzd29yZERpZ2VzdCI+e2RpZ2VzdH08L3dzc2U6UGFzc3dvcmQ+JwogICAgICAgIGYnPHdzc2U6Tm9uY2UgRW5jb2RpbmdUeXBlPSJodHRwOi8vZG9jcy5vYXNpcy1vcGVuLm9yZy93c3MvMjAwNC8wMS8nCiAgICAgICAgZidvYXNpcy0yMDA0MDEtd3NzLXNvYXAtbWVzc2FnZS1zZWN1cml0eS0xLjAjQmFzZTY0QmluYXJ5Ij57bm9uY2VfYjY0fTwvd3NzZTpOb25jZT4nCiAgICAgICAgZiI8d3N1OkNyZWF0ZWQ+e2NyZWF0ZWR9PC93c3U6Q3JlYXRlZD4iCiAgICAgICAgZiI8L3dzc2U6VXNlcm5hbWVUb2tlbj48L3dzc2U6U2VjdXJpdHk+PC9zOkhlYWRlcj4iCiAgICApCgoKZGVmIF9lbnZlbG9wZShib2R5OiBzdHIsIHVzZXJuYW1lOiBzdHIgfCBOb25lLCBwYXNzd29yZDogc3RyIHwgTm9uZSkgLT4gc3RyOgogICAgaGVhZGVyID0gX3NlY3VyaXR5X2hlYWRlcih1c2VybmFtZSwgcGFzc3dvcmQgb3IgIiIpIGlmIHVzZXJuYW1lIGVsc2UgIiIKICAgIHJldHVybiAoCiAgICAgICAgJzw/eG1sIHZlcnNpb249IjEuMCIgZW5jb2Rpbmc9IlVURi04Ij8+JwogICAgICAgIGYnPHM6RW52ZWxvcGUgeG1sbnM6cz0ie05TX1NPQVB9IiB4bWxuczp0ZHM9IntOU19URFN9IiAnCiAgICAgICAgZid4bWxuczp0cnQ9IntOU19UUlR9IiB4bWxuczp0dD0ie05TX1RUfSI+e2hlYWRlcn0nCiAgICAgICAgZiI8czpCb2R5Pntib2R5fTwvczpCb2R5PjwvczpFbnZlbG9wZT4iCiAgICApCgoKY2xhc3MgT252aWZDYW1lcmE6CiAgICAiIiLkuIDkuKrlpJ/nlKjnmoQgT05WSUYg5a6i5oi356uvLiIiIgoKICAgIGRlZiBfX2luaXRfXygKICAgICAgICBzZWxmLAogICAgICAgIGhvc3Q6IHN0ciwKICAgICAgICBwb3J0OiBpbnQsCiAgICAgICAgdXNlcm5hbWU6IHN0ciB8IE5vbmUgPSBOb25lLAogICAgICAgIHBhc3N3b3JkOiBzdHIgfCBOb25lID0gTm9uZSwKICAgICAgICBzZXNzaW9uOiBhaW9odHRwLkNsaWVudFNlc3Npb24gfCBOb25lID0gTm9uZSwKICAgICAgICBzY2hlbWU6IHN0ciA9ICJodHRwIiwKICAgICkgLT4gTm9uZToKICAgICAgICBzZWxmLmhvc3QgPSBob3N0CiAgICAgICAgc2VsZi5wb3J0ID0gcG9ydAogICAgICAgIHNlbGYudXNlcm5hbWUgPSB1c2VybmFtZSBvciBOb25lCiAgICAgICAgc2VsZi5wYXNzd29yZCA9IHBhc3N3b3JkIG9yICIiCiAgICAgICAgc2VsZi5fc2Vzc2lvbiA9IHNlc3Npb24KICAgICAgICBzZWxmLl9vd25fc2Vzc2lvbiA9IHNlc3Npb24gaXMgTm9uZQogICAgICAgIHNlbGYuYmFzZSA9IGYie3NjaGVtZX06Ly97aG9zdH06e3BvcnR9IgogICAgICAgIHNlbGYuZGV2aWNlX3NlcnZpY2UgPSBmIntzZWxmLmJhc2V9L29udmlmL2RldmljZV9zZXJ2aWNlIgogICAgICAgIHNlbGYubWVkaWFfc2VydmljZTogc3RyIHwgTm9uZSA9IE5vbmUKCiAgICBhc3luYyBkZWYgX19hZW50ZXJfXyhzZWxmKSAtPiBPbnZpZkNhbWVyYToKICAgICAgICBpZiBzZWxmLl9zZXNzaW9uIGlzIE5vbmU6CiAgICAgICAgICAgIHNlbGYuX3Nlc3Npb24gPSBhaW9odHRwLkNsaWVudFNlc3Npb24oCiAgICAgICAgICAgICAgICB0aW1lb3V0PWFpb2h0dHAuQ2xpZW50VGltZW91dCh0b3RhbD0xMikKICAgICAgICAgICAgKQogICAgICAgIHJldHVybiBzZWxmCgogICAgYXN5bmMgZGVmIF9fYWV4aXRfXyhzZWxmLCAqZXhjX2luZm8pIC0+IE5vbmU6CiAgICAgICAgaWYgc2VsZi5fb3duX3Nlc3Npb24gYW5kIHNlbGYuX3Nlc3Npb24gaXMgbm90IE5vbmU6CiAgICAgICAgICAgIGF3YWl0IHNlbGYuX3Nlc3Npb24uY2xvc2UoKQogICAgICAgICAgICBzZWxmLl9zZXNzaW9uID0gTm9uZQoKICAgIGFzeW5jIGRlZiBfcG9zdChzZWxmLCB1cmw6IHN0ciwgYm9keTogc3RyKSAtPiBFVC5FbGVtZW50OgogICAgICAgIGFzc2VydCBzZWxmLl9zZXNzaW9uIGlzIG5vdCBOb25lCiAgICAgICAgeG1sID0gX2VudmVsb3BlKGJvZHksIHNlbGYudXNlcm5hbWUsIHNlbGYucGFzc3dvcmQpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBhc3luYyB3aXRoIHNlbGYuX3Nlc3Npb24ucG9zdCgKICAgICAgICAgICAgICAgIHVybCwKICAgICAgICAgICAgICAgIGRhdGE9eG1sLmVuY29kZSgpLAogICAgICAgICAgICAgICAgaGVhZGVycz17IkNvbnRlbnQtVHlwZSI6ICdhcHBsaWNhdGlvbi9zb2FwK3htbDsgY2hhcnNldD11dGYtOCd9LAogICAgICAgICAgICApIGFzIHJlc3A6CiAgICAgICAgICAgICAgICB0ZXh0ID0gYXdhaXQgcmVzcC50ZXh0KCkKICAgICAgICAgICAgICAgIGlmIHJlc3Auc3RhdHVzICE9IDIwMDoKICAgICAgICAgICAgICAgICAgICByYWlzZSBPbnZpZkVycm9yKGYiSFRUUCB7cmVzcC5zdGF0dXN9OiB7dGV4dFs6MjAwXX0iKQogICAgICAgIGV4Y2VwdCAoYWlvaHR0cC5DbGllbnRFcnJvciwgYXN5bmNpby5UaW1lb3V0RXJyb3IpIGFzIGVycjoKICAgICAgICAgICAgcmFpc2UgT252aWZFcnJvcihmIui/nuaOpeWksei0pToge2Vycn0iKSBmcm9tIGVycgoKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJvb3QgPSBFVC5mcm9tc3RyaW5nKHRleHQpCiAgICAgICAgZXhjZXB0IEVULlBhcnNlRXJyb3IgYXMgZXJyOgogICAgICAgICAgICByYWlzZSBPbnZpZkVycm9yKGYi5ZON5bqU5LiN5pivIFhNTDoge3RleHRbOjIwMF19IikgZnJvbSBlcnIKCiAgICAgICAgZmF1bHQgPSByb290LmZpbmQoZiIuLy97e3tOU19TT0FQfX19RmF1bHQiKQogICAgICAgIGlmIGZhdWx0IGlzIG5vdCBOb25lOgogICAgICAgICAgICByZWFzb24gPSBmYXVsdC5maW5kdGV4dChmIi4vL3t7e05TX1NPQVB9fX1UZXh0Iikgb3IgIlVua25vd24gZmF1bHQiCiAgICAgICAgICAgIHJhaXNlIE9udmlmRXJyb3IoZiJPTlZJRiDov5Tlm57plJnor686IHtyZWFzb259IikKICAgICAgICByZXR1cm4gcm9vdAoKICAgIGFzeW5jIGRlZiBhc3luY19nZXRfZGV2aWNlX2luZm8oc2VsZikgLT4gZGljdFtzdHIsIHN0cl06CiAgICAgICAgIiIi6K+75Y+W5Y6C5ZWGIC8g5Z6L5Y+3IC8g5Zu65Lu2IC8g5bqP5YiX5Y+3LiIiIgogICAgICAgIHJvb3QgPSBhd2FpdCBzZWxmLl9wb3N0KAogICAgICAgICAgICBzZWxmLmRldmljZV9zZXJ2aWNlLCAiPHRkczpHZXREZXZpY2VJbmZvcm1hdGlvbi8+IgogICAgICAgICkKICAgICAgICBpbmZvOiBkaWN0W3N0ciwgc3RyXSA9IHt9CiAgICAgICAgbm9kZSA9IHJvb3QuZmluZChmIi4vL3t7e05TX1REU319fUdldERldmljZUluZm9ybWF0aW9uUmVzcG9uc2UiKQogICAgICAgIGlmIG5vZGUgaXMgTm9uZToKICAgICAgICAgICAgcmV0dXJuIGluZm8KICAgICAgICBmb3Iga2V5IGluICgKICAgICAgICAgICAgIk1hbnVmYWN0dXJlciIsCiAgICAgICAgICAgICJNb2RlbCIsCiAgICAgICAgICAgICJGaXJtd2FyZVZlcnNpb24iLAogICAgICAgICAgICAiU2VyaWFsTnVtYmVyIiwKICAgICAgICAgICAgIkhhcmR3YXJlSWQiLAogICAgICAgICk6CiAgICAgICAgICAgIHZhbHVlID0gbm9kZS5maW5kdGV4dChmInt7e05TX1REU319fXtrZXl9IikKICAgICAgICAgICAgaWYgdmFsdWU6CiAgICAgICAgICAgICAgICBpbmZvW2tleV0gPSB2YWx1ZS5zdHJpcCgpCiAgICAgICAgcmV0dXJuIGluZm8KCiAgICBhc3luYyBkZWYgYXN5bmNfZGlzY292ZXJfbWVkaWFfc2VydmljZShzZWxmKSAtPiBzdHI6CiAgICAgICAgIiIi6YCa6L+HIEdldENhcGFiaWxpdGllcyDmib7liLDlqpLkvZPmnI3liqHlnLDlnYAuIiIiCiAgICAgICAgaWYgc2VsZi5tZWRpYV9zZXJ2aWNlOgogICAgICAgICAgICByZXR1cm4gc2VsZi5tZWRpYV9zZXJ2aWNlCiAgICAgICAgcm9vdCA9IGF3YWl0IHNlbGYuX3Bvc3QoCiAgICAgICAgICAgIHNlbGYuZGV2aWNlX3NlcnZpY2UsCiAgICAgICAgICAgICI8dGRzOkdldENhcGFiaWxpdGllcz48dGRzOkNhdGVnb3J5Pk1lZGlhPC90ZHM6Q2F0ZWdvcnk+PC90ZHM6R2V0Q2FwYWJpbGl0aWVzPiIsCiAgICAgICAgKQogICAgICAgIG1lZGlhID0gcm9vdC5maW5kKGYiLi8ve3t7TlNfVFR9fX1NZWRpYSIpCiAgICAgICAgaWYgbWVkaWEgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIHhhZGRyID0gbWVkaWEuZmluZHRleHQoZiJ7e3tOU19UVH19fVhBZGRyIikKICAgICAgICAgICAgaWYgeGFkZHI6CiAgICAgICAgICAgICAgICBzZWxmLm1lZGlhX3NlcnZpY2UgPSB4YWRkci5zdHJpcCgpCiAgICAgICAgICAgICAgICByZXR1cm4gc2VsZi5tZWRpYV9zZXJ2aWNlCiAgICAgICAgIyDlhZzlupXvvJrmjInluLjop4Hot6/lvoQKICAgICAgICBzZWxmLm1lZGlhX3NlcnZpY2UgPSBmIntzZWxmLmJhc2V9L29udmlmL21lZGlhX3NlcnZpY2UiCiAgICAgICAgcmV0dXJuIHNlbGYubWVkaWFfc2VydmljZQoKICAgIGFzeW5jIGRlZiBhc3luY19nZXRfcHJvZmlsZXMoc2VsZikgLT4gbGlzdFtzdHJdOgogICAgICAgICIiIui/lOWbnuWqkuS9k+mFjee9rihwcm9maWxlKSB0b2tlbiDliJfooaguIiIiCiAgICAgICAgbWVkaWEgPSBhd2FpdCBzZWxmLmFzeW5jX2Rpc2NvdmVyX21lZGlhX3NlcnZpY2UoKQogICAgICAgIHJvb3QgPSBhd2FpdCBzZWxmLl9wb3N0KG1lZGlhLCAiPHRydDpHZXRQcm9maWxlcy8+IikKICAgICAgICB0b2tlbnMgPSBbCiAgICAgICAgICAgIG5vZGUuZ2V0KCJ0b2tlbiIpCiAgICAgICAgICAgIGZvciBub2RlIGluIHJvb3QuZmluZGFsbChmIi4vL3t7e05TX1RSVH19fVByb2ZpbGVzIikKICAgICAgICAgICAgaWYgbm9kZS5nZXQoInRva2VuIikKICAgICAgICBdCiAgICAgICAgaWYgbm90IHRva2VuczoKICAgICAgICAgICAgcmFpc2UgT252aWZFcnJvcigi5pGE5YOP5aS05rKh5pyJ6L+U5Zue5Lu75L2V5aqS5L2T6YWN572uKFByb2ZpbGUpIikKICAgICAgICByZXR1cm4gdG9rZW5zCgogICAgYXN5bmMgZGVmIGFzeW5jX2dldF9zdHJlYW1fdXJpKHNlbGYsIHRva2VuOiBzdHIpIC0+IHN0cjoKICAgICAgICAiIiLlj5YgUlRTUCDmkq3mlL7lnLDlnYAuIiIiCiAgICAgICAgbWVkaWEgPSBhd2FpdCBzZWxmLmFzeW5jX2Rpc2NvdmVyX21lZGlhX3NlcnZpY2UoKQogICAgICAgIGJvZHkgPSAoCiAgICAgICAgICAgICI8dHJ0OkdldFN0cmVhbVVyaT4iCiAgICAgICAgICAgICI8dHJ0OlN0cmVhbVNldHVwPiIKICAgICAgICAgICAgIjx0dDpTdHJlYW0+UlRQLVVuaWNhc3Q8L3R0OlN0cmVhbT4iCiAgICAgICAgICAgICI8dHQ6VHJhbnNwb3J0Pjx0dDpQcm90b2NvbD5SVFNQPC90dDpQcm90b2NvbD48L3R0OlRyYW5zcG9ydD4iCiAgICAgICAgICAgICI8L3RydDpTdHJlYW1TZXR1cD4iCiAgICAgICAgICAgIGYiPHRydDpQcm9maWxlVG9rZW4+e3Rva2VufTwvdHJ0OlByb2ZpbGVUb2tlbj4iCiAgICAgICAgICAgICI8L3RydDpHZXRTdHJlYW1Vcmk+IgogICAgICAgICkKICAgICAgICByb290ID0gYXdhaXQgc2VsZi5fcG9zdChtZWRpYSwgYm9keSkKICAgICAgICB1cmkgPSByb290LmZpbmR0ZXh0KAogICAgICAgICAgICBmIi4vL3t7e05TX1RSVH19fUdldFN0cmVhbVVyaVJlc3BvbnNlLyIKICAgICAgICAgICAgZiJ7e3tOU19UUlR9fX1NZWRpYVVyaS97e3tOU19UVH19fVVyaSIKICAgICAgICApCiAgICAgICAgaWYgbm90IHVyaToKICAgICAgICAgICAgcmFpc2UgT252aWZFcnJvcigi5pGE5YOP5aS05rKh5pyJ6L+U5ZueIFJUU1Ag5Zyw5Z2AIikKICAgICAgICByZXR1cm4gdXJpLnN0cmlwKCkKCiAgICBhc3luYyBkZWYgYXN5bmNfZ2V0X3NuYXBzaG90X3VyaShzZWxmLCB0b2tlbjogc3RyKSAtPiBzdHIgfCBOb25lOgogICAgICAgICIiIuWPluaKk+WbvuWcsOWdgO+8iOmDqOWIhuaRhOWDj+WktOS4jeaUr+aMge+8iS4iIiIKICAgICAgICBtZWRpYSA9IGF3YWl0IHNlbGYuYXN5bmNfZGlzY292ZXJfbWVkaWFfc2VydmljZSgpCiAgICAgICAgYm9keSA9ICgKICAgICAgICAgICAgIjx0cnQ6R2V0U25hcHNob3RVcmk+IgogICAgICAgICAgICBmIjx0cnQ6UHJvZmlsZVRva2VuPnt0b2tlbn08L3RydDpQcm9maWxlVG9rZW4+IgogICAgICAgICAgICAiPC90cnQ6R2V0U25hcHNob3RVcmk+IgogICAgICAgICkKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJvb3QgPSBhd2FpdCBzZWxmLl9wb3N0KG1lZGlhLCBib2R5KQogICAgICAgIGV4Y2VwdCBPbnZpZkVycm9yOgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIHVyaSA9IHJvb3QuZmluZHRleHQoCiAgICAgICAgICAgIGYiLi8ve3t7TlNfVFJUfX19R2V0U25hcHNob3RVcmlSZXNwb25zZS8iCiAgICAgICAgICAgIGYie3t7TlNfVFJUfX19TWVkaWFVcmkve3t7TlNfVFR9fX1VcmkiCiAgICAgICAgKQogICAgICAgIHJldHVybiB1cmkuc3RyaXAoKSBpZiB1cmkgZWxzZSBOb25lCgoKZGVmIHVybF93aXRoX2NyZWRlbnRpYWxzKHVybDogc3RyLCB1c2VybmFtZTogc3RyIHwgTm9uZSwgcGFzc3dvcmQ6IHN0ciB8IE5vbmUpIC0+IHN0cjoKICAgICIiIuaKiui0puWPt+WvhueggeWhnui/myBSVFNQIOWcsOWdgO+8iGZmbXBlZyDorqTov5nnp43lhpnms5XvvIkuIiIiCiAgICBpZiBub3QgdXNlcm5hbWU6CiAgICAgICAgcmV0dXJuIHVybAogICAgcGFydHMgPSB1cmxzcGxpdCh1cmwpCiAgICBpZiBwYXJ0cy51c2VybmFtZToKICAgICAgICByZXR1cm4gdXJsCiAgICBuZXRsb2MgPSBmInt1c2VybmFtZX06e3Bhc3N3b3JkIG9yICcnfUB7cGFydHMuaG9zdG5hbWV9IgogICAgaWYgcGFydHMucG9ydDoKICAgICAgICBuZXRsb2MgKz0gZiI6e3BhcnRzLnBvcnR9IgogICAgcmV0dXJuIHBhcnRzLl9yZXBsYWNlKG5ldGxvYz1uZXRsb2MpLmdldHVybCgpCg==
+"""极简 ONVIF 客户端（只做取设备信息 / 取 RTSP 地址 / 取抓图地址）."""
+
+from __future__ import annotations
+
+import asyncio
+import base64
+import hashlib
+import os
+import xml.etree.ElementTree as ET
+from datetime import UTC, datetime
+from urllib.parse import urlsplit
+
+import aiohttp
+
+NS_SOAP = "http://www.w3.org/2003/05/soap-envelope"
+NS_WSSE = "http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd"
+NS_WSU = "http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd"
+NS_TDS = "http://www.onvif.org/ver10/device/wsdl"
+NS_TRT = "http://www.onvif.org/ver10/media/wsdl"
+NS_TT = "http://www.onvif.org/ver10/schema"
+
+
+class OnvifError(Exception):
+    """ONVIF 通讯失败."""
+
+
+def _security_header(username: str, password: str) -> str:
+    nonce = os.urandom(16)
+    created = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    digest = base64.b64encode(
+        hashlib.sha1(nonce + created.encode() + password.encode()).digest()
+    ).decode()
+    nonce_b64 = base64.b64encode(nonce).decode()
+    return (
+        f'<s:Header><wsse:Security xmlns:wsse="{NS_WSSE}" '
+        f'xmlns:wsu="{NS_WSU}" s:mustUnderstand="1">'
+        f"<wsse:UsernameToken>"
+        f"<wsse:Username>{username}</wsse:Username>"
+        f'<wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/'
+        f'oasis-200401-wss-username-token-profile-1.0#PasswordDigest">{digest}</wsse:Password>'
+        f'<wsse:Nonce EncodingType="http://docs.oasis-open.org/wss/2004/01/'
+        f'oasis-200401-wss-soap-message-security-1.0#Base64Binary">{nonce_b64}</wsse:Nonce>'
+        f"<wsu:Created>{created}</wsu:Created>"
+        f"</wsse:UsernameToken></wsse:Security></s:Header>"
+    )
+
+
+def _envelope(body: str, username: str | None, password: str | None) -> str:
+    header = _security_header(username, password or "") if username else ""
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        f'<s:Envelope xmlns:s="{NS_SOAP}" xmlns:tds="{NS_TDS}" '
+        f'xmlns:trt="{NS_TRT}" xmlns:tt="{NS_TT}">{header}'
+        f"<s:Body>{body}</s:Body></s:Envelope>"
+    )
+
+
+class OnvifCamera:
+    """一个够用的 ONVIF 客户端."""
+
+    def __init__(
+        self,
+        host: str,
+        port: int,
+        username: str | None = None,
+        password: str | None = None,
+        session: aiohttp.ClientSession | None = None,
+        scheme: str = "http",
+    ) -> None:
+        self.host = host
+        self.port = port
+        self.username = username or None
+        self.password = password or ""
+        self._session = session
+        self._own_session = session is None
+        self.base = f"{scheme}://{host}:{port}"
+        self.device_service = f"{self.base}/onvif/device_service"
+        self.media_service: str | None = None
+
+    async def __aenter__(self) -> OnvifCamera:
+        if self._session is None:
+            self._session = aiohttp.ClientSession(
+                timeout=aiohttp.ClientTimeout(total=12)
+            )
+        return self
+
+    async def __aexit__(self, *exc_info) -> None:
+        if self._own_session and self._session is not None:
+            await self._session.close()
+            self._session = None
+
+    async def _post(self, url: str, body: str) -> ET.Element:
+        assert self._session is not None
+        xml = _envelope(body, self.username, self.password)
+        try:
+            async with self._session.post(
+                url,
+                data=xml.encode(),
+                headers={"Content-Type": 'application/soap+xml; charset=utf-8'},
+            ) as resp:
+                text = await resp.text()
+                if resp.status != 200:
+                    raise OnvifError(f"HTTP {resp.status}: {text[:200]}")
+        except (aiohttp.ClientError, asyncio.TimeoutError) as err:
+            raise OnvifError(f"连接失败: {err}") from err
+
+        try:
+            root = ET.fromstring(text)
+        except ET.ParseError as err:
+            raise OnvifError(f"响应不是 XML: {text[:200]}") from err
+
+        fault = root.find(f".//{{{NS_SOAP}}}Fault")
+        if fault is not None:
+            reason = fault.findtext(f".//{{{NS_SOAP}}}Text") or "Unknown fault"
+            raise OnvifError(f"ONVIF 返回错误: {reason}")
+        return root
+
+    async def async_get_device_info(self) -> dict[str, str]:
+        """读取厂商 / 型号 / 固件 / 序列号."""
+        root = await self._post(
+            self.device_service, "<tds:GetDeviceInformation/>"
+        )
+        info: dict[str, str] = {}
+        node = root.find(f".//{{{NS_TDS}}}GetDeviceInformationResponse")
+        if node is None:
+            return info
+        for key in (
+            "Manufacturer",
+            "Model",
+            "FirmwareVersion",
+            "SerialNumber",
+            "HardwareId",
+        ):
+            value = node.findtext(f"{{{NS_TDS}}}{key}")
+            if value:
+                info[key] = value.strip()
+        return info
+
+    async def async_discover_media_service(self) -> str:
+        """通过 GetCapabilities 找到媒体服务地址."""
+        if self.media_service:
+            return self.media_service
+        root = await self._post(
+            self.device_service,
+            "<tds:GetCapabilities><tds:Category>Media</tds:Category></tds:GetCapabilities>",
+        )
+        media = root.find(f".//{{{NS_TT}}}Media")
+        if media is not None:
+            xaddr = media.findtext(f"{{{NS_TT}}}XAddr")
+            if xaddr:
+                self.media_service = xaddr.strip()
+                return self.media_service
+        # 兜底：按常见路径
+        self.media_service = f"{self.base}/onvif/media_service"
+        return self.media_service
+
+    async def async_get_profiles(self) -> list[str]:
+        """返回媒体配置(profile) token 列表."""
+        media = await self.async_discover_media_service()
+        root = await self._post(media, "<trt:GetProfiles/>")
+        tokens = [
+            node.get("token")
+            for node in root.findall(f".//{{{NS_TRT}}}Profiles")
+            if node.get("token")
+        ]
+        if not tokens:
+            raise OnvifError("摄像头没有返回任何媒体配置(Profile)")
+        return tokens
+
+    async def async_get_stream_uri(self, token: str) -> str:
+        """取 RTSP 播放地址."""
+        media = await self.async_discover_media_service()
+        body = (
+            "<trt:GetStreamUri>"
+            "<trt:StreamSetup>"
+            "<tt:Stream>RTP-Unicast</tt:Stream>"
+            "<tt:Transport><tt:Protocol>RTSP</tt:Protocol></tt:Transport>"
+            "</trt:StreamSetup>"
+            f"<trt:ProfileToken>{token}</trt:ProfileToken>"
+            "</trt:GetStreamUri>"
+        )
+        root = await self._post(media, body)
+        uri = root.findtext(
+            f".//{{{NS_TRT}}}GetStreamUriResponse/"
+            f"{{{NS_TRT}}}MediaUri/{{{NS_TT}}}Uri"
+        )
+        if not uri:
+            raise OnvifError("摄像头没有返回 RTSP 地址")
+        return uri.strip()
+
+    async def async_get_snapshot_uri(self, token: str) -> str | None:
+        """取抓图地址（部分摄像头不支持）."""
+        media = await self.async_discover_media_service()
+        body = (
+            "<trt:GetSnapshotUri>"
+            f"<trt:ProfileToken>{token}</trt:ProfileToken>"
+            "</trt:GetSnapshotUri>"
+        )
+        try:
+            root = await self._post(media, body)
+        except OnvifError:
+            return None
+        uri = root.findtext(
+            f".//{{{NS_TRT}}}GetSnapshotUriResponse/"
+            f"{{{NS_TRT}}}MediaUri/{{{NS_TT}}}Uri"
+        )
+        return uri.strip() if uri else None
+
+
+def url_with_credentials(url: str, username: str | None, password: str | None) -> str:
+    """把账号密码塞进 RTSP 地址（ffmpeg 认这种写法）."""
+    if not username:
+        return url
+    parts = urlsplit(url)
+    if parts.username:
+        return url
+    netloc = f"{username}:{password or ''}@{parts.hostname}"
+    if parts.port:
+        netloc += f":{parts.port}"
+    return parts._replace(netloc=netloc).geturl()

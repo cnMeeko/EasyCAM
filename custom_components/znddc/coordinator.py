@@ -1,1 +1,377 @@
-IiIi5pWw5o2u5Y2P6LCD5Zmo77ya6L2u6K+i6L2m6L6G54q25oCB44CB5L2N572u44CB5b2T5pel5LiO6L+RIDcg5aSp6YeM56iL44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXN5bmNpbwppbXBvcnQgbG9nZ2luZwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZSwgdGltZWRlbHRhCmZyb20gdHlwaW5nIGltcG9ydCBBbnkKCmZyb20gaG9tZWFzc2lzdGFudC5jb25maWdfZW50cmllcyBpbXBvcnQgQ29uZmlnRW50cnkKZnJvbSBob21lYXNzaXN0YW50LmNvcmUgaW1wb3J0IEhvbWVBc3Npc3RhbnQKZnJvbSBob21lYXNzaXN0YW50LmV4Y2VwdGlvbnMgaW1wb3J0IENvbmZpZ0VudHJ5QXV0aEZhaWxlZApmcm9tIGhvbWVhc3Npc3RhbnQuaGVscGVycy5ldmVudCBpbXBvcnQgYXN5bmNfY2FsbF9sYXRlcgpmcm9tIGhvbWVhc3Npc3RhbnQuaGVscGVycy51cGRhdGVfY29vcmRpbmF0b3IgaW1wb3J0IERhdGFVcGRhdGVDb29yZGluYXRvciwgVXBkYXRlRmFpbGVkCmZyb20gaG9tZWFzc2lzdGFudC51dGlsIGltcG9ydCBkdCBhcyBkdF91dGlsCgpmcm9tIC5hcGkgaW1wb3J0IFpuZGRjQXBpLCBabmRkY0F1dGhFcnJvciwgWm5kZGNFcnJvcgpmcm9tIC5nZW8gaW1wb3J0IGdjajAyX3RvX3dnczg0CmZyb20gLmNvbnN0IGltcG9ydCAoCiAgICBBRERSRVNTX1JFRlJFU0hfSU5URVJWQUwsCiAgICBDTURfRklORCwKICAgIENNRF9MT0NLLAogICAgQ01EX1NBRERMRV9VTkxPQ0ssCiAgICBDTURfU1RBUlQsCiAgICBDTURfVU5MT0NLLAogICAgQ01EX05BTUVTLAogICAgRE9NQUlOLAogICAgSElTVE9SWV9EQVlTLAogICAgSElTVE9SWV9SRUZSRVNIX0lOVEVSVkFMLAogICAgVE9EQVlfUkVGUkVTSF9JTlRFUlZBTCwKKQoKX0xPR0dFUiA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9fbmFtZV9fKQoKCmRlZiBfdG9fZmxvYXQodmFsdWU6IEFueSkgLT4gZmxvYXQgfCBOb25lOgogICAgaWYgdmFsdWUgaXMgTm9uZSBvciB2YWx1ZSA9PSAiIjoKICAgICAgICByZXR1cm4gTm9uZQogICAgaWYgaXNpbnN0YW5jZSh2YWx1ZSwgc3RyKToKICAgICAgICB2YWx1ZSA9IHZhbHVlLnN0cmlwKCkucmVwbGFjZSgiJSIsICIiKS5yZXBsYWNlKCIsIiwgIiIpCiAgICB0cnk6CiAgICAgICAgcmV0dXJuIGZsb2F0KHZhbHVlKQogICAgZXhjZXB0IChUeXBlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgIHJldHVybiBOb25lCgoKZGVmIF9leHRyYWN0X2Nvb3JkKHN0YXR1czogZGljdFtzdHIsIEFueV0sIGxvbl9rZXk6IHN0ciwgbGF0X2tleTogc3RyKSAtPiB0dXBsZVtmbG9hdCB8IE5vbmUsIGZsb2F0IHwgTm9uZV06CiAgICAiIiLku47nirbmgIHph4zop6PmnpDnu4/nuqzluqbjgIIKCiAgICDkvJjlhYggYGBsb25DL2xhdENgYO+8iEdDSi0wMu+8ie+8jOe8uuWkseaXtuWbnumAgCBgYGxvbi9sYXRgYO+8m0dQUyDmnKrlrprkvY3ml7blkI7lj7DluLjov5Tlm54gMO+8jAogICAgMCDop4bkuLrml6DmlYjlnZDmoIfvvIzpgb/lhY3lnKjlnLDlm77kuIrokL3liLAgKDAsIDApIOmZhOi/keOAggogICAgIiIiCiAgICBsb24gPSBfdG9fZmxvYXQoc3RhdHVzLmdldChsb25fa2V5KSkKICAgIGxhdCA9IF90b19mbG9hdChzdGF0dXMuZ2V0KGxhdF9rZXkpKQogICAgaWYgbG9uIGlzIE5vbmU6CiAgICAgICAgbG9uID0gX3RvX2Zsb2F0KHN0YXR1cy5nZXQoImxvbiIpKQogICAgaWYgbGF0IGlzIE5vbmU6CiAgICAgICAgbGF0ID0gX3RvX2Zsb2F0KHN0YXR1cy5nZXQoImxhdCIpKQogICAgaWYgbG9uIGlzIE5vbmUgb3IgbGF0IGlzIE5vbmUgb3IgbG9uID09IDAuMCBvciBsYXQgPT0gMC4wOgogICAgICAgIHJldHVybiBOb25lLCBOb25lCiAgICByZXR1cm4gbG9uLCBsYXQKCgpkZWYgX3RvX2Jvb2wodmFsdWU6IEFueSkgLT4gYm9vbDoKICAgICIiIuaOpeWPo+eahOW4g+WwlOWAvOWPr+iDveaYryAwLzHjgIF0cnVlL2ZhbHNlIOaIliAiMCIvIjEi44CCIiIiCiAgICBpZiBpc2luc3RhbmNlKHZhbHVlLCBzdHIpOgogICAgICAgIHJldHVybiB2YWx1ZS5zdHJpcCgpLmxvd2VyKCkgaW4gKCIxIiwgInRydWUiLCAieWVzIiwgIm9uIikKICAgIGlmIGlzaW5zdGFuY2UodmFsdWUsIChpbnQsIGZsb2F0KSk6CiAgICAgICAgcmV0dXJuIGJvb2wodmFsdWUpCiAgICByZXR1cm4gYm9vbCh2YWx1ZSkKCgpkZWYgX3BhcnNlX2R1cmF0aW9uX21pbnV0ZXModmFsdWU6IEFueSkgLT4gZmxvYXQgfCBOb25lOgogICAgIiIi5oqKICJISDpNTTpTUyIgLyDnp5LmlbAgLyDliIbpkp/mlbDovazmiJDliIbpkp/jgIIiIiIKICAgIGlmIHZhbHVlIGlzIE5vbmUgb3IgdmFsdWUgPT0gIiI6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGlmIGlzaW5zdGFuY2UodmFsdWUsIHN0cikgYW5kICI6IiBpbiB2YWx1ZToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHBhcnRzID0gW2ludChwYXJ0KSBmb3IgcGFydCBpbiB2YWx1ZS5zcGxpdCgiOiIpXQogICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgIHdoaWxlIGxlbihwYXJ0cykgPCAzOgogICAgICAgICAgICBwYXJ0cy5hcHBlbmQoMCkKICAgICAgICBob3VycywgbWludXRlcywgc2Vjb25kcyA9IHBhcnRzWy0zXSwgcGFydHNbLTJdLCBwYXJ0c1stMV0KICAgICAgICByZXR1cm4gcm91bmQoaG91cnMgKiA2MCArIG1pbnV0ZXMgKyBzZWNvbmRzIC8gNjAsIDEpCiAgICBudW1iZXIgPSBfdG9fZmxvYXQodmFsdWUpCiAgICBpZiBudW1iZXIgaXMgTm9uZToKICAgICAgICByZXR1cm4gTm9uZQogICAgaWYgbnVtYmVyID4gMTAwMDogICMg5piO5pi+5piv56eSCiAgICAgICAgcmV0dXJuIHJvdW5kKG51bWJlciAvIDYwLCAxKQogICAgcmV0dXJuIHJvdW5kKG51bWJlciwgMSkKCgpjbGFzcyBabmRkY0Nvb3JkaW5hdG9yKERhdGFVcGRhdGVDb29yZGluYXRvcltkaWN0W3N0ciwgQW55XV0pOgogICAgIiIi5LiA6L6G6L2m5LiA5Liq5Y2P6LCD5Zmo44CCIiIiCgogICAgZGVmIF9faW5pdF9fKAogICAgICAgIHNlbGYsCiAgICAgICAgaGFzczogSG9tZUFzc2lzdGFudCwKICAgICAgICBlbnRyeTogQ29uZmlnRW50cnksCiAgICAgICAgYXBpOiBabmRkY0FwaSwKICAgICAgICBtYWNoaW5lX25vOiBzdHIsCiAgICAgICAgbWFjaGluZV9uYW1lOiBzdHIsCiAgICAgICAgbWFwX3R5cGU6IHN0ciwKICAgICAgICBhZGRyZXNzX2xvb2t1cDogYm9vbCwKICAgICAgICBzY2FuX2ludGVydmFsOiBpbnQsCiAgICApIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXygKICAgICAgICAgICAgaGFzcywKICAgICAgICAgICAgX0xPR0dFUiwKICAgICAgICAgICAgbmFtZT1mIntET01BSU59LXttYWNoaW5lX25vfSIsCiAgICAgICAgICAgIHVwZGF0ZV9pbnRlcnZhbD10aW1lZGVsdGEoc2Vjb25kcz1zY2FuX2ludGVydmFsKSwKICAgICAgICApCiAgICAgICAgc2VsZi5lbnRyeSA9IGVudHJ5CiAgICAgICAgc2VsZi5hcGkgPSBhcGkKICAgICAgICBzZWxmLm1hY2hpbmVfbm8gPSBtYWNoaW5lX25vCiAgICAgICAgc2VsZi5tYWNoaW5lX25hbWUgPSBtYWNoaW5lX25hbWUKICAgICAgICBzZWxmLm1hcF90eXBlID0gbWFwX3R5cGUKICAgICAgICBzZWxmLmFkZHJlc3NfbG9va3VwID0gYWRkcmVzc19sb29rdXAKCiAgICAgICAgc2VsZi5kYXRhID0gewogICAgICAgICAgICAic3RhdHVzIjoge30sCiAgICAgICAgICAgICJhZGRyZXNzIjogTm9uZSwKICAgICAgICAgICAgInRvZGF5Ijoge30sCiAgICAgICAgICAgICJob3VybHkiOiBbXSwKICAgICAgICAgICAgImhpc3RvcnkiOiBbXSwKICAgICAgICB9CiAgICAgICAgc2VsZi5fbGFzdF90b2RheV9hdDogZGF0ZXRpbWUgfCBOb25lID0gTm9uZQogICAgICAgIHNlbGYuX2xhc3RfaGlzdG9yeV9hdDogZGF0ZXRpbWUgfCBOb25lID0gTm9uZQogICAgICAgIHNlbGYuX2xhc3RfYWRkcmVzc19hdDogZGF0ZXRpbWUgfCBOb25lID0gTm9uZQogICAgICAgIHNlbGYuX2FkZHJlc3NfY29vcmRzOiB0dXBsZVtmbG9hdCwgZmxvYXRdIHwgTm9uZSA9IE5vbmUKICAgICAgICBzZWxmLl9jb21tYW5kX2xvY2sgPSBhc3luY2lvLkxvY2soKQoKICAgICMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIOi9ruivogogICAgYXN5bmMgZGVmIF9hc3luY191cGRhdGVfZGF0YShzZWxmKSAtPiBkaWN0W3N0ciwgQW55XToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHN0YXR1cyA9IGF3YWl0IHNlbGYuYXBpLmFzeW5jX2dldF9zdGF0dXMoc2VsZi5tYWNoaW5lX25vLCBzZWxmLm1hcF90eXBlKQogICAgICAgIGV4Y2VwdCBabmRkY0F1dGhFcnJvciBhcyBlcnI6CiAgICAgICAgICAgIHJhaXNlIENvbmZpZ0VudHJ5QXV0aEZhaWxlZChzdHIoZXJyKSkgZnJvbSBlcnIKICAgICAgICBleGNlcHQgWm5kZGNFcnJvciBhcyBlcnI6CiAgICAgICAgICAgIHJhaXNlIFVwZGF0ZUZhaWxlZChzdHIoZXJyKSkgZnJvbSBlcnIKCiAgICAgICAgaWYgbm90IHN0YXR1czoKICAgICAgICAgICAgcmFpc2UgVXBkYXRlRmFpbGVkKCLmnKrojrflj5bliLDovabovobnirbmgIEiKQoKICAgICAgICBub3cgPSBkdF91dGlsLm5vdygpCiAgICAgICAgZGF0YTogZGljdFtzdHIsIEFueV0gPSB7CiAgICAgICAgICAgICJzdGF0dXMiOiBzdGF0dXMsCiAgICAgICAgICAgICJhZGRyZXNzIjogc2VsZi5kYXRhLmdldCgiYWRkcmVzcyIpLAogICAgICAgICAgICAidG9kYXkiOiBzZWxmLmRhdGEuZ2V0KCJ0b2RheSIpIG9yIHt9LAogICAgICAgICAgICAiaG91cmx5Ijogc2VsZi5kYXRhLmdldCgiaG91cmx5Iikgb3IgW10sCiAgICAgICAgICAgICJoaXN0b3J5Ijogc2VsZi5kYXRhLmdldCgiaGlzdG9yeSIpIG9yIFtdLAogICAgICAgIH0KCiAgICAgICAgYXdhaXQgc2VsZi5fYXN5bmNfbWF5YmVfYWRkcmVzcyhzdGF0dXMsIGRhdGEsIG5vdykKICAgICAgICBhd2FpdCBzZWxmLl9hc3luY19tYXliZV90b2RheShzdGF0dXMsIGRhdGEsIG5vdykKICAgICAgICBhd2FpdCBzZWxmLl9hc3luY19tYXliZV9oaXN0b3J5KGRhdGEsIG5vdykKICAgICAgICByZXR1cm4gZGF0YQoKICAgIGFzeW5jIGRlZiBfYXN5bmNfbWF5YmVfYWRkcmVzcygKICAgICAgICBzZWxmLAogICAgICAgIHN0YXR1czogZGljdFtzdHIsIEFueV0sCiAgICAgICAgZGF0YTogZGljdFtzdHIsIEFueV0sCiAgICAgICAgbm93OiBkYXRldGltZSwKICAgICkgLT4gTm9uZToKICAgICAgICBpZiBub3Qgc2VsZi5hZGRyZXNzX2xvb2t1cDoKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgbG9uLCBsYXQgPSBfZXh0cmFjdF9jb29yZChzdGF0dXMsICJsb25DIiwgImxhdEMiKQogICAgICAgIGlmIGxvbiBpcyBOb25lIG9yIGxhdCBpcyBOb25lOgogICAgICAgICAgICByZXR1cm4KICAgICAgICAjIOmAhuWcsOeQhuaOpeWPo+S4juS6keerryBHQ0otMDIg5Z2Q5qCH6YWN5aWX77yM6L+Z6YeM5b+F6aG75LygIEdDSiDljp/lp4vlnZDmoIfvvIwKICAgICAgICAjIOS4jeiDveS9v+eUqOi9rOaNouWQjueahCBXR1MtODTvvIzlkKbliJnlj43mn6XlnLDlnYDkvJrot5/nnYDlgY/np7vjgIIKICAgICAgICBjb29yZHMgPSAobG9uLCBsYXQpCiAgICAgICAgbmVlZCA9ICgKICAgICAgICAgICAgc2VsZi5fYWRkcmVzc19jb29yZHMgIT0gY29vcmRzCiAgICAgICAgICAgIG9yIG5vdCBkYXRhLmdldCgiYWRkcmVzcyIpCiAgICAgICAgICAgIG9yIHNlbGYuX2xhc3RfYWRkcmVzc19hdCBpcyBOb25lCiAgICAgICAgICAgIG9yIChub3cgLSBzZWxmLl9sYXN0X2FkZHJlc3NfYXQpLnRvdGFsX3NlY29uZHMoKQogICAgICAgICAgICA+PSBBRERSRVNTX1JFRlJFU0hfSU5URVJWQUwKICAgICAgICApCiAgICAgICAgaWYgbm90IG5lZWQ6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHRyeToKICAgICAgICAgICAgYWRkcmVzcyA9IGF3YWl0IHNlbGYuYXBpLmFzeW5jX2dldF9hZGRyZXNzKGxvbiwgbGF0LCBzZWxmLm1hcF90eXBlKQogICAgICAgIGV4Y2VwdCBabmRkY0Vycm9yIGFzIGVycjoKICAgICAgICAgICAgX0xPR0dFUi5kZWJ1Zygi6I635Y+W5Zyw5Z2A5aSx6LSlOiAlcyIsIGVycikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgaWYgYWRkcmVzczoKICAgICAgICAgICAgZGF0YVsiYWRkcmVzcyJdID0gYWRkcmVzcwogICAgICAgIHNlbGYuX2FkZHJlc3NfY29vcmRzID0gY29vcmRzCiAgICAgICAgc2VsZi5fbGFzdF9hZGRyZXNzX2F0ID0gbm93CgogICAgYXN5bmMgZGVmIF9hc3luY19tYXliZV90b2RheSgKICAgICAgICBzZWxmLAogICAgICAgIHN0YXR1czogZGljdFtzdHIsIEFueV0sCiAgICAgICAgZGF0YTogZGljdFtzdHIsIEFueV0sCiAgICAgICAgbm93OiBkYXRldGltZSwKICAgICkgLT4gTm9uZToKICAgICAgICBpZiAoCiAgICAgICAgICAgIHNlbGYuX2xhc3RfdG9kYXlfYXQgaXMgbm90IE5vbmUKICAgICAgICAgICAgYW5kIChub3cgLSBzZWxmLl9sYXN0X3RvZGF5X2F0KS50b3RhbF9zZWNvbmRzKCkgPCBUT0RBWV9SRUZSRVNIX0lOVEVSVkFMCiAgICAgICAgICAgIGFuZCAobm93LmRhdGUoKSA9PSBzZWxmLl9sYXN0X3RvZGF5X2F0LmRhdGUoKSkKICAgICAgICApOgogICAgICAgICAgICByZXR1cm4KICAgICAgICBzdGFtcCA9IGludCgKICAgICAgICAgICAgbm93LnJlcGxhY2UoaG91cj0wLCBtaW51dGU9MCwgc2Vjb25kPTAsIG1pY3Jvc2Vjb25kPTApLnRpbWVzdGFtcCgpICogMTAwMAogICAgICAgICkKICAgICAgICB0cnk6CiAgICAgICAgICAgIGRhdGFbInRvZGF5Il0gPSBhd2FpdCBzZWxmLmFwaS5hc3luY19nZXRfcmlkZV9ieV9kYXRlKHNlbGYubWFjaGluZV9ubywgc3RhbXApCiAgICAgICAgICAgIGRhdGFbImhvdXJseSJdID0gYXdhaXQgc2VsZi5hcGkuYXN5bmNfZ2V0X3JpZGVfYnlfdGltZShzZWxmLm1hY2hpbmVfbm8sIHN0YW1wKQogICAgICAgIGV4Y2VwdCBabmRkY0Vycm9yIGFzIGVycjoKICAgICAgICAgICAgX0xPR0dFUi5kZWJ1Zygi6I635Y+W5LuK5pel6YeM56iL5aSx6LSlOiAlcyIsIGVycikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgc2VsZi5fbGFzdF90b2RheV9hdCA9IG5vdwoKICAgIGFzeW5jIGRlZiBfYXN5bmNfbWF5YmVfaGlzdG9yeSgKICAgICAgICBzZWxmLCBkYXRhOiBkaWN0W3N0ciwgQW55XSwgbm93OiBkYXRldGltZQogICAgKSAtPiBOb25lOgogICAgICAgIGlmICgKICAgICAgICAgICAgc2VsZi5fbGFzdF9oaXN0b3J5X2F0IGlzIG5vdCBOb25lCiAgICAgICAgICAgIGFuZCAobm93IC0gc2VsZi5fbGFzdF9oaXN0b3J5X2F0KS50b3RhbF9zZWNvbmRzKCkKICAgICAgICAgICAgPCBISVNUT1JZX1JFRlJFU0hfSU5URVJWQUwKICAgICAgICApOgogICAgICAgICAgICByZXR1cm4KICAgICAgICBoaXN0b3J5OiBsaXN0W2RpY3Rbc3RyLCBBbnldXSA9IFtdCiAgICAgICAgZm9yIG9mZnNldCBpbiByYW5nZShISVNUT1JZX0RBWVMpOgogICAgICAgICAgICBkYXkgPSBub3cuZGF0ZSgpIC0gdGltZWRlbHRhKGRheXM9b2Zmc2V0KQogICAgICAgICAgICBzdGFtcCA9IGludCgKICAgICAgICAgICAgICAgIGRhdGV0aW1lKGRheS55ZWFyLCBkYXkubW9udGgsIGRheS5kYXksIHR6aW5mbz1ub3cudHppbmZvKS50aW1lc3RhbXAoKQogICAgICAgICAgICAgICAgKiAxMDAwCiAgICAgICAgICAgICkKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgaWYgb2Zmc2V0ID09IDAgYW5kIGRhdGEuZ2V0KCJ0b2RheSIpOgogICAgICAgICAgICAgICAgICAgIHJpZGUgPSBkYXRhWyJ0b2RheSJdCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIHJpZGUgPSBhd2FpdCBzZWxmLmFwaS5hc3luY19nZXRfcmlkZV9ieV9kYXRlKAogICAgICAgICAgICAgICAgICAgICAgICBzZWxmLm1hY2hpbmVfbm8sIHN0YW1wCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICBleGNlcHQgWm5kZGNFcnJvcjoKICAgICAgICAgICAgICAgIHJpZGUgPSB7fQogICAgICAgICAgICBoaXN0b3J5LmFwcGVuZCgKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAiZGF0ZSI6IGRheS5pc29mb3JtYXQoKSwKICAgICAgICAgICAgICAgICAgICAibWlsZSI6IF90b19mbG9hdChyaWRlLmdldCgibWlsZSIpKSwKICAgICAgICAgICAgICAgICAgICAicmlkZV90aW1lIjogcmlkZS5nZXQoInJpZGVUaW1lIiksCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICBkYXRhWyJoaXN0b3J5Il0gPSBoaXN0b3J5CiAgICAgICAgc2VsZi5fbGFzdF9oaXN0b3J5X2F0ID0gbm93CgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5oyH5LukCiAgICBhc3luYyBkZWYgYXN5bmNfc2VuZF9jb21tYW5kKHNlbGYsIGFjdGlvbjogc3RyKSAtPiBOb25lOgogICAgICAgICIiIuaJp+ihjOS4gOS4quWKqOS9nO+8mnN0YXJ0IC8gbG9jayAvIGZpbmQgLyBzYWRkbGVfdW5sb2Nr44CCIiIiCiAgICAgICAgYXN5bmMgd2l0aCBzZWxmLl9jb21tYW5kX2xvY2s6CiAgICAgICAgICAgIGlmIGFjdGlvbiA9PSAic3RhcnQiOgogICAgICAgICAgICAgICAgc3RhdHVzID0gc2VsZi5kYXRhLmdldCgic3RhdHVzIikgb3Ige30KICAgICAgICAgICAgICAgIGlmIF90b19ib29sKHN0YXR1cy5nZXQoImxvY2siKSkgYW5kIG5vdCBzZWxmLmlzX3Bvd2VyZWQ6CiAgICAgICAgICAgICAgICAgICAgYXdhaXQgc2VsZi5fYXN5bmNfcnVuKENNRF9VTkxPQ0spCiAgICAgICAgICAgICAgICAgICAgYXdhaXQgYXN5bmNpby5zbGVlcCgwLjgpCiAgICAgICAgICAgICAgICBhd2FpdCBzZWxmLl9hc3luY19ydW4oQ01EX1NUQVJUKQogICAgICAgICAgICBlbGlmIGFjdGlvbiA9PSAibG9jayI6CiAgICAgICAgICAgICAgICBhd2FpdCBzZWxmLl9hc3luY19ydW4oQ01EX0xPQ0spCiAgICAgICAgICAgIGVsaWYgYWN0aW9uID09ICJmaW5kIjoKICAgICAgICAgICAgICAgIGF3YWl0IHNlbGYuX2FzeW5jX3J1bihDTURfRklORCkKICAgICAgICAgICAgZWxpZiBhY3Rpb24gPT0gInNhZGRsZV91bmxvY2siOgogICAgICAgICAgICAgICAgYXdhaXQgc2VsZi5fYXN5bmNfcnVuKENNRF9TQURETEVfVU5MT0NLKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcmFpc2UgWm5kZGNFcnJvcihmIuacquefpeaMh+S7pDoge2FjdGlvbn0iKQoKICAgICAgICB0cnk6CiAgICAgICAgICAgIGF3YWl0IHNlbGYuYXN5bmNfcmVmcmVzaCgpCiAgICAgICAgZXhjZXB0IFpuZGRjRXJyb3IgYXMgZXJyOiAgIyDmnoHlsJHmlbDmg4XlhrXkuIvliLfmlrDlpLHotKXkuI3lvbHlk43mjIfku6Tnu5PmnpwKICAgICAgICAgICAgX0xPR0dFUi5kZWJ1Zygi5oyH5Luk5ZCO5Yi35paw5aSx6LSlOiAlcyIsIGVycikKICAgICAgICAjIOi9pui+hueKtuaAgeS4iuaKpeWPr+iDveacieW7tui/n++8jDgg56eS5ZCO5YaN6KGl5LiA5qyhCiAgICAgICAgYXN5bmNfY2FsbF9sYXRlcihzZWxmLmhhc3MsIDgsIHNlbGYuX2FzeW5jX2xhdGVfcmVmcmVzaCkKCiAgICBhc3luYyBkZWYgX2FzeW5jX2xhdGVfcmVmcmVzaChzZWxmLCBfbm93OiBBbnkpIC0+IE5vbmU6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBhd2FpdCBzZWxmLmFzeW5jX3JlZnJlc2goKQogICAgICAgIGV4Y2VwdCBabmRkY0Vycm9yOgogICAgICAgICAgICBwYXNzCgogICAgYXN5bmMgZGVmIF9hc3luY19ydW4oc2VsZiwgY21kOiBpbnQpIC0+IE5vbmU6CiAgICAgICAgbmFtZSA9IENNRF9OQU1FUy5nZXQoY21kLCBzdHIoY21kKSkKICAgICAgICBfTE9HR0VSLmRlYnVnKCLkuIvlj5HmjIfku6QgJXMo6L2m6L6GICVzKSIsIG5hbWUsIHNlbGYubWFjaGluZV9ubykKICAgICAgICB0cnk6CiAgICAgICAgICAgIHNlcmlhbCA9IGF3YWl0IHNlbGYuYXBpLmFzeW5jX3Rlcl9jb250cm9sKHNlbGYubWFjaGluZV9ubywgY21kKQogICAgICAgICAgICBvaywgbWVzc2FnZSA9IGF3YWl0IHNlbGYuYXBpLmFzeW5jX3dhaXRfY29tbWFuZChzZXJpYWwpCiAgICAgICAgZXhjZXB0IFpuZGRjQXV0aEVycm9yIGFzIGVycjoKICAgICAgICAgICAgcmFpc2UgQ29uZmlnRW50cnlBdXRoRmFpbGVkKHN0cihlcnIpKSBmcm9tIGVycgogICAgICAgIGV4Y2VwdCBabmRkY0Vycm9yIGFzIGVycjoKICAgICAgICAgICAgcmFpc2UgWm5kZGNFcnJvcihmIntuYW1lfeaMh+S7pOWPkemAgeWksei0pToge2Vycn0iKSBmcm9tIGVycgogICAgICAgIGlmIG5vdCBvazoKICAgICAgICAgICAgcmFpc2UgWm5kZGNFcnJvcigKICAgICAgICAgICAgICAgIGYie25hbWV95oyH5Luk5omn6KGM5aSx6LSleygn77yaJyArIG1lc3NhZ2UpIGlmIG1lc3NhZ2UgZWxzZSAn77yM6K+356iN5ZCO6YeN6K+VJ30iCiAgICAgICAgICAgICkKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDkvr/mjbflsZ7mgKcKICAgIEBwcm9wZXJ0eQogICAgZGVmIHN0YXR1cyhzZWxmKSAtPiBkaWN0W3N0ciwgQW55XToKICAgICAgICByZXR1cm4gc2VsZi5kYXRhLmdldCgic3RhdHVzIikgb3Ige30KCiAgICBAcHJvcGVydHkKICAgIGRlZiBibXMoc2VsZikgLT4gZGljdFtzdHIsIEFueV06CiAgICAgICAgYm1zID0gc2VsZi5zdGF0dXMuZ2V0KCJibXNJbmZvIikKICAgICAgICByZXR1cm4gYm1zIGlmIGlzaW5zdGFuY2UoYm1zLCBkaWN0KSBlbHNlIHt9CgogICAgQHByb3BlcnR5CiAgICBkZWYgaXNfb25saW5lKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIF90b19ib29sKHNlbGYuc3RhdHVzLmdldCgib25MaW5lIikpCgogICAgQHByb3BlcnR5CiAgICBkZWYgaXNfbG9ja2VkKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIF90b19ib29sKHNlbGYuc3RhdHVzLmdldCgibG9jayIpKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGlzX3Bvd2VyZWQoc2VsZikgLT4gYm9vbDoKICAgICAgICB2YWx1ZSA9IHNlbGYuc3RhdHVzLmdldCgiYWNjUG93ZXIiKQogICAgICAgIGlmIHZhbHVlIGlzIE5vbmU6CiAgICAgICAgICAgIHZhbHVlID0gc2VsZi5zdGF0dXMuZ2V0KCJzdGFydCIpCiAgICAgICAgcmV0dXJuIF90b19ib29sKHZhbHVlKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIHZvbHRhZ2Uoc2VsZikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHJhdyA9IF90b19mbG9hdChzZWxmLmJtcy5nZXQoIm92ZXJhbGxFVSIpKQogICAgICAgIHJldHVybiByb3VuZChyYXcgLyAxMDAsIDEpIGlmIHJhdyBpcyBub3QgTm9uZSBlbHNlIE5vbmUKCiAgICBAcHJvcGVydHkKICAgIGRlZiBjdXJyZW50KHNlbGYpIC0+IGZsb2F0IHwgTm9uZToKICAgICAgICByYXcgPSBfdG9fZmxvYXQoc2VsZi5ibXMuZ2V0KCJvdmVyYWxsRUkiKSkKICAgICAgICByZXR1cm4gcm91bmQocmF3IC8gMTAwLCAxKSBpZiByYXcgaXMgbm90IE5vbmUgZWxzZSBOb25lCgogICAgQHByb3BlcnR5CiAgICBkZWYgYmF0dGVyeV9sZXZlbChzZWxmKSAtPiBmbG9hdCB8IE5vbmU6CiAgICAgICAgcmF3ID0gX3RvX2Zsb2F0KHNlbGYuYm1zLmdldCgic29jIikpCiAgICAgICAgaWYgcmF3IGlzIG5vdCBOb25lOgogICAgICAgICAgICByZXR1cm4gcm91bmQocmF3IC8gMTAsIDEpCiAgICAgICAgcmV0dXJuIF90b19mbG9hdChzZWxmLnN0YXR1cy5nZXQoInNvY1BlcmNlbnQiKSkKCiAgICBAcHJvcGVydHkKICAgIGRlZiByZW1haW5pbmdfcmFuZ2Uoc2VsZikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHJldHVybiBfdG9fZmxvYXQoc2VsZi5zdGF0dXMuZ2V0KCJzdXJwbHVzTWlsZWFnZSIpKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIHRvZGF5X21pbGVhZ2Uoc2VsZikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHJldHVybiBfdG9fZmxvYXQoKHNlbGYuZGF0YS5nZXQoInRvZGF5Iikgb3Ige30pLmdldCgibWlsZSIpKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIHRvZGF5X3NwZWVkKHNlbGYpIC0+IGZsb2F0IHwgTm9uZToKICAgICAgICByZXR1cm4gX3RvX2Zsb2F0KChzZWxmLmRhdGEuZ2V0KCJ0b2RheSIpIG9yIHt9KS5nZXQoInNwZWVkIikpCgogICAgQHByb3BlcnR5CiAgICBkZWYgdG9kYXlfcmlkZV9taW51dGVzKHNlbGYpIC0+IGZsb2F0IHwgTm9uZToKICAgICAgICByZXR1cm4gX3BhcnNlX2R1cmF0aW9uX21pbnV0ZXMoKHNlbGYuZGF0YS5nZXQoInRvZGF5Iikgb3Ige30pLmdldCgicmlkZVRpbWUiKSkKCiAgICBAcHJvcGVydHkKICAgIGRlZiBfZ2NqKHNlbGYpIC0+IHR1cGxlW2Zsb2F0IHwgTm9uZSwgZmxvYXQgfCBOb25lXToKICAgICAgICAiIiLkupHnq6/ljp/lp4sgR0NKLTAyIOWdkOaghyBgYCjnu4/luqYsIOe6rOW6pilgYOOAgiIiIgogICAgICAgIHJldHVybiBfZXh0cmFjdF9jb29yZChzZWxmLnN0YXR1cywgImxvbkMiLCAibGF0QyIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgbGF0aXR1ZGUoc2VsZikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgICIiIuWvueWklu+8iEhBIOWcsOWbvi/kvKDmhJ/lmajvvInkvb/nlKggV0dTLTg0IOe6rOW6puOAgiIiIgogICAgICAgIGxvbiwgbGF0ID0gc2VsZi5fZ2NqCiAgICAgICAgaWYgbG9uIGlzIE5vbmUgb3IgbGF0IGlzIE5vbmU6CiAgICAgICAgICAgIHJldHVybiBOb25lCiAgICAgICAgXywgd2dzX2xhdCA9IGdjajAyX3RvX3dnczg0KGxvbiwgbGF0KQogICAgICAgIHJldHVybiByb3VuZCh3Z3NfbGF0LCA3KQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGxvbmdpdHVkZShzZWxmKSAtPiBmbG9hdCB8IE5vbmU6CiAgICAgICAgIiIi5a+55aSW77yISEEg5Zyw5Zu+L+S8oOaEn+WZqO+8ieS9v+eUqCBXR1MtODQg57uP5bqm44CCIiIiCiAgICAgICAgbG9uLCBsYXQgPSBzZWxmLl9nY2oKICAgICAgICBpZiBsb24gaXMgTm9uZSBvciBsYXQgaXMgTm9uZToKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICB3Z3NfbG9uLCBfID0gZ2NqMDJfdG9fd2dzODQobG9uLCBsYXQpCiAgICAgICAgcmV0dXJuIHJvdW5kKHdnc19sb24sIDcpCg==
+"""数据协调器：轮询车辆状态、位置、当日与近 7 天里程。"""
+
+from __future__ import annotations
+
+import asyncio
+import logging
+from datetime import datetime, timedelta
+from typing import Any
+
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import ConfigEntryAuthFailed
+from homeassistant.helpers.event import async_call_later
+from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
+from homeassistant.util import dt as dt_util
+
+from .api import ZnddcApi, ZnddcAuthError, ZnddcError
+from .geo import gcj02_to_wgs84
+from .const import (
+    ADDRESS_REFRESH_INTERVAL,
+    CMD_FIND,
+    CMD_LOCK,
+    CMD_SADDLE_UNLOCK,
+    CMD_START,
+    CMD_UNLOCK,
+    CMD_NAMES,
+    DOMAIN,
+    HISTORY_DAYS,
+    HISTORY_REFRESH_INTERVAL,
+    TODAY_REFRESH_INTERVAL,
+)
+
+_LOGGER = logging.getLogger(__name__)
+
+
+def _to_float(value: Any) -> float | None:
+    if value is None or value == "":
+        return None
+    if isinstance(value, str):
+        value = value.strip().replace("%", "").replace(",", "")
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _extract_coord(status: dict[str, Any], lon_key: str, lat_key: str) -> tuple[float | None, float | None]:
+    """从状态里解析经纬度。
+
+    优先 ``lonC/latC``（GCJ-02），缺失时回退 ``lon/lat``；GPS 未定位时后台常返回 0，
+    0 视为无效坐标，避免在地图上落到 (0, 0) 附近。
+    """
+    lon = _to_float(status.get(lon_key))
+    lat = _to_float(status.get(lat_key))
+    if lon is None:
+        lon = _to_float(status.get("lon"))
+    if lat is None:
+        lat = _to_float(status.get("lat"))
+    if lon is None or lat is None or lon == 0.0 or lat == 0.0:
+        return None, None
+    return lon, lat
+
+
+def _to_bool(value: Any) -> bool:
+    """接口的布尔值可能是 0/1、true/false 或 "0"/"1"。"""
+    if isinstance(value, str):
+        return value.strip().lower() in ("1", "true", "yes", "on")
+    if isinstance(value, (int, float)):
+        return bool(value)
+    return bool(value)
+
+
+def _parse_duration_minutes(value: Any) -> float | None:
+    """把 "HH:MM:SS" / 秒数 / 分钟数转成分钟。"""
+    if value is None or value == "":
+        return None
+    if isinstance(value, str) and ":" in value:
+        try:
+            parts = [int(part) for part in value.split(":")]
+        except ValueError:
+            return None
+        while len(parts) < 3:
+            parts.append(0)
+        hours, minutes, seconds = parts[-3], parts[-2], parts[-1]
+        return round(hours * 60 + minutes + seconds / 60, 1)
+    number = _to_float(value)
+    if number is None:
+        return None
+    if number > 1000:  # 明显是秒
+        return round(number / 60, 1)
+    return round(number, 1)
+
+
+class ZnddcCoordinator(DataUpdateCoordinator[dict[str, Any]]):
+    """一辆车一个协调器。"""
+
+    def __init__(
+        self,
+        hass: HomeAssistant,
+        entry: ConfigEntry,
+        api: ZnddcApi,
+        machine_no: str,
+        machine_name: str,
+        map_type: str,
+        address_lookup: bool,
+        scan_interval: int,
+    ) -> None:
+        super().__init__(
+            hass,
+            _LOGGER,
+            name=f"{DOMAIN}-{machine_no}",
+            update_interval=timedelta(seconds=scan_interval),
+        )
+        self.entry = entry
+        self.api = api
+        self.machine_no = machine_no
+        self.machine_name = machine_name
+        self.map_type = map_type
+        self.address_lookup = address_lookup
+
+        self.data = {
+            "status": {},
+            "address": None,
+            "today": {},
+            "hourly": [],
+            "history": [],
+        }
+        self._last_today_at: datetime | None = None
+        self._last_history_at: datetime | None = None
+        self._last_address_at: datetime | None = None
+        self._address_coords: tuple[float, float] | None = None
+        self._command_lock = asyncio.Lock()
+
+    # ------------------------------------------------------------------ 轮询
+    async def _async_update_data(self) -> dict[str, Any]:
+        try:
+            status = await self.api.async_get_status(self.machine_no, self.map_type)
+        except ZnddcAuthError as err:
+            raise ConfigEntryAuthFailed(str(err)) from err
+        except ZnddcError as err:
+            raise UpdateFailed(str(err)) from err
+
+        if not status:
+            raise UpdateFailed("未获取到车辆状态")
+
+        now = dt_util.now()
+        data: dict[str, Any] = {
+            "status": status,
+            "address": self.data.get("address"),
+            "today": self.data.get("today") or {},
+            "hourly": self.data.get("hourly") or [],
+            "history": self.data.get("history") or [],
+        }
+
+        await self._async_maybe_address(status, data, now)
+        await self._async_maybe_today(status, data, now)
+        await self._async_maybe_history(data, now)
+        return data
+
+    async def _async_maybe_address(
+        self,
+        status: dict[str, Any],
+        data: dict[str, Any],
+        now: datetime,
+    ) -> None:
+        if not self.address_lookup:
+            return
+        lon, lat = _extract_coord(status, "lonC", "latC")
+        if lon is None or lat is None:
+            return
+        # 逆地理接口与云端 GCJ-02 坐标配套，这里必须传 GCJ 原始坐标，
+        # 不能使用转换后的 WGS-84，否则反查地址会跟着偏移。
+        coords = (lon, lat)
+        need = (
+            self._address_coords != coords
+            or not data.get("address")
+            or self._last_address_at is None
+            or (now - self._last_address_at).total_seconds()
+            >= ADDRESS_REFRESH_INTERVAL
+        )
+        if not need:
+            return
+        try:
+            address = await self.api.async_get_address(lon, lat, self.map_type)
+        except ZnddcError as err:
+            _LOGGER.debug("获取地址失败: %s", err)
+            return
+        if address:
+            data["address"] = address
+        self._address_coords = coords
+        self._last_address_at = now
+
+    async def _async_maybe_today(
+        self,
+        status: dict[str, Any],
+        data: dict[str, Any],
+        now: datetime,
+    ) -> None:
+        if (
+            self._last_today_at is not None
+            and (now - self._last_today_at).total_seconds() < TODAY_REFRESH_INTERVAL
+            and (now.date() == self._last_today_at.date())
+        ):
+            return
+        stamp = int(
+            now.replace(hour=0, minute=0, second=0, microsecond=0).timestamp() * 1000
+        )
+        try:
+            data["today"] = await self.api.async_get_ride_by_date(self.machine_no, stamp)
+            data["hourly"] = await self.api.async_get_ride_by_time(self.machine_no, stamp)
+        except ZnddcError as err:
+            _LOGGER.debug("获取今日里程失败: %s", err)
+            return
+        self._last_today_at = now
+
+    async def _async_maybe_history(
+        self, data: dict[str, Any], now: datetime
+    ) -> None:
+        if (
+            self._last_history_at is not None
+            and (now - self._last_history_at).total_seconds()
+            < HISTORY_REFRESH_INTERVAL
+        ):
+            return
+        history: list[dict[str, Any]] = []
+        for offset in range(HISTORY_DAYS):
+            day = now.date() - timedelta(days=offset)
+            stamp = int(
+                datetime(day.year, day.month, day.day, tzinfo=now.tzinfo).timestamp()
+                * 1000
+            )
+            try:
+                if offset == 0 and data.get("today"):
+                    ride = data["today"]
+                else:
+                    ride = await self.api.async_get_ride_by_date(
+                        self.machine_no, stamp
+                    )
+            except ZnddcError:
+                ride = {}
+            history.append(
+                {
+                    "date": day.isoformat(),
+                    "mile": _to_float(ride.get("mile")),
+                    "ride_time": ride.get("rideTime"),
+                }
+            )
+        data["history"] = history
+        self._last_history_at = now
+
+    # ------------------------------------------------------------------ 指令
+    async def async_send_command(self, action: str) -> None:
+        """执行一个动作：start / lock / find / saddle_unlock。"""
+        async with self._command_lock:
+            if action == "start":
+                status = self.data.get("status") or {}
+                if _to_bool(status.get("lock")) and not self.is_powered:
+                    await self._async_run(CMD_UNLOCK)
+                    await asyncio.sleep(0.8)
+                await self._async_run(CMD_START)
+            elif action == "lock":
+                await self._async_run(CMD_LOCK)
+            elif action == "find":
+                await self._async_run(CMD_FIND)
+            elif action == "saddle_unlock":
+                await self._async_run(CMD_SADDLE_UNLOCK)
+            else:
+                raise ZnddcError(f"未知指令: {action}")
+
+        try:
+            await self.async_refresh()
+        except ZnddcError as err:  # 极少数情况下刷新失败不影响指令结果
+            _LOGGER.debug("指令后刷新失败: %s", err)
+        # 车辆状态上报可能有延迟，8 秒后再补一次
+        async_call_later(self.hass, 8, self._async_late_refresh)
+
+    async def _async_late_refresh(self, _now: Any) -> None:
+        try:
+            await self.async_refresh()
+        except ZnddcError:
+            pass
+
+    async def _async_run(self, cmd: int) -> None:
+        name = CMD_NAMES.get(cmd, str(cmd))
+        _LOGGER.debug("下发指令 %s(车辆 %s)", name, self.machine_no)
+        try:
+            serial = await self.api.async_ter_control(self.machine_no, cmd)
+            ok, message = await self.api.async_wait_command(serial)
+        except ZnddcAuthError as err:
+            raise ConfigEntryAuthFailed(str(err)) from err
+        except ZnddcError as err:
+            raise ZnddcError(f"{name}指令发送失败: {err}") from err
+        if not ok:
+            raise ZnddcError(
+                f"{name}指令执行失败{('：' + message) if message else '，请稍后重试'}"
+            )
+
+    # ------------------------------------------------------------------ 便捷属性
+    @property
+    def status(self) -> dict[str, Any]:
+        return self.data.get("status") or {}
+
+    @property
+    def bms(self) -> dict[str, Any]:
+        bms = self.status.get("bmsInfo")
+        return bms if isinstance(bms, dict) else {}
+
+    @property
+    def is_online(self) -> bool:
+        return _to_bool(self.status.get("onLine"))
+
+    @property
+    def is_locked(self) -> bool:
+        return _to_bool(self.status.get("lock"))
+
+    @property
+    def is_powered(self) -> bool:
+        value = self.status.get("accPower")
+        if value is None:
+            value = self.status.get("start")
+        return _to_bool(value)
+
+    @property
+    def voltage(self) -> float | None:
+        raw = _to_float(self.bms.get("overallEU"))
+        return round(raw / 100, 1) if raw is not None else None
+
+    @property
+    def current(self) -> float | None:
+        raw = _to_float(self.bms.get("overallEI"))
+        return round(raw / 100, 1) if raw is not None else None
+
+    @property
+    def battery_level(self) -> float | None:
+        raw = _to_float(self.bms.get("soc"))
+        if raw is not None:
+            return round(raw / 10, 1)
+        return _to_float(self.status.get("socPercent"))
+
+    @property
+    def remaining_range(self) -> float | None:
+        return _to_float(self.status.get("surplusMileage"))
+
+    @property
+    def today_mileage(self) -> float | None:
+        return _to_float((self.data.get("today") or {}).get("mile"))
+
+    @property
+    def today_speed(self) -> float | None:
+        return _to_float((self.data.get("today") or {}).get("speed"))
+
+    @property
+    def today_ride_minutes(self) -> float | None:
+        return _parse_duration_minutes((self.data.get("today") or {}).get("rideTime"))
+
+    @property
+    def _gcj(self) -> tuple[float | None, float | None]:
+        """云端原始 GCJ-02 坐标 ``(经度, 纬度)``。"""
+        return _extract_coord(self.status, "lonC", "latC")
+
+    @property
+    def latitude(self) -> float | None:
+        """对外（HA 地图/传感器）使用 WGS-84 纬度。"""
+        lon, lat = self._gcj
+        if lon is None or lat is None:
+            return None
+        _, wgs_lat = gcj02_to_wgs84(lon, lat)
+        return round(wgs_lat, 7)
+
+    @property
+    def longitude(self) -> float | None:
+        """对外（HA 地图/传感器）使用 WGS-84 经度。"""
+        lon, lat = self._gcj
+        if lon is None or lat is None:
+            return None
+        wgs_lon, _ = gcj02_to_wgs84(lon, lat)
+        return round(wgs_lon, 7)

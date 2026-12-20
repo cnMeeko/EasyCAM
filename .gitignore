@@ -1,1 +1,8 @@
-X19weWNhY2hlX18vCioucHljCioucHlvCi52ZW52Lwp2ZW52LwoudnNjb2RlLwouaWRlYS8KKi56aXAK
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.vscode/
+.idea/
+*.zip

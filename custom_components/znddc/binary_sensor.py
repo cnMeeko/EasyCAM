@@ -1,1 +1,61 @@
-IiIi5LqM6L+b5Yi25Lyg5oSf5Zmo77ya5Zyo57q/44CB5bey6K6+6Ziy44CB6KGM6L2m5Lit44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIHR5cGluZyBpbXBvcnQgQW55Cgpmcm9tIGhvbWVhc3Npc3RhbnQuY29tcG9uZW50cy5iaW5hcnlfc2Vuc29yIGltcG9ydCAoCiAgICBCaW5hcnlTZW5zb3JEZXZpY2VDbGFzcywKICAgIEJpbmFyeVNlbnNvckVudGl0eSwKKQpmcm9tIGhvbWVhc3Npc3RhbnQuY29uZmlnX2VudHJpZXMgaW1wb3J0IENvbmZpZ0VudHJ5CmZyb20gaG9tZWFzc2lzdGFudC5jb3JlIGltcG9ydCBIb21lQXNzaXN0YW50CmZyb20gaG9tZWFzc2lzdGFudC5oZWxwZXJzLmVudGl0eV9wbGF0Zm9ybSBpbXBvcnQgQWRkRW50aXRpZXNDYWxsYmFjawoKZnJvbSAuY29uc3QgaW1wb3J0IERPTUFJTgpmcm9tIC5jb29yZGluYXRvciBpbXBvcnQgWm5kZGNDb29yZGluYXRvcgpmcm9tIC5lbnRpdHkgaW1wb3J0IFpuZGRjRW50aXR5CgoKYXN5bmMgZGVmIGFzeW5jX3NldHVwX2VudHJ5KAogICAgaGFzczogSG9tZUFzc2lzdGFudCwKICAgIGVudHJ5OiBDb25maWdFbnRyeSwKICAgIGFzeW5jX2FkZF9lbnRpdGllczogQWRkRW50aXRpZXNDYWxsYmFjaywKKSAtPiBOb25lOgogICAgY29vcmRpbmF0b3I6IFpuZGRjQ29vcmRpbmF0b3IgPSBoYXNzLmRhdGFbRE9NQUlOXVtlbnRyeS5lbnRyeV9pZF0KICAgIGFzeW5jX2FkZF9lbnRpdGllcygKICAgICAgICBbCiAgICAgICAgICAgIFpuZGRjQmluYXJ5U2Vuc29yKGNvb3JkaW5hdG9yLCAib25saW5lIiwgIuWcqOe6vyIsIEJpbmFyeVNlbnNvckRldmljZUNsYXNzLkNPTk5FQ1RJVklUWSwgImlzX29ubGluZSIpLAogICAgICAgICAgICBabmRkY0JpbmFyeVNlbnNvcihjb29yZGluYXRvciwgImxvY2tlZCIsICLlt7Lorr7pmLIiLCBCaW5hcnlTZW5zb3JEZXZpY2VDbGFzcy5MT0NLLCAiaXNfbG9ja2VkIiksCiAgICAgICAgICAgIFpuZGRjQmluYXJ5U2Vuc29yKGNvb3JkaW5hdG9yLCAicG93ZXJlZCIsICLooYzovabkuK0iLCBCaW5hcnlTZW5zb3JEZXZpY2VDbGFzcy5QT1dFUiwgImlzX3Bvd2VyZWQiKSwKICAgICAgICBdCiAgICApCgoKY2xhc3MgWm5kZGNCaW5hcnlTZW5zb3IoWm5kZGNFbnRpdHksIEJpbmFyeVNlbnNvckVudGl0eSk6CiAgICBfYXR0cl9oYXNfZW50aXR5X25hbWUgPSBUcnVlCgogICAgZGVmIF9faW5pdF9fKAogICAgICAgIHNlbGYsCiAgICAgICAgY29vcmRpbmF0b3I6IFpuZGRjQ29vcmRpbmF0b3IsCiAgICAgICAga2V5OiBzdHIsCiAgICAgICAgbmFtZTogc3RyLAogICAgICAgIGRldmljZV9jbGFzczogQmluYXJ5U2Vuc29yRGV2aWNlQ2xhc3MsCiAgICAgICAgc291cmNlOiBzdHIsCiAgICApIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhjb29yZGluYXRvciwga2V5LCBuYW1lKQogICAgICAgIHNlbGYuX2F0dHJfZGV2aWNlX2NsYXNzID0gZGV2aWNlX2NsYXNzCiAgICAgICAgc2VsZi5fc291cmNlID0gc291cmNlCgogICAgQHByb3BlcnR5CiAgICBkZWYgaXNfb24oc2VsZikgLT4gYm9vbDoKICAgICAgICByZXR1cm4gYm9vbChnZXRhdHRyKHNlbGYuY29vcmRpbmF0b3IsIHNlbGYuX3NvdXJjZSkpCgogICAgQHByb3BlcnR5CiAgICBkZWYgZXh0cmFfc3RhdGVfYXR0cmlidXRlcyhzZWxmKSAtPiBkaWN0W3N0ciwgQW55XToKICAgICAgICBzdGF0dXMgPSBzZWxmLmNvb3JkaW5hdG9yLnN0YXR1cwogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJsb2NrIjogc3RhdHVzLmdldCgibG9jayIpLAogICAgICAgICAgICAiYWNjX3Bvd2VyIjogc3RhdHVzLmdldCgiYWNjUG93ZXIiKSwKICAgICAgICAgICAgInN0YXJ0Ijogc3RhdHVzLmdldCgic3RhcnQiKSwKICAgICAgICB9Cg==
+"""二进制传感器：在线、已设防、行车中。"""
+
+from __future__ import annotations
+
+from typing import Any
+
+from homeassistant.components.binary_sensor import (
+    BinarySensorDeviceClass,
+    BinarySensorEntity,
+)
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.entity_platform import AddEntitiesCallback
+
+from .const import DOMAIN
+from .coordinator import ZnddcCoordinator
+from .entity import ZnddcEntity
+
+
+async def async_setup_entry(
+    hass: HomeAssistant,
+    entry: ConfigEntry,
+    async_add_entities: AddEntitiesCallback,
+) -> None:
+    coordinator: ZnddcCoordinator = hass.data[DOMAIN][entry.entry_id]
+    async_add_entities(
+        [
+            ZnddcBinarySensor(coordinator, "online", "在线", BinarySensorDeviceClass.CONNECTIVITY, "is_online"),
+            ZnddcBinarySensor(coordinator, "locked", "已设防", BinarySensorDeviceClass.LOCK, "is_locked"),
+            ZnddcBinarySensor(coordinator, "powered", "行车中", BinarySensorDeviceClass.POWER, "is_powered"),
+        ]
+    )
+
+
+class ZnddcBinarySensor(ZnddcEntity, BinarySensorEntity):
+    _attr_has_entity_name = True
+
+    def __init__(
+        self,
+        coordinator: ZnddcCoordinator,
+        key: str,
+        name: str,
+        device_class: BinarySensorDeviceClass,
+        source: str,
+    ) -> None:
+        super().__init__(coordinator, key, name)
+        self._attr_device_class = device_class
+        self._source = source
+
+    @property
+    def is_on(self) -> bool:
+        return bool(getattr(self.coordinator, self._source))
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any]:
+        status = self.coordinator.status
+        return {
+            "lock": status.get("lock"),
+            "acc_power": status.get("accPower"),
+            "start": status.get("start"),
+        }

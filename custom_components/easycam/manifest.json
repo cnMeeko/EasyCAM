@@ -1,1 +1,13 @@
-ewogICJkb21haW4iOiAiZWFzeWNhbSIsCiAgIm5hbWUiOiAiRWFzeUNhbSDmkYTlg4/lpLQiLAogICJjb2Rlb3duZXJzIjogWyJAY25NZWVrbyJdLAogICJjb25maWdfZmxvdyI6IHRydWUsCiAgImRlcGVuZGVuY2llcyI6IFsic3RyZWFtIl0sCiAgImRvY3VtZW50YXRpb24iOiAiaHR0cHM6Ly9naXRodWIuY29tL2NuTWVla28vSEFDUyIsCiAgImludGVncmF0aW9uX3R5cGUiOiAiZGV2aWNlIiwKICAiaW90X2NsYXNzIjogImxvY2FsX3BvbGxpbmciLAogICJpc3N1ZV90cmFja2VyIjogImh0dHBzOi8vZ2l0aHViLmNvbS9jbk1lZWtvL0hBQ1MvaXNzdWVzIiwKICAicmVxdWlyZW1lbnRzIjogW10sCiAgInZlcnNpb24iOiAiMS4wLjEiCn0K
+{
+  "domain": "easycam",
+  "name": "EasyCam 摄像头",
+  "codeowners": ["@cnMeeko"],
+  "config_flow": true,
+  "dependencies": ["stream"],
+  "documentation": "https://github.com/cnMeeko/HACS",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/cnMeeko/HACS/issues",
+  "requirements": [],
+  "version": "1.0.1"
+}

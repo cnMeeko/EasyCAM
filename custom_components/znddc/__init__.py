@@ -1,1 +1,76 @@
-IiIi6ZuG5oiQ5YWl5Y+j44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIGhvbWVhc3Npc3RhbnQuY29uZmlnX2VudHJpZXMgaW1wb3J0IENvbmZpZ0VudHJ5CmZyb20gaG9tZWFzc2lzdGFudC5jb3JlIGltcG9ydCBIb21lQXNzaXN0YW50CmZyb20gaG9tZWFzc2lzdGFudC5oZWxwZXJzLmFpb2h0dHBfY2xpZW50IGltcG9ydCBhc3luY19nZXRfY2xpZW50c2Vzc2lvbgoKZnJvbSAuYXBpIGltcG9ydCBabmRkY0FwaQpmcm9tIC5jb25zdCBpbXBvcnQgKAogICAgQVBJX0JBU0UsCiAgICBDT05GX0FDQ09VTlQsCiAgICBDT05GX0FERFJFU1NfTE9PS1VQLAogICAgQ09ORl9MT0dJTl9UWVBFLAogICAgQ09ORl9NQUNISU5FX05BTUUsCiAgICBDT05GX01BQ0hJTkVfTk8sCiAgICBDT05GX1BBU1NXT1JELAogICAgQ09ORl9TQ0FOX0lOVEVSVkFMLAogICAgREVGQVVMVF9BRERSRVNTX0xPT0tVUCwKICAgIERFRkFVTFRfTUFQX1RZUEUsCiAgICBERUZBVUxUX1NDQU5fSU5URVJWQUwsCiAgICBET01BSU4sCiAgICBQTEFURk9STVMsCikKZnJvbSAuY29vcmRpbmF0b3IgaW1wb3J0IFpuZGRjQ29vcmRpbmF0b3IKClpuZGRjQ29uZmlnRW50cnkgPSBDb25maWdFbnRyeQoKCmFzeW5jIGRlZiBhc3luY19zZXR1cF9lbnRyeShoYXNzOiBIb21lQXNzaXN0YW50LCBlbnRyeTogWm5kZGNDb25maWdFbnRyeSkgLT4gYm9vbDoKICAgICIiIuW7uueri+S4gOi+hui9pueahOWNj+iwg+WZqOOAgiIiIgogICAgYXBpID0gWm5kZGNBcGkoCiAgICAgICAgYXN5bmNfZ2V0X2NsaWVudHNlc3Npb24oaGFzcyksCiAgICAgICAgZW50cnkuZGF0YVtDT05GX0FDQ09VTlRdLAogICAgICAgIGVudHJ5LmRhdGFbQ09ORl9QQVNTV09SRF0sCiAgICAgICAgZW50cnkuZGF0YS5nZXQoQ09ORl9MT0dJTl9UWVBFKSwKICAgICkKICAgIGNvb3JkaW5hdG9yID0gWm5kZGNDb29yZGluYXRvcigKICAgICAgICBoYXNzLAogICAgICAgIGVudHJ5LAogICAgICAgIGFwaSwKICAgICAgICBtYWNoaW5lX25vPWVudHJ5LmRhdGFbQ09ORl9NQUNISU5FX05PXSwKICAgICAgICBtYWNoaW5lX25hbWU9ZW50cnkuZGF0YS5nZXQoQ09ORl9NQUNISU5FX05BTUUsICLmmbrog73nlLXliqjovaYiKSwKICAgICAgICBtYXBfdHlwZT1ERUZBVUxUX01BUF9UWVBFLAogICAgICAgIGFkZHJlc3NfbG9va3VwPWVudHJ5Lm9wdGlvbnMuZ2V0KAogICAgICAgICAgICBDT05GX0FERFJFU1NfTE9PS1VQLCBERUZBVUxUX0FERFJFU1NfTE9PS1VQCiAgICAgICAgKSwKICAgICAgICBzY2FuX2ludGVydmFsPWludCgKICAgICAgICAgICAgZW50cnkub3B0aW9ucy5nZXQoQ09ORl9TQ0FOX0lOVEVSVkFMLCBERUZBVUxUX1NDQU5fSU5URVJWQUwpCiAgICAgICAgKSwKICAgICkKICAgIGF3YWl0IGNvb3JkaW5hdG9yLmFzeW5jX2NvbmZpZ19lbnRyeV9maXJzdF9yZWZyZXNoKCkKCiAgICBoYXNzLmRhdGEuc2V0ZGVmYXVsdChET01BSU4sIHt9KVtlbnRyeS5lbnRyeV9pZF0gPSBjb29yZGluYXRvcgogICAgZW50cnkucnVudGltZV9kYXRhID0gY29vcmRpbmF0b3IKCiAgICBhd2FpdCBoYXNzLmNvbmZpZ19lbnRyaWVzLmFzeW5jX2ZvcndhcmRfZW50cnlfc2V0dXBzKGVudHJ5LCBQTEFURk9STVMpCiAgICBlbnRyeS5hc3luY19vbl91bmxvYWQoZW50cnkuYWRkX3VwZGF0ZV9saXN0ZW5lcihfYXN5bmNfdXBkYXRlX2xpc3RlbmVyKSkKICAgIHJldHVybiBUcnVlCgoKYXN5bmMgZGVmIGFzeW5jX3VubG9hZF9lbnRyeShoYXNzOiBIb21lQXNzaXN0YW50LCBlbnRyeTogWm5kZGNDb25maWdFbnRyeSkgLT4gYm9vbDoKICAgIHVubG9hZGVkID0gYXdhaXQgaGFzcy5jb25maWdfZW50cmllcy5hc3luY191bmxvYWRfcGxhdGZvcm1zKGVudHJ5LCBQTEFURk9STVMpCiAgICBpZiB1bmxvYWRlZDoKICAgICAgICBoYXNzLmRhdGEuZ2V0KERPTUFJTiwge30pLnBvcChlbnRyeS5lbnRyeV9pZCwgTm9uZSkKICAgIHJldHVybiB1bmxvYWRlZAoKCmFzeW5jIGRlZiBfYXN5bmNfdXBkYXRlX2xpc3RlbmVyKAogICAgaGFzczogSG9tZUFzc2lzdGFudCwgZW50cnk6IFpuZGRjQ29uZmlnRW50cnkKKSAtPiBOb25lOgogICAgIiIi5L+u5pS56YCJ6aG55ZCO6YeN5paw5Yqg6L2944CCIiIiCiAgICBhd2FpdCBoYXNzLmNvbmZpZ19lbnRyaWVzLmFzeW5jX3JlbG9hZChlbnRyeS5lbnRyeV9pZCkKCgpfX2FsbF9fID0gWyJhc3luY19zZXR1cF9lbnRyeSIsICJhc3luY191bmxvYWRfZW50cnkiLCAiQVBJX0JBU0UiXQo=
+"""集成入口。"""
+
+from __future__ import annotations
+
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.aiohttp_client import async_get_clientsession
+
+from .api import ZnddcApi
+from .const import (
+    API_BASE,
+    CONF_ACCOUNT,
+    CONF_ADDRESS_LOOKUP,
+    CONF_LOGIN_TYPE,
+    CONF_MACHINE_NAME,
+    CONF_MACHINE_NO,
+    CONF_PASSWORD,
+    CONF_SCAN_INTERVAL,
+    DEFAULT_ADDRESS_LOOKUP,
+    DEFAULT_MAP_TYPE,
+    DEFAULT_SCAN_INTERVAL,
+    DOMAIN,
+    PLATFORMS,
+)
+from .coordinator import ZnddcCoordinator
+
+ZnddcConfigEntry = ConfigEntry
+
+
+async def async_setup_entry(hass: HomeAssistant, entry: ZnddcConfigEntry) -> bool:
+    """建立一辆车的协调器。"""
+    api = ZnddcApi(
+        async_get_clientsession(hass),
+        entry.data[CONF_ACCOUNT],
+        entry.data[CONF_PASSWORD],
+        entry.data.get(CONF_LOGIN_TYPE),
+    )
+    coordinator = ZnddcCoordinator(
+        hass,
+        entry,
+        api,
+        machine_no=entry.data[CONF_MACHINE_NO],
+        machine_name=entry.data.get(CONF_MACHINE_NAME, "智能电动车"),
+        map_type=DEFAULT_MAP_TYPE,
+        address_lookup=entry.options.get(
+            CONF_ADDRESS_LOOKUP, DEFAULT_ADDRESS_LOOKUP
+        ),
+        scan_interval=int(
+            entry.options.get(CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL)
+        ),
+    )
+    await coordinator.async_config_entry_first_refresh()
+
+    hass.data.setdefault(DOMAIN, {})[entry.entry_id] = coordinator
+    entry.runtime_data = coordinator
+
+    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    entry.async_on_unload(entry.add_update_listener(_async_update_listener))
+    return True
+
+
+async def async_unload_entry(hass: HomeAssistant, entry: ZnddcConfigEntry) -> bool:
+    unloaded = await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
+    if unloaded:
+        hass.data.get(DOMAIN, {}).pop(entry.entry_id, None)
+    return unloaded
+
+
+async def _async_update_listener(
+    hass: HomeAssistant, entry: ZnddcConfigEntry
+) -> None:
+    """修改选项后重新加载。"""
+    await hass.config_entries.async_reload(entry.entry_id)
+
+
+__all__ = ["async_setup_entry", "async_unload_entry", "API_BASE"]

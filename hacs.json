@@ -1,1 +1,5 @@
-ewogICJuYW1lIjogIuaZuuiDveeUteWKqOi9pueuoeWutiIsCiAgInJlbmRlcl9yZWFkbWUiOiB0cnVlLAogICJob21lYXNzaXN0YW50IjogIjIwMjQuNi4wIgp9Cg==
+{
+  "name": "智能电动车管家",
+  "render_readme": true,
+  "homeassistant": "2024.6.0"
+}

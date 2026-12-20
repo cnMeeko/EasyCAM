@@ -1,1 +1,210 @@
-IiIi5Lyg5oSf5Zmo77ya55S15Y6L44CB55S15rWB44CB55S16YeP44CB57ut6Iiq44CB5LuK5pel6YeM56iLL+aXtumVvy/lnYfpgJ/jgIHlvZPliY3kvY3nva7jgIIiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBsb2dnaW5nCmZyb20gdHlwaW5nIGltcG9ydCBBbnkKCmZyb20gaG9tZWFzc2lzdGFudC5jb21wb25lbnRzLnNlbnNvciBpbXBvcnQgKAogICAgU2Vuc29yRGV2aWNlQ2xhc3MsCiAgICBTZW5zb3JFbnRpdHksCiAgICBTZW5zb3JFbnRpdHlEZXNjcmlwdGlvbiwKICAgIFNlbnNvclN0YXRlQ2xhc3MsCikKZnJvbSBob21lYXNzaXN0YW50LmNvbmZpZ19lbnRyaWVzIGltcG9ydCBDb25maWdFbnRyeQpmcm9tIGhvbWVhc3Npc3RhbnQuY29uc3QgaW1wb3J0ICgKICAgIFBFUkNFTlRBR0UsCiAgICBVbml0T2ZFbGVjdHJpY0N1cnJlbnQsCiAgICBVbml0T2ZFbGVjdHJpY1BvdGVudGlhbCwKICAgIFVuaXRPZkxlbmd0aCwKICAgIFVuaXRPZlNwZWVkLAogICAgVW5pdE9mVGltZSwKKQpmcm9tIGhvbWVhc3Npc3RhbnQuY29yZSBpbXBvcnQgSG9tZUFzc2lzdGFudApmcm9tIGhvbWVhc3Npc3RhbnQuaGVscGVycy5lbnRpdHlfcGxhdGZvcm0gaW1wb3J0IEFkZEVudGl0aWVzQ2FsbGJhY2sKCmZyb20gLmNvbnN0IGltcG9ydCBET01BSU4KZnJvbSAuY29vcmRpbmF0b3IgaW1wb3J0IFpuZGRjQ29vcmRpbmF0b3IKZnJvbSAuZW50aXR5IGltcG9ydCBabmRkY0VudGl0eQpmcm9tIC5nZW8gaW1wb3J0IHdnczg0X29zbV91cmwKCl9MT0dHRVIgPSBsb2dnaW5nLmdldExvZ2dlcihfX25hbWVfXykKCgphc3luYyBkZWYgYXN5bmNfc2V0dXBfZW50cnkoCiAgICBoYXNzOiBIb21lQXNzaXN0YW50LAogICAgZW50cnk6IENvbmZpZ0VudHJ5LAogICAgYXN5bmNfYWRkX2VudGl0aWVzOiBBZGRFbnRpdGllc0NhbGxiYWNrLAopIC0+IE5vbmU6CiAgICBjb29yZGluYXRvcjogWm5kZGNDb29yZGluYXRvciA9IGhhc3MuZGF0YVtET01BSU5dW2VudHJ5LmVudHJ5X2lkXQogICAgYXN5bmNfYWRkX2VudGl0aWVzKAogICAgICAgIFsKICAgICAgICAgICAgWm5kZGNWb2x0YWdlU2Vuc29yKGNvb3JkaW5hdG9yKSwKICAgICAgICAgICAgWm5kZGNDdXJyZW50U2Vuc29yKGNvb3JkaW5hdG9yKSwKICAgICAgICAgICAgWm5kZGNCYXR0ZXJ5U2Vuc29yKGNvb3JkaW5hdG9yKSwKICAgICAgICAgICAgWm5kZGNSYW5nZVNlbnNvcihjb29yZGluYXRvciksCiAgICAgICAgICAgIFpuZGRjVG9kYXlNaWxlYWdlU2Vuc29yKGNvb3JkaW5hdG9yKSwKICAgICAgICAgICAgWm5kZGNUb2RheUR1cmF0aW9uU2Vuc29yKGNvb3JkaW5hdG9yKSwKICAgICAgICAgICAgWm5kZGNUb2RheVNwZWVkU2Vuc29yKGNvb3JkaW5hdG9yKSwKICAgICAgICAgICAgWm5kZGNBZGRyZXNzU2Vuc29yKGNvb3JkaW5hdG9yKSwKICAgICAgICBdCiAgICApCgoKY2xhc3MgX1puZGRjU2Vuc29yKFpuZGRjRW50aXR5LCBTZW5zb3JFbnRpdHkpOgogICAgZGVmIF9faW5pdF9fKAogICAgICAgIHNlbGYsCiAgICAgICAgY29vcmRpbmF0b3I6IFpuZGRjQ29vcmRpbmF0b3IsCiAgICAgICAga2V5OiBzdHIsCiAgICAgICAgbmFtZTogc3RyLAogICAgICAgIGRlc2NyaXB0aW9uOiBTZW5zb3JFbnRpdHlEZXNjcmlwdGlvbiB8IE5vbmUgPSBOb25lLAogICAgKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18oY29vcmRpbmF0b3IsIGtleSwgbmFtZSkKICAgICAgICBpZiBkZXNjcmlwdGlvbiBpcyBub3QgTm9uZToKICAgICAgICAgICAgc2VsZi5lbnRpdHlfZGVzY3JpcHRpb24gPSBkZXNjcmlwdGlvbgogICAgICAgICAgICBzZWxmLl9hdHRyX2ljb24gPSBkZXNjcmlwdGlvbi5pY29uCgoKY2xhc3MgWm5kZGNWb2x0YWdlU2Vuc29yKF9abmRkY1NlbnNvcik6CiAgICBfYXR0cl9kZXZpY2VfY2xhc3MgPSBTZW5zb3JEZXZpY2VDbGFzcy5WT0xUQUdFCiAgICBfYXR0cl9uYXRpdmVfdW5pdF9vZl9tZWFzdXJlbWVudCA9IFVuaXRPZkVsZWN0cmljUG90ZW50aWFsLlZPTFQKICAgIF9hdHRyX3N0YXRlX2NsYXNzID0gU2Vuc29yU3RhdGVDbGFzcy5NRUFTVVJFTUVOVAogICAgX2F0dHJfc3VnZ2VzdGVkX2Rpc3BsYXlfcHJlY2lzaW9uID0gMQogICAgX2F0dHJfaWNvbiA9ICJtZGk6Zmxhc2giCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvb3JkaW5hdG9yOiBabmRkY0Nvb3JkaW5hdG9yKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18oY29vcmRpbmF0b3IsICJ2b2x0YWdlIiwgIueUteWOiyIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgbmF0aXZlX3ZhbHVlKHNlbGYpIC0+IGZsb2F0IHwgTm9uZToKICAgICAgICByZXR1cm4gc2VsZi5jb29yZGluYXRvci52b2x0YWdlCgoKY2xhc3MgWm5kZGNDdXJyZW50U2Vuc29yKF9abmRkY1NlbnNvcik6CiAgICBfYXR0cl9kZXZpY2VfY2xhc3MgPSBTZW5zb3JEZXZpY2VDbGFzcy5DVVJSRU5UCiAgICBfYXR0cl9uYXRpdmVfdW5pdF9vZl9tZWFzdXJlbWVudCA9IFVuaXRPZkVsZWN0cmljQ3VycmVudC5BTVBFUkUKICAgIF9hdHRyX3N0YXRlX2NsYXNzID0gU2Vuc29yU3RhdGVDbGFzcy5NRUFTVVJFTUVOVAogICAgX2F0dHJfc3VnZ2VzdGVkX2Rpc3BsYXlfcHJlY2lzaW9uID0gMQogICAgX2F0dHJfaWNvbiA9ICJtZGk6Y3VycmVudC1hYyIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29vcmRpbmF0b3I6IFpuZGRjQ29vcmRpbmF0b3IpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhjb29yZGluYXRvciwgImN1cnJlbnQiLCAi55S15rWBIikKCiAgICBAcHJvcGVydHkKICAgIGRlZiBuYXRpdmVfdmFsdWUoc2VsZikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHJldHVybiBzZWxmLmNvb3JkaW5hdG9yLmN1cnJlbnQKCgpjbGFzcyBabmRkY0JhdHRlcnlTZW5zb3IoX1puZGRjU2Vuc29yKToKICAgIF9hdHRyX2RldmljZV9jbGFzcyA9IFNlbnNvckRldmljZUNsYXNzLkJBVFRFUlkKICAgIF9hdHRyX25hdGl2ZV91bml0X29mX21lYXN1cmVtZW50ID0gUEVSQ0VOVEFHRQogICAgX2F0dHJfc3RhdGVfY2xhc3MgPSBTZW5zb3JTdGF0ZUNsYXNzLk1FQVNVUkVNRU5UCiAgICBfYXR0cl9pY29uID0gIm1kaTpiYXR0ZXJ5IgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb29yZGluYXRvcjogWm5kZGNDb29yZGluYXRvcikgLT4gTm9uZToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKGNvb3JkaW5hdG9yLCAiYmF0dGVyeSIsICLnlLXph48iKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIG5hdGl2ZV92YWx1ZShzZWxmKSAtPiBmbG9hdCB8IE5vbmU6CiAgICAgICAgcmV0dXJuIHNlbGYuY29vcmRpbmF0b3IuYmF0dGVyeV9sZXZlbAoKCmNsYXNzIFpuZGRjUmFuZ2VTZW5zb3IoX1puZGRjU2Vuc29yKToKICAgIF9hdHRyX2RldmljZV9jbGFzcyA9IFNlbnNvckRldmljZUNsYXNzLkRJU1RBTkNFCiAgICBfYXR0cl9uYXRpdmVfdW5pdF9vZl9tZWFzdXJlbWVudCA9IFVuaXRPZkxlbmd0aC5LSUxPTUVURVJTCiAgICBfYXR0cl9zdGF0ZV9jbGFzcyA9IFNlbnNvclN0YXRlQ2xhc3MuTUVBU1VSRU1FTlQKICAgIF9hdHRyX3N1Z2dlc3RlZF9kaXNwbGF5X3ByZWNpc2lvbiA9IDEKICAgIF9hdHRyX2ljb24gPSAibWRpOm1hcC1tYXJrZXItZGlzdGFuY2UiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvb3JkaW5hdG9yOiBabmRkY0Nvb3JkaW5hdG9yKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18oY29vcmRpbmF0b3IsICJyYW5nZSIsICLliankvZnnu63oiKoiKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIG5hdGl2ZV92YWx1ZShzZWxmKSAtPiBmbG9hdCB8IE5vbmU6CiAgICAgICAgcmV0dXJuIHNlbGYuY29vcmRpbmF0b3IucmVtYWluaW5nX3JhbmdlCgoKY2xhc3MgWm5kZGNUb2RheU1pbGVhZ2VTZW5zb3IoX1puZGRjU2Vuc29yKToKICAgICIiIuW9k+WkqeihjOmptumHjOeoi++8jOmZhOW4puWIhuaXtuS4jui/kSA3IOWkqeaVsOaNruOAgiIiIgoKICAgIF9hdHRyX2RldmljZV9jbGFzcyA9IFNlbnNvckRldmljZUNsYXNzLkRJU1RBTkNFCiAgICBfYXR0cl9uYXRpdmVfdW5pdF9vZl9tZWFzdXJlbWVudCA9IFVuaXRPZkxlbmd0aC5LSUxPTUVURVJTCiAgICBfYXR0cl9zdGF0ZV9jbGFzcyA9IFNlbnNvclN0YXRlQ2xhc3MuVE9UQUwKICAgIF9hdHRyX3N1Z2dlc3RlZF9kaXNwbGF5X3ByZWNpc2lvbiA9IDEKICAgIF9hdHRyX2ljb24gPSAibWRpOmNvdW50ZXIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvb3JkaW5hdG9yOiBabmRkY0Nvb3JkaW5hdG9yKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18oY29vcmRpbmF0b3IsICJ0b2RheV9taWxlYWdlIiwgIuS7iuaXpemHjOeoiyIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgbmF0aXZlX3ZhbHVlKHNlbGYpIC0+IGZsb2F0IHwgTm9uZToKICAgICAgICByZXR1cm4gc2VsZi5jb29yZGluYXRvci50b2RheV9taWxlYWdlCgogICAgQHByb3BlcnR5CiAgICBkZWYgZXh0cmFfc3RhdGVfYXR0cmlidXRlcyhzZWxmKSAtPiBkaWN0W3N0ciwgQW55XToKICAgICAgICB0b2RheSA9IHNlbGYuY29vcmRpbmF0b3IuZGF0YS5nZXQoInRvZGF5Iikgb3Ige30KICAgICAgICBob3VybHkgPSBzZWxmLmNvb3JkaW5hdG9yLmRhdGEuZ2V0KCJob3VybHkiKSBvciBbXQogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJyaWRlX3RpbWVfbWluIjogc2VsZi5jb29yZGluYXRvci50b2RheV9yaWRlX21pbnV0ZXMsCiAgICAgICAgICAgICJhdmdfc3BlZWRfa21oIjogc2VsZi5jb29yZGluYXRvci50b2RheV9zcGVlZCwKICAgICAgICAgICAgInJhd19yaWRlX3RpbWUiOiB0b2RheS5nZXQoInJpZGVUaW1lIiksCiAgICAgICAgICAgICJob3VybHkiOiBob3VybHlbOjI0XSwKICAgICAgICAgICAgImxhc3RfN19kYXlzIjogc2VsZi5jb29yZGluYXRvci5kYXRhLmdldCgiaGlzdG9yeSIpIG9yIFtdLAogICAgICAgIH0KCgpjbGFzcyBabmRkY1RvZGF5RHVyYXRpb25TZW5zb3IoX1puZGRjU2Vuc29yKToKICAgIF9hdHRyX2RldmljZV9jbGFzcyA9IFNlbnNvckRldmljZUNsYXNzLkRVUkFUSU9OCiAgICBfYXR0cl9uYXRpdmVfdW5pdF9vZl9tZWFzdXJlbWVudCA9IFVuaXRPZlRpbWUuTUlOVVRFUwogICAgX2F0dHJfc3RhdGVfY2xhc3MgPSBTZW5zb3JTdGF0ZUNsYXNzLk1FQVNVUkVNRU5UCiAgICBfYXR0cl9pY29uID0gIm1kaTp0aW1lci1vdXRsaW5lIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb29yZGluYXRvcjogWm5kZGNDb29yZGluYXRvcikgLT4gTm9uZToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKGNvb3JkaW5hdG9yLCAidG9kYXlfZHVyYXRpb24iLCAi5LuK5pel6aqR6KGM5pe26ZW/IikKCiAgICBAcHJvcGVydHkKICAgIGRlZiBuYXRpdmVfdmFsdWUoc2VsZikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHJldHVybiBzZWxmLmNvb3JkaW5hdG9yLnRvZGF5X3JpZGVfbWludXRlcwoKCmNsYXNzIFpuZGRjVG9kYXlTcGVlZFNlbnNvcihfWm5kZGNTZW5zb3IpOgogICAgX2F0dHJfZGV2aWNlX2NsYXNzID0gU2Vuc29yRGV2aWNlQ2xhc3MuU1BFRUQKICAgIF9hdHRyX25hdGl2ZV91bml0X29mX21lYXN1cmVtZW50ID0gVW5pdE9mU3BlZWQuS0lMT01FVEVSU19QRVJfSE9VUgogICAgX2F0dHJfc3RhdGVfY2xhc3MgPSBTZW5zb3JTdGF0ZUNsYXNzLk1FQVNVUkVNRU5UCiAgICBfYXR0cl9zdWdnZXN0ZWRfZGlzcGxheV9wcmVjaXNpb24gPSAxCiAgICBfYXR0cl9pY29uID0gIm1kaTpzcGVlZG9tZXRlciIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29vcmRpbmF0b3I6IFpuZGRjQ29vcmRpbmF0b3IpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhjb29yZGluYXRvciwgInRvZGF5X3NwZWVkIiwgIuS7iuaXpeW5s+Wdh+mAn+W6piIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgbmF0aXZlX3ZhbHVlKHNlbGYpIC0+IGZsb2F0IHwgTm9uZToKICAgICAgICByZXR1cm4gc2VsZi5jb29yZGluYXRvci50b2RheV9zcGVlZAoKCmNsYXNzIFpuZGRjQWRkcmVzc1NlbnNvcihfWm5kZGNTZW5zb3IpOgogICAgX2F0dHJfaWNvbiA9ICJtZGk6bWFwLW1hcmtlciIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29vcmRpbmF0b3I6IFpuZGRjQ29vcmRpbmF0b3IpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhjb29yZGluYXRvciwgImFkZHJlc3MiLCAi5L2N572u5Zyw5Z2AIikKCiAgICBAcHJvcGVydHkKICAgIGRlZiBuYXRpdmVfdmFsdWUoc2VsZikgLT4gc3RyIHwgTm9uZToKICAgICAgICByZXR1cm4gc2VsZi5jb29yZGluYXRvci5kYXRhLmdldCgiYWRkcmVzcyIpCgogICAgQHByb3BlcnR5CiAgICBkZWYgZXh0cmFfc3RhdGVfYXR0cmlidXRlcyhzZWxmKSAtPiBkaWN0W3N0ciwgQW55XToKICAgICAgICBzdGF0dXMgPSBzZWxmLmNvb3JkaW5hdG9yLnN0YXR1cwogICAgICAgIGdjal9sb24sIGdjal9sYXQgPSBzZWxmLmNvb3JkaW5hdG9yLl9nY2oKICAgICAgICBsYXQsIGxvbiA9IHNlbGYuY29vcmRpbmF0b3IubGF0aXR1ZGUsIHNlbGYuY29vcmRpbmF0b3IubG9uZ2l0dWRlCiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgImxhdGl0dWRlIjogbGF0LAogICAgICAgICAgICAibG9uZ2l0dWRlIjogbG9uLAogICAgICAgICAgICAiY29vcmRpbmF0ZV9zeXN0ZW0iOiAiV0dTLTg0IiwKICAgICAgICAgICAgIm1hcF91cmwiOiB3Z3M4NF9vc21fdXJsKGxvbiwgbGF0KSwKICAgICAgICAgICAgImdjajAyX2xvbmdpdHVkZSI6IGdjal9sb24sCiAgICAgICAgICAgICJnY2owMl9sYXRpdHVkZSI6IGdjal9sYXQsCiAgICAgICAgICAgICJwb3NfdGltZSI6IHN0YXR1cy5nZXQoInBvc0R0IiksCiAgICAgICAgICAgICJncHNfc2lnbmFsIjogc3RhdHVzLmdldCgiZ3BzU2lnbmFsIiksCiAgICAgICAgICAgICJnc21fc2lnbmFsIjogc3RhdHVzLmdldCgiZ3NtU2lnbmFsIiksCiAgICAgICAgfQo=
+"""传感器：电压、电流、电量、续航、今日里程/时长/均速、当前位置。"""
+
+from __future__ import annotations
+
+import logging
+from typing import Any
+
+from homeassistant.components.sensor import (
+    SensorDeviceClass,
+    SensorEntity,
+    SensorEntityDescription,
+    SensorStateClass,
+)
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import (
+    PERCENTAGE,
+    UnitOfElectricCurrent,
+    UnitOfElectricPotential,
+    UnitOfLength,
+    UnitOfSpeed,
+    UnitOfTime,
+)
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.entity_platform import AddEntitiesCallback
+
+from .const import DOMAIN
+from .coordinator import ZnddcCoordinator
+from .entity import ZnddcEntity
+from .geo import wgs84_osm_url
+
+_LOGGER = logging.getLogger(__name__)
+
+
+async def async_setup_entry(
+    hass: HomeAssistant,
+    entry: ConfigEntry,
+    async_add_entities: AddEntitiesCallback,
+) -> None:
+    coordinator: ZnddcCoordinator = hass.data[DOMAIN][entry.entry_id]
+    async_add_entities(
+        [
+            ZnddcVoltageSensor(coordinator),
+            ZnddcCurrentSensor(coordinator),
+            ZnddcBatterySensor(coordinator),
+            ZnddcRangeSensor(coordinator),
+            ZnddcTodayMileageSensor(coordinator),
+            ZnddcTodayDurationSensor(coordinator),
+            ZnddcTodaySpeedSensor(coordinator),
+            ZnddcAddressSensor(coordinator),
+        ]
+    )
+
+
+class _ZnddcSensor(ZnddcEntity, SensorEntity):
+    def __init__(
+        self,
+        coordinator: ZnddcCoordinator,
+        key: str,
+        name: str,
+        description: SensorEntityDescription | None = None,
+    ) -> None:
+        super().__init__(coordinator, key, name)
+        if description is not None:
+            self.entity_description = description
+            self._attr_icon = description.icon
+
+
+class ZnddcVoltageSensor(_ZnddcSensor):
+    _attr_device_class = SensorDeviceClass.VOLTAGE
+    _attr_native_unit_of_measurement = UnitOfElectricPotential.VOLT
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_suggested_display_precision = 1
+    _attr_icon = "mdi:flash"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "voltage", "电压")
+
+    @property
+    def native_value(self) -> float | None:
+        return self.coordinator.voltage
+
+
+class ZnddcCurrentSensor(_ZnddcSensor):
+    _attr_device_class = SensorDeviceClass.CURRENT
+    _attr_native_unit_of_measurement = UnitOfElectricCurrent.AMPERE
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_suggested_display_precision = 1
+    _attr_icon = "mdi:current-ac"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "current", "电流")
+
+    @property
+    def native_value(self) -> float | None:
+        return self.coordinator.current
+
+
+class ZnddcBatterySensor(_ZnddcSensor):
+    _attr_device_class = SensorDeviceClass.BATTERY
+    _attr_native_unit_of_measurement = PERCENTAGE
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_icon = "mdi:battery"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "battery", "电量")
+
+    @property
+    def native_value(self) -> float | None:
+        return self.coordinator.battery_level
+
+
+class ZnddcRangeSensor(_ZnddcSensor):
+    _attr_device_class = SensorDeviceClass.DISTANCE
+    _attr_native_unit_of_measurement = UnitOfLength.KILOMETERS
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_suggested_display_precision = 1
+    _attr_icon = "mdi:map-marker-distance"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "range", "剩余续航")
+
+    @property
+    def native_value(self) -> float | None:
+        return self.coordinator.remaining_range
+
+
+class ZnddcTodayMileageSensor(_ZnddcSensor):
+    """当天行驶里程，附带分时与近 7 天数据。"""
+
+    _attr_device_class = SensorDeviceClass.DISTANCE
+    _attr_native_unit_of_measurement = UnitOfLength.KILOMETERS
+    _attr_state_class = SensorStateClass.TOTAL
+    _attr_suggested_display_precision = 1
+    _attr_icon = "mdi:counter"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "today_mileage", "今日里程")
+
+    @property
+    def native_value(self) -> float | None:
+        return self.coordinator.today_mileage
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any]:
+        today = self.coordinator.data.get("today") or {}
+        hourly = self.coordinator.data.get("hourly") or []
+        return {
+            "ride_time_min": self.coordinator.today_ride_minutes,
+            "avg_speed_kmh": self.coordinator.today_speed,
+            "raw_ride_time": today.get("rideTime"),
+            "hourly": hourly[:24],
+            "last_7_days": self.coordinator.data.get("history") or [],
+        }
+
+
+class ZnddcTodayDurationSensor(_ZnddcSensor):
+    _attr_device_class = SensorDeviceClass.DURATION
+    _attr_native_unit_of_measurement = UnitOfTime.MINUTES
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_icon = "mdi:timer-outline"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "today_duration", "今日骑行时长")
+
+    @property
+    def native_value(self) -> float | None:
+        return self.coordinator.today_ride_minutes
+
+
+class ZnddcTodaySpeedSensor(_ZnddcSensor):
+    _attr_device_class = SensorDeviceClass.SPEED
+    _attr_native_unit_of_measurement = UnitOfSpeed.KILOMETERS_PER_HOUR
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_suggested_display_precision = 1
+    _attr_icon = "mdi:speedometer"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "today_speed", "今日平均速度")
+
+    @property
+    def native_value(self) -> float | None:
+        return self.coordinator.today_speed
+
+
+class ZnddcAddressSensor(_ZnddcSensor):
+    _attr_icon = "mdi:map-marker"
+
+    def __init__(self, coordinator: ZnddcCoordinator) -> None:
+        super().__init__(coordinator, "address", "位置地址")
+
+    @property
+    def native_value(self) -> str | None:
+        return self.coordinator.data.get("address")
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any]:
+        status = self.coordinator.status
+        gcj_lon, gcj_lat = self.coordinator._gcj
+        lat, lon = self.coordinator.latitude, self.coordinator.longitude
+        return {
+            "latitude": lat,
+            "longitude": lon,
+            "coordinate_system": "WGS-84",
+            "map_url": wgs84_osm_url(lon, lat),
+            "gcj02_longitude": gcj_lon,
+            "gcj02_latitude": gcj_lat,
+            "pos_time": status.get("posDt"),
+            "gps_signal": status.get("gpsSignal"),
+            "gsm_signal": status.get("gsmSignal"),
+        }

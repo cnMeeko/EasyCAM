@@ -1,1 +1,188 @@
-IiIi5pGE5YOP5aS05a6e5L2T77ya5oqKIFJUU1Ag5rWB5o6l5YiwIEhvbWUgQXNzaXN0YW50IOeahCBjYW1lcmEg5bmz5Y+wLiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFzeW5jaW8KaW1wb3J0IGxvZ2dpbmcKaW1wb3J0IHRpbWUKCmltcG9ydCBhaW9odHRwCmZyb20gaG9tZWFzc2lzdGFudC5jb21wb25lbnRzLmNhbWVyYSBpbXBvcnQgQ2FtZXJhLCBDYW1lcmFFbnRpdHlGZWF0dXJlCmZyb20gaG9tZWFzc2lzdGFudC5jb25maWdfZW50cmllcyBpbXBvcnQgQ29uZmlnRW50cnkKZnJvbSBob21lYXNzaXN0YW50LmNvcmUgaW1wb3J0IEhvbWVBc3Npc3RhbnQKZnJvbSBob21lYXNzaXN0YW50LmhlbHBlcnMuZGV2aWNlX3JlZ2lzdHJ5IGltcG9ydCBEZXZpY2VJbmZvCmZyb20gaG9tZWFzc2lzdGFudC5oZWxwZXJzLmVudGl0eV9wbGF0Zm9ybSBpbXBvcnQgQWRkRW50aXRpZXNDYWxsYmFjawoKZnJvbSAuY29uc3QgaW1wb3J0ICgKICAgIENPTkZfTU9ERUwsCiAgICBDT05GX1NOQVBTSE9UX1VSTCwKICAgIENPTkZfVFlQRSwKICAgIENPTkZfVVNFUk5BTUUsCiAgICBET01BSU4sCiAgICBTTkFQU0hPVF9DQUNIRV9TRUNPTkRTLAogICAgU05BUFNIT1RfVElNRU9VVCwKICAgIFRZUEVfT05WSUYsCikKZnJvbSAub252aWYgaW1wb3J0IHVybF93aXRoX2NyZWRlbnRpYWxzCgpfTE9HR0VSID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgoKYXN5bmMgZGVmIGFzeW5jX3NldHVwX2VudHJ5KAogICAgaGFzczogSG9tZUFzc2lzdGFudCwKICAgIGVudHJ5OiBDb25maWdFbnRyeSwKICAgIGFzeW5jX2FkZF9lbnRpdGllczogQWRkRW50aXRpZXNDYWxsYmFjaywKKSAtPiBOb25lOgogICAgIiIi5re75Yqg5LiA5Liq5pGE5YOP5aS05a6e5L2T77yI5LiA5Liq6YWN572u5p2h55uuID0g5LiA5Liq6K6+5aSH77yJLiIiIgogICAgYXN5bmNfYWRkX2VudGl0aWVzKFtFYXN5Q2FtQ2FtZXJhKGVudHJ5KV0pCgoKY2xhc3MgRWFzeUNhbUNhbWVyYShDYW1lcmEpOgogICAgIiIi5Z+65LqOIFJUU1Ag55qE5pGE5YOP5aS0LiIiIgoKICAgIF9hdHRyX3N1cHBvcnRlZF9mZWF0dXJlcyA9IENhbWVyYUVudGl0eUZlYXR1cmUuU1RSRUFNCiAgICBfYXR0cl9icmFuZCA9ICJFYXN5Q2FtIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBlbnRyeTogQ29uZmlnRW50cnkpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXygpCiAgICAgICAgc2VsZi5lbnRyeSA9IGVudHJ5CiAgICAgICAgZGF0YSA9IGVudHJ5LmRhdGEKICAgICAgICBzZWxmLl9hdHRyX25hbWUgPSBkYXRhLmdldCgibmFtZSIpCiAgICAgICAgc2VsZi5fYXR0cl91bmlxdWVfaWQgPSBlbnRyeS5lbnRyeV9pZAogICAgICAgIHNlbGYuX3N0cmVhbV91cmw6IHN0ciA9IGRhdGFbInN0cmVhbV91cmwiXQogICAgICAgIHNlbGYuX3NuYXBzaG90X3VybDogc3RyIHwgTm9uZSA9IGRhdGEuZ2V0KCJzbmFwc2hvdF91cmwiKQogICAgICAgIHNlbGYuX3VzZXJuYW1lOiBzdHIgfCBOb25lID0gZGF0YS5nZXQoInVzZXJuYW1lIikKICAgICAgICBzZWxmLl9wYXNzd29yZDogc3RyIHwgTm9uZSA9IGRhdGEuZ2V0KCJwYXNzd29yZCIpCiAgICAgICAgc2VsZi5faXNfb252aWYgPSBkYXRhLmdldCgidHlwZSIpID09IFRZUEVfT05WSUYKICAgICAgICBzZWxmLl9tYW51ZmFjdHVyZXIgPSBkYXRhLmdldCgibWFudWZhY3R1cmVyIikKICAgICAgICBzZWxmLl9tb2RlbCA9IGRhdGEuZ2V0KCJtb2RlbCIpCiAgICAgICAgc2VsZi5fc2VyaWFsID0gZGF0YS5nZXQoInNlcmlhbCIpCgogICAgICAgIHNlbGYuX2xvY2sgPSBhc3luY2lvLkxvY2soKQogICAgICAgIHNlbGYuX2xhc3RfaW1hZ2U6IGJ5dGVzIHwgTm9uZSA9IE5vbmUKICAgICAgICBzZWxmLl9sYXN0X2ltYWdlX3RzOiBmbG9hdCA9IDAuMAoKICAgICMgLS0tLS0tLS0tLSDorr7lpIfkv6Hmga8gLS0tLS0tLS0tLQogICAgQHByb3BlcnR5CiAgICBkZWYgZGV2aWNlX2luZm8oc2VsZikgLT4gRGV2aWNlSW5mbzoKICAgICAgICAiIiLorqnlroPlnKjjgIzorr7lpIfjgI3ph4zmmL7npLrmiJDkuIDkuKrni6znq4vorr7lpIcuIiIiCiAgICAgICAgcmV0dXJuIERldmljZUluZm8oCiAgICAgICAgICAgIGlkZW50aWZpZXJzPXsoRE9NQUlOLCBzZWxmLmVudHJ5LmVudHJ5X2lkKX0sCiAgICAgICAgICAgIG5hbWU9c2VsZi5lbnRyeS5kYXRhLmdldCgibmFtZSIpLAogICAgICAgICAgICBtYW51ZmFjdHVyZXI9c2VsZi5fbWFudWZhY3R1cmVyIG9yICJFYXN5Q2FtIiwKICAgICAgICAgICAgbW9kZWw9c2VsZi5fbW9kZWwKICAgICAgICAgICAgb3IgKCJPTlZJRiDmkYTlg4/lpLQiIGlmIHNlbGYuX2lzX29udmlmIGVsc2UgIlJUU1Ag5pGE5YOP5aS0IiksCiAgICAgICAgICAgIHNlcmlhbF9udW1iZXI9c2VsZi5fc2VyaWFsLAogICAgICAgICkKCiAgICBAcHJvcGVydHkKICAgIGRlZiBleHRyYV9zdGF0ZV9hdHRyaWJ1dGVzKHNlbGYpIC0+IGRpY3Rbc3RyLCBzdHJdOgogICAgICAgICIiIuaKiuWcsOWdgOaatOmcsuWHuuadpe+8jOaWueS+v+aOkumUme+8iOS4jeWQq+Wvhuegge+8iS4iIiIKICAgICAgICBzYWZlX3VybCA9IHNlbGYuX3N0cmVhbV91cmwKICAgICAgICBpZiBzZWxmLl91c2VybmFtZToKICAgICAgICAgICAgc2FmZV91cmwgPSBzYWZlX3VybC5yZXBsYWNlKAogICAgICAgICAgICAgICAgZiJ7c2VsZi5fdXNlcm5hbWV9OntzZWxmLl9wYXNzd29yZCBvciAnJ31AIiwgIiIKICAgICAgICAgICAgKQogICAgICAgIHJldHVybiB7InN0cmVhbV91cmwiOiBzYWZlX3VybH0KCiAgICAjIC0tLS0tLS0tLS0g6KeG6aKR5rWBIC0tLS0tLS0tLS0KICAgIGFzeW5jIGRlZiBzdHJlYW1fc291cmNlKHNlbGYpIC0+IHN0cjoKICAgICAgICAiIiLov5Tlm57nu5kgSEEgc3RyZWFtIOe7hOS7tui9rOeggeeUqOeahOa6kOWcsOWdgC4iIiIKICAgICAgICByZXR1cm4gc2VsZi5fc3RyZWFtX3VybAoKICAgICMgLS0tLS0tLS0tLSDmipPlm74gLS0tLS0tLS0tLQogICAgYXN5bmMgZGVmIGFzeW5jX2NhbWVyYV9pbWFnZSgKICAgICAgICBzZWxmLCB3aWR0aDogaW50IHwgTm9uZSA9IE5vbmUsIGhlaWdodDogaW50IHwgTm9uZSA9IE5vbmUKICAgICkgLT4gYnl0ZXMgfCBOb25lOgogICAgICAgICIiIuaIquWbvu+8muS8mOWFiOeUqOaRhOWDj+WktOiHquW4puaKk+WbvuaOpeWPo++8jOWksei0peWImeeUqCBmZm1wZWcg5Y+W5LiA5binLiIiIgogICAgICAgIG5vdyA9IHRpbWUubW9ub3RvbmljKCkKICAgICAgICBpZiAoCiAgICAgICAgICAgIHNlbGYuX2xhc3RfaW1hZ2UgaXMgbm90IE5vbmUKICAgICAgICAgICAgYW5kIG5vdyAtIHNlbGYuX2xhc3RfaW1hZ2VfdHMgPCBTTkFQU0hPVF9DQUNIRV9TRUNPTkRTCiAgICAgICAgKToKICAgICAgICAgICAgcmV0dXJuIHNlbGYuX2xhc3RfaW1hZ2UKCiAgICAgICAgYXN5bmMgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICBpZiBzZWxmLl9zbmFwc2hvdF91cmw6CiAgICAgICAgICAgICAgICBpbWFnZSA9IGF3YWl0IHNlbGYuX2FzeW5jX2h0dHBfc25hcHNob3QoKQogICAgICAgICAgICAgICAgaWYgaW1hZ2U6CiAgICAgICAgICAgICAgICAgICAgc2VsZi5fbGFzdF9pbWFnZSA9IGltYWdlCiAgICAgICAgICAgICAgICAgICAgc2VsZi5fbGFzdF9pbWFnZV90cyA9IHRpbWUubW9ub3RvbmljKCkKICAgICAgICAgICAgICAgICAgICByZXR1cm4gaW1hZ2UKCiAgICAgICAgICAgIGltYWdlID0gYXdhaXQgc2VsZi5fYXN5bmNfZmZtcGVnX3NuYXBzaG90KHdpZHRoLCBoZWlnaHQpCiAgICAgICAgICAgIGlmIGltYWdlOgogICAgICAgICAgICAgICAgc2VsZi5fbGFzdF9pbWFnZSA9IGltYWdlCiAgICAgICAgICAgICAgICBzZWxmLl9sYXN0X2ltYWdlX3RzID0gdGltZS5tb25vdG9uaWMoKQogICAgICAgICAgICByZXR1cm4gaW1hZ2Ugb3Igc2VsZi5fbGFzdF9pbWFnZQoKICAgIGFzeW5jIGRlZiBfYXN5bmNfaHR0cF9zbmFwc2hvdChzZWxmKSAtPiBieXRlcyB8IE5vbmU6CiAgICAgICAgIiIi55u05o6l5oqT5pGE5YOP5aS0IEhUVFAg5oqT5Zu+5Zyw5Z2ALiIiIgogICAgICAgIHVybCA9IHVybF93aXRoX2NyZWRlbnRpYWxzKHNlbGYuX3NuYXBzaG90X3VybCBvciAiIiwgc2VsZi5fdXNlcm5hbWUsIHNlbGYuX3Bhc3N3b3JkKQogICAgICAgIHRyeToKICAgICAgICAgICAgYXN5bmMgd2l0aCBhaW9odHRwLkNsaWVudFNlc3Npb24oCiAgICAgICAgICAgICAgICB0aW1lb3V0PWFpb2h0dHAuQ2xpZW50VGltZW91dCh0b3RhbD1TTkFQU0hPVF9USU1FT1VUKSwKICAgICAgICAgICAgICAgIGF1dGg9YWlvaHR0cC5CYXNpY0F1dGgoc2VsZi5fdXNlcm5hbWUgb3IgIiIsIHNlbGYuX3Bhc3N3b3JkIG9yICIiKQogICAgICAgICAgICAgICAgaWYgc2VsZi5fdXNlcm5hbWUKICAgICAgICAgICAgICAgIGVsc2UgTm9uZSwKICAgICAgICAgICAgKSBhcyBzZXNzaW9uOgogICAgICAgICAgICAgICAgYXN5bmMgd2l0aCBzZXNzaW9uLmdldCh1cmwpIGFzIHJlc3A6CiAgICAgICAgICAgICAgICAgICAgaWYgcmVzcC5zdGF0dXMgIT0gMjAwOgogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gTm9uZQogICAgICAgICAgICAgICAgICAgIGRhdGEgPSBhd2FpdCByZXNwLnJlYWQoKQogICAgICAgICAgICAgICAgICAgIHJldHVybiBkYXRhIGlmIGRhdGFbOjJdID09IGIiXHhmZlx4ZDgiIGVsc2UgTm9uZQogICAgICAgIGV4Y2VwdCAoYWlvaHR0cC5DbGllbnRFcnJvciwgYXN5bmNpby5UaW1lb3V0RXJyb3IpIGFzIGVycjoKICAgICAgICAgICAgX0xPR0dFUi5kZWJ1Zygi5oqT5Zu+5o6l5Y+j5aSx6LSl77yM5pS555SoIGZmbXBlZzogJXMiLCBlcnIpCiAgICAgICAgICAgIHJldHVybiBOb25lCgogICAgYXN5bmMgZGVmIF9hc3luY19mZm1wZWdfc25hcHNob3QoCiAgICAgICAgc2VsZiwgd2lkdGg6IGludCB8IE5vbmUsIGhlaWdodDogaW50IHwgTm9uZQogICAgKSAtPiBieXRlcyB8IE5vbmU6CiAgICAgICAgIiIi55SoIGZmbXBlZyDku44gUlRTUCDmtYHph4zlj5bkuIDluKcgSlBFRy4iIiIKICAgICAgICBjbWQgPSBbCiAgICAgICAgICAgICJmZm1wZWciLAogICAgICAgICAgICAiLWhpZGVfYmFubmVyIiwKICAgICAgICAgICAgIi1sb2dsZXZlbCIsCiAgICAgICAgICAgICJlcnJvciIsCiAgICAgICAgICAgICItcnRzcF90cmFuc3BvcnQiLAogICAgICAgICAgICAidGNwIiwKICAgICAgICAgICAgIi10aW1lb3V0IiwKICAgICAgICAgICAgIjgwMDAwMDAiLAogICAgICAgICAgICAiLWkiLAogICAgICAgICAgICBzZWxmLl9zdHJlYW1fdXJsLAogICAgICAgICAgICAiLWZyYW1lczp2IiwKICAgICAgICAgICAgIjEiLAogICAgICAgIF0KICAgICAgICBpZiB3aWR0aCBvciBoZWlnaHQ6CiAgICAgICAgICAgIHcgPSB3aWR0aCBvciAtMgogICAgICAgICAgICBoID0gaGVpZ2h0IG9yIC0yCiAgICAgICAgICAgIGNtZCArPSBbIi12ZiIsIGYic2NhbGU9e3d9OntofSJdCiAgICAgICAgY21kICs9IFsiLWYiLCAiaW1hZ2UycGlwZSIsICItdmNvZGVjIiwgIm1qcGVnIiwgIi0iXQoKICAgICAgICB0cnk6CiAgICAgICAgICAgIHByb2MgPSBhd2FpdCBhc3luY2lvLmNyZWF0ZV9zdWJwcm9jZXNzX2V4ZWMoCiAgICAgICAgICAgICAgICAqY21kLAogICAgICAgICAgICAgICAgc3Rkb3V0PWFzeW5jaW8uc3VicHJvY2Vzcy5QSVBFLAogICAgICAgICAgICAgICAgc3RkZXJyPWFzeW5jaW8uc3VicHJvY2Vzcy5QSVBFLAogICAgICAgICAgICApCiAgICAgICAgZXhjZXB0IEZpbGVOb3RGb3VuZEVycm9yOgogICAgICAgICAgICBfTE9HR0VSLmVycm9yKCLns7vnu5/nvLrlsJEgZmZtcGVn77yM5peg5rOV5oqT5Zu+IikKICAgICAgICAgICAgcmV0dXJuIE5vbmUKCiAgICAgICAgdHJ5OgogICAgICAgICAgICBvdXQsIGVyciA9IGF3YWl0IGFzeW5jaW8ud2FpdF9mb3IoCiAgICAgICAgICAgICAgICBwcm9jLmNvbW11bmljYXRlKCksIHRpbWVvdXQ9U05BUFNIT1RfVElNRU9VVAogICAgICAgICAgICApCiAgICAgICAgZXhjZXB0IFRpbWVvdXRFcnJvcjoKICAgICAgICAgICAgcHJvYy5raWxsKCkKICAgICAgICAgICAgX0xPR0dFUi53YXJuaW5nKCLmipPlm77otoXml7Y6ICVzIiwgc2VsZi5fc3RyZWFtX3VybCkKICAgICAgICAgICAgcmV0dXJuIE5vbmUKCiAgICAgICAgaWYgcHJvYy5yZXR1cm5jb2RlICE9IDAgb3Igbm90IG91dDoKICAgICAgICAgICAgX0xPR0dFUi5kZWJ1ZygKICAgICAgICAgICAgICAgICLmipPlm77lpLHotKUgcmM9JXMgZXJyPSVzIiwKICAgICAgICAgICAgICAgIHByb2MucmV0dXJuY29kZSwKICAgICAgICAgICAgICAgIGVyci5kZWNvZGUoZXJyb3JzPSJyZXBsYWNlIilbOjIwMF0sCiAgICAgICAgICAgICkKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICByZXR1cm4gb3V0Cg==
+"""摄像头实体：把 RTSP 流接到 Home Assistant 的 camera 平台."""
+
+from __future__ import annotations
+
+import asyncio
+import logging
+import time
+
+import aiohttp
+from homeassistant.components.camera import Camera, CameraEntityFeature
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.device_registry import DeviceInfo
+from homeassistant.helpers.entity_platform import AddEntitiesCallback
+
+from .const import (
+    CONF_MODEL,
+    CONF_SNAPSHOT_URL,
+    CONF_TYPE,
+    CONF_USERNAME,
+    DOMAIN,
+    SNAPSHOT_CACHE_SECONDS,
+    SNAPSHOT_TIMEOUT,
+    TYPE_ONVIF,
+)
+from .onvif import url_with_credentials
+
+_LOGGER = logging.getLogger(__name__)
+
+
+async def async_setup_entry(
+    hass: HomeAssistant,
+    entry: ConfigEntry,
+    async_add_entities: AddEntitiesCallback,
+) -> None:
+    """添加一个摄像头实体（一个配置条目 = 一个设备）."""
+    async_add_entities([EasyCamCamera(entry)])
+
+
+class EasyCamCamera(Camera):
+    """基于 RTSP 的摄像头."""
+
+    _attr_supported_features = CameraEntityFeature.STREAM
+    _attr_brand = "EasyCam"
+
+    def __init__(self, entry: ConfigEntry) -> None:
+        super().__init__()
+        self.entry = entry
+        data = entry.data
+        self._attr_name = data.get("name")
+        self._attr_unique_id = entry.entry_id
+        self._stream_url: str = data["stream_url"]
+        self._snapshot_url: str | None = data.get("snapshot_url")
+        self._username: str | None = data.get("username")
+        self._password: str | None = data.get("password")
+        self._is_onvif = data.get("type") == TYPE_ONVIF
+        self._manufacturer = data.get("manufacturer")
+        self._model = data.get("model")
+        self._serial = data.get("serial")
+
+        self._lock = asyncio.Lock()
+        self._last_image: bytes | None = None
+        self._last_image_ts: float = 0.0
+
+    # ---------- 设备信息 ----------
+    @property
+    def device_info(self) -> DeviceInfo:
+        """让它在「设备」里显示成一个独立设备."""
+        return DeviceInfo(
+            identifiers={(DOMAIN, self.entry.entry_id)},
+            name=self.entry.data.get("name"),
+            manufacturer=self._manufacturer or "EasyCam",
+            model=self._model
+            or ("ONVIF 摄像头" if self._is_onvif else "RTSP 摄像头"),
+            serial_number=self._serial,
+        )
+
+    @property
+    def extra_state_attributes(self) -> dict[str, str]:
+        """把地址暴露出来，方便排错（不含密码）."""
+        safe_url = self._stream_url
+        if self._username:
+            safe_url = safe_url.replace(
+                f"{self._username}:{self._password or ''}@", ""
+            )
+        return {"stream_url": safe_url}
+
+    # ---------- 视频流 ----------
+    async def stream_source(self) -> str:
+        """返回给 HA stream 组件转码用的源地址."""
+        return self._stream_url
+
+    # ---------- 抓图 ----------
+    async def async_camera_image(
+        self, width: int | None = None, height: int | None = None
+    ) -> bytes | None:
+        """截图：优先用摄像头自带抓图接口，失败则用 ffmpeg 取一帧."""
+        now = time.monotonic()
+        if (
+            self._last_image is not None
+            and now - self._last_image_ts < SNAPSHOT_CACHE_SECONDS
+        ):
+            return self._last_image
+
+        async with self._lock:
+            if self._snapshot_url:
+                image = await self._async_http_snapshot()
+                if image:
+                    self._last_image = image
+                    self._last_image_ts = time.monotonic()
+                    return image
+
+            image = await self._async_ffmpeg_snapshot(width, height)
+            if image:
+                self._last_image = image
+                self._last_image_ts = time.monotonic()
+            return image or self._last_image
+
+    async def _async_http_snapshot(self) -> bytes | None:
+        """直接抓摄像头 HTTP 抓图地址."""
+        url = url_with_credentials(self._snapshot_url or "", self._username, self._password)
+        try:
+            async with aiohttp.ClientSession(
+                timeout=aiohttp.ClientTimeout(total=SNAPSHOT_TIMEOUT),
+                auth=aiohttp.BasicAuth(self._username or "", self._password or "")
+                if self._username
+                else None,
+            ) as session:
+                async with session.get(url) as resp:
+                    if resp.status != 200:
+                        return None
+                    data = await resp.read()
+                    return data if data[:2] == b"\xff\xd8" else None
+        except (aiohttp.ClientError, asyncio.TimeoutError) as err:
+            _LOGGER.debug("抓图接口失败，改用 ffmpeg: %s", err)
+            return None
+
+    async def _async_ffmpeg_snapshot(
+        self, width: int | None, height: int | None
+    ) -> bytes | None:
+        """用 ffmpeg 从 RTSP 流里取一帧 JPEG."""
+        cmd = [
+            "ffmpeg",
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-rtsp_transport",
+            "tcp",
+            "-timeout",
+            "8000000",
+            "-i",
+            self._stream_url,
+            "-frames:v",
+            "1",
+        ]
+        if width or height:
+            w = width or -2
+            h = height or -2
+            cmd += ["-vf", f"scale={w}:{h}"]
+        cmd += ["-f", "image2pipe", "-vcodec", "mjpeg", "-"]
+
+        try:
+            proc = await asyncio.create_subprocess_exec(
+                *cmd,
+                stdout=asyncio.subprocess.PIPE,
+                stderr=asyncio.subprocess.PIPE,
+            )
+        except FileNotFoundError:
+            _LOGGER.error("系统缺少 ffmpeg，无法抓图")
+            return None
+
+        try:
+            out, err = await asyncio.wait_for(
+                proc.communicate(), timeout=SNAPSHOT_TIMEOUT
+            )
+        except TimeoutError:
+            proc.kill()
+            _LOGGER.warning("抓图超时: %s", self._stream_url)
+            return None
+
+        if proc.returncode != 0 or not out:
+            _LOGGER.debug(
+                "抓图失败 rc=%s err=%s",
+                proc.returncode,
+                err.decode(errors="replace")[:200],
+            )
+            return None
+        return out
