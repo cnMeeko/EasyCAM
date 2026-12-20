@@ -1,6 +1,6 @@
 # EasyCam 摄像头 · Home Assistant 集成（HACS）
 
-把支持 **RTSP** 或 **ONVIF** 的网络摄像头 / NVR 接入 Home Assistant，在 HA 里查看实时视频流与快照。
+把支持 **RTSP** 或 **ONVIF** 的网络摄像头 / NVR 接入 Home Assistant，在 HA 里查看实时视频流与快照。本仓库仓库名 **EasyCAM**，对应的 HA 集成名为 **EasyCam 摄像头**。
 
 > 本仓库只提供 EasyCam 摄像头这一个集成；电动车「智能电动车管家」请使用独立仓库 `https://github.com/cnMeeko/znddc`。HACS 规定一个仓库只能管理一个集成，因此两个项目分别放在两个仓库中。
 
@@ -16,7 +16,7 @@
 ### 方式一：HACS 自定义仓库
 
 1. HACS → 右上角菜单 → **自定义仓库（Custom repositories）**；
-2. 仓库地址填写 `https://github.com/cnMeeko/HACS`，类别选择 **Integration（集成）**；
+2. 仓库地址填写 `https://github.com/cnMeeko/EasyCAM`，类别选择 **Integration（集成）**；
 3. 在 HACS 集成列表搜索「EasyCam 摄像头」安装，重启 Home Assistant；
 4. 进入 **设置 → 设备与服务 → 添加集成**，搜索「EasyCam 摄像头」。
 
@@ -34,6 +34,7 @@
 ├── onvif.py
 ├── strings.json
 ├── brand/icon.png
+├── brand/icon@2x.png
 └── translations/
 ```
 
@@ -61,9 +62,10 @@
 ## 目录结构
 
 ```
-custom_components/easycam/   # 集成本体
-hacs.json                   # HACS 元数据
-README.md
+EasyCAM/
+├── custom_components/easycam/   # 集成本体
+├── hacs.json                   # HACS 元数据
+└── README.md
 ```
 
 ## 环境要求
@@ -74,4 +76,4 @@ README.md
 
 ## 版本
 
-- 1.0.1：整理为独立 HACS 仓库，补充文档与问题跟踪链接。
+- 1.0.1：整理为独立 HACS 仓库，仓库名 EasyCAM，补充文档与问题跟踪链接。

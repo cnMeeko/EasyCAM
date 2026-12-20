@@ -4,10 +4,10 @@
   "codeowners": ["@cnMeeko"],
   "config_flow": true,
   "dependencies": ["stream"],
-  "documentation": "https://github.com/cnMeeko/HACS",
+  "documentation": "https://github.com/cnMeeko/EasyCAM",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/cnMeeko/HACS/issues",
+  "issue_tracker": "https://github.com/cnMeeko/EasyCAM/issues",
   "requirements": [],
   "version": "1.0.1"
 }
